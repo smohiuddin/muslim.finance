@@ -111,7 +111,7 @@ We highly recommend using [CharityVest](http://charityvest.org){:target="_blank"
 - [Zoya's](https://app.zoya.finance/zakat){:target="_blank"} (stocks, ETFs and mutual funds)
 
 ### Wills and Estate Planning
-- [ShariaWiz](https://shariawiz.com){:target="_blank"}
+- [ShariaWiz](https://shariawiz.sjv.io/gOjBaA){:target="_blank"}
 - [Islamic Inheritance](https://islamicinheritance.com/free-templates-vault/){:target="_blank"}
 - [MyWassiyah](https://www.mywassiyah.com/){:target="_blank"}
 
