@@ -108,6 +108,7 @@ Secondary preference:
 We highly recommend using [CharityVest](http://charityvest.org){:target="_blank"} to streamline your donations through a Donor Advised Fund. CharityVest also makes it easy to donate stocks which allows you to take a deduction on the full market value AND avoid capital gain taxes from selling shares.
 
 ### Zakat Calculators
+- [See My Zakat](https://www.seemyzakat.com){:target="_blank"} (complete, comprehensive calculator)
 - [Zoya's](https://app.zoya.finance/zakat){:target="_blank"} (stocks, ETFs and mutual funds)
 
 ### Wills and Estate Planning
