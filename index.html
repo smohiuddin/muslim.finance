@@ -226,8 +226,12 @@
   @media (max-width: 640px) { .watches { grid-template-columns: 1fr; } }
   .deeper { font-size: 15px; color: var(--muted); margin: 20px 0 0; }
   .deeper b { color: var(--ink); font-weight: 600; }
-  .more-guides { list-style: none; padding: 0; margin: 8px 0 16px; columns: 2; column-gap: 24px; }
-  .more-guides li { margin: 0 0 6px; break-inside: avoid; }
+  .more-guides { columns: 3; column-gap: 24px; margin: 8px 0 16px; }
+  .more-guides > div { break-inside: avoid; margin: 0 0 14px; }
+  .more-guides .mg-h { font-weight: 600; color: var(--ink); margin: 0 0 4px; }
+  .more-guides ul { list-style: none; padding: 0; margin: 0; }
+  .more-guides li { margin: 0 0 4px; }
+  @media (max-width: 900px) { .more-guides { columns: 2; } }
   @media (max-width: 640px) { .more-guides { columns: 1; } }
   .group-label { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 20px 0 -6px; }
   @media (max-width: 640px) {
@@ -300,7 +304,7 @@
     <a class="watch" href="https://www.youtube.com/watch?v=XoDydlcs2XQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/XoDydlcs2XQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>Watch</b><span class="t">Practical Guide to Essentials of Money Management</span><span class="m">Safeer · 44 min</span></span></a>
     <a class="watch" href="https://www.youtube.com/watch?v=O2xybIR9jzA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/O2xybIR9jzA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>Watch</b><span class="t">Islamic Principles of Wealth</span><span class="m">Sh. Umer · 1 hr 16 min</span></span></a>
   </div>
-  <p class="deeper"><b>Go deeper:</b> <a href="/guides/two-checking-accounts">Two checking accounts</a> · <a href="/guides/halal-high-yield-savings-account">Halal alternatives to a high-yield savings account</a></p>
+  <p class="deeper"><b>Go deeper:</b> <a href="/guides/split-your-paycheck">How to split your paycheck</a> · <a href="/guides/two-checking-accounts">Two checking accounts</a> · <a href="/guides/start-with-100-dollars">Only have $100?</a> · <a href="/guides/emergency-fund-without-interest">Emergency fund</a> · <a href="/guides/pay-off-debt-before-investing">Debt or invest first?</a> · <a href="/guides/halal-high-yield-savings-account">Halal alternatives to a high-yield savings account</a> · <a href="/guides/budgeting-golden-mean">Budgeting the Islamic way</a> · <a href="/guides/cost-of-coupons">The real cost of coupons</a></p>
 </section>
 
 <section id="words">
@@ -371,7 +375,7 @@
     <summary>Bitcoin</summary>
     <p>The world is struggling with currency devaluation. For those in the US, buying Bitcoin may serve as a hedge against inflation. How Bitcoin materializes into an actively used currency is still to be determined, but it could play a role in your portfolio.</p>
   </details>
-  <p class="deeper"><b>Go deeper:</b> <a href="/guides/halal-funds-we-recommend">The halal funds we recommend</a> · <a href="/guides/psychology-of-money-muslims">The Psychology of Money for Muslims</a></p>
+  <p class="deeper"><b>Go deeper:</b> <a href="/guides/how-to-start-investing-muslim">How to start investing</a> · <a href="/guides/halal-funds-we-recommend">The halal funds we recommend</a> · <a href="/guides/spus-vs-amana">SPUS vs Amana</a> · <a href="/guides/how-an-index-fund-works">How an index fund works</a> · <a href="/guides/active-vs-passive-investing">Active vs passive</a> · <a href="/guides/is-this-stock-halal">Is this stock halal?</a> · <a href="/guides/is-bitcoin-halal">Is Bitcoin halal?</a> · <a href="/guides/sticking-with-a-strategy">Sticking with a strategy</a> · <a href="/guides/staying-calm-when-markets-drop">When markets drop</a> · <a href="/guides/consistency-and-compounding">Compounding</a> · <a href="/guides/growth-vs-income-and-zakat">Net returns after zakat and tax</a> · <a href="/guides/psychology-of-money-muslims">The Psychology of Money for Muslims</a></p>
 </section>
 
 <section id="portfolio">
@@ -400,13 +404,14 @@
     <p class="pt-legend">Bars show each asset class as a share of your total. The number in brackets is its share of what's outside retirement accounts.</p>
   </div>
   <p class="small muted">Prefer a spreadsheet? <a id="pt-sheet" href="https://docs.google.com/spreadsheets/d/1y9zoInwUcup3vvZ9SqTnWdiNiY3KTtrsc2E_G9YS9W8/copy" target="_blank" rel="noopener">Make your own copy of our Google Sheet template</a>.</p>
+  <p class="deeper"><b>Go deeper:</b> <a href="/guides/halal-portfolio-in-10-minutes">Build a halal portfolio in 10 minutes</a> · <a href="/guides/helping-parents-income-investments">Helping your parents invest</a></p>
 </section>
 
 <section id="retirement">
   <h2>401(k) and IRA</h2>
   <div class="tldr"><b>Short answer</b>Put in at least enough to get your employer's full match, and choose the most stock-heavy fund on offer.</div>
   <p>A 401(k) is an account provided by employers for retirement that has many benefits and tax advantages. 401(k)s are funded directly from your paycheck, and many employers match contributions up to a certain threshold (typically 2–5%). Many 401(k)s only let you choose from a handful of Vanguard funds. If that's the case, pick the most tech-heavy, equity-based fund. This will be the most Shariah-compliant and the best long-term performer. If you can choose any stocks, see our <a href="#investing">recommended basket of stocks</a>.</p>
-  <p>Make sure to contribute at least the minimum needed for your employer's match (it's free money). The contribution limit is $23,500 a year for 2025 (there are exceptions if you are over 50).</p>
+  <p>Make sure to contribute at least the minimum needed for your employer's match (it's free money). The contribution limit is $25,500 a year for 2027, with more allowed if you are 50 or older. <a href="/guides/retirement-contribution-limits">All the 2027 limits</a>.</p>
   <details class="adv">
     <summary>Is your 401(k) with Fidelity?</summary>
     <p>Fidelity 401(k)s are more flexible in letting you choose your investments, depending on your employer's plan. Fidelity lets you open a BrokerageLink account tied to your 401(k), so you can invest in mutual funds and stocks beyond the basic target funds typically offered.</p>
@@ -414,8 +419,9 @@
   <details class="adv">
     <summary>Traditional or Roth, and the backdoor Roth IRA</summary>
     <p>There are two types of 401(k): Traditional (pre-tax contributions) and Roth (post-tax contributions). Contributions to a Traditional 401(k) can be deducted from your gross income that year, but you pay income tax when you withdraw at retirement. With a Roth 401(k), tax is paid up front, since you contribute post-tax dollars. A Roth 401(k) is great for young professionals, as you will probably earn more, and be in a higher tax bracket, later. You will also end up with a reduced zakat burden over time.</p>
-    <p>You can also open a Roth IRA yourself, but there are limits on how much you can contribute and how much you can earn ($236K married, $150K single adjusted gross income in 2025). If the income limit applies to you, use the backdoor Roth IRA: contribute to a Traditional IRA and then immediately roll it over to a Roth.</p>
+    <p>You can also open a Roth IRA yourself, but there are limits on how much you can contribute and how much you can earn (it starts phasing out at $250K married, $158K single modified adjusted gross income in 2027). If the income limit applies to you, use the backdoor Roth IRA: contribute to a Traditional IRA and then immediately roll it over to a Roth.</p>
   </details>
+  <p class="deeper"><b>Go deeper:</b> <a href="/guides/halal-401k-vanguard-fidelity">A halal 401(k)</a> · <a href="/guides/roth-ira-in-your-20s">A Roth IRA in your 20s</a> · <a href="/guides/backdoor-roth-ira">The backdoor Roth IRA</a> · <a href="/guides/retirement-contribution-limits">2027 limits</a> · <a href="/guides/investing-without-a-retirement-account">No retirement account?</a></p>
 </section>
 
 <section id="kids">
@@ -423,7 +429,7 @@
   <div class="tldr"><b>Short answer</b>Open an ESA at Saturna, split it between AMANX and AMAGX, and automate a monthly deposit.</div>
   <p>An Education Savings Account (ESA) lets you save for your children's education expenses. Money in an ESA grows tax-free: no taxes are paid on the gains. Contributions are limited to $2,000 a year per child. You're only eligible if your adjusted gross income is less than $110K for single filers or $220K for joint filers.</p>
   <p>You can open an account with <a href="https://www.saturna.com/individual/esa/education-savings-accounts" target="_blank" rel="noopener">Saturna</a> and invest 50/50 in Amana Income (AMANX) and Amana Growth (AMAGX). We highly recommend setting up automatic monthly contributions once you've opened the account.</p>
-  <p class="deeper"><b>Go deeper:</b> <a href="/guides/esa-vs-529-vs-custodial">ESA vs 529 vs custodial account</a> · <a href="/guides/custodial-account-vs-savings-account">Custodial account vs savings account</a></p>
+  <p class="deeper"><b>Go deeper:</b> <a href="/guides/open-esa-saturna">Open an ESA at Saturna</a> · <a href="/guides/esa-vs-529-vs-custodial">ESA vs 529 vs custodial account</a> · <a href="/guides/custodial-account-vs-savings-account">Custodial account vs savings account</a></p>
 </section>
 
 <section id="home">
@@ -456,7 +462,7 @@
   <div class="watches">
     <a class="watch" href="https://www.youtube.com/watch?v=yxCv4vqX6Zc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yxCv4vqX6Zc/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>Watch</b><span class="t">Zakat for Investors</span><span class="m">Sh. Umer</span></span></a>
   </div>
-  <p class="deeper"><b>Go deeper:</b> <a href="/guides/zakat-on-stocks-and-401k">Zakat on stocks and your 401(k)</a> · <a href="/guides/masjid-nonprofit-endowment">Endowments for masjids</a></p>
+  <p class="deeper"><b>Go deeper:</b> <a href="/guides/zakat-on-stocks-and-401k">Zakat on stocks and your 401(k)</a> · <a href="/guides/zakat-productive-wealth">Zakat and productive wealth</a> · <a href="/guides/donor-advised-funds-muslims">Donor-advised funds</a> · <a href="/guides/donate-stock-instead-of-cash">Donating stock</a> · <a href="/guides/masjid-nonprofit-endowment">Endowments for masjids</a></p>
 </section>
 
 <section id="wills">
@@ -473,20 +479,20 @@
 
   <h3>More questions or need advice?</h3>
   <p>Please <a href="mailto:info@muslim.finance">email us</a>. Email us to organize a halal personal finance session in your local community or with your group of friends.</p>
+  <p class="deeper"><b>Go deeper:</b> <a href="/guides/why-muslims-need-a-will">Why every Muslim family needs a will</a></p>
 </section>
 
 <footer>
   <p><b>More guides</b></p>
-  <ul class="more-guides">
-    <li><a href="/guides/two-checking-accounts">Save automatically with two checking accounts</a></li>
-    <li><a href="/guides/halal-high-yield-savings-account">Halal alternatives to a high-yield savings account</a></li>
-    <li><a href="/guides/halal-funds-we-recommend">The halal funds we recommend</a></li>
-    <li><a href="/guides/psychology-of-money-muslims">The Psychology of Money for Muslims</a></li>
-    <li><a href="/guides/custodial-account-vs-savings-account">Custodial account vs savings account</a></li>
-    <li><a href="/guides/esa-vs-529-vs-custodial">ESA vs 529 vs custodial account</a></li>
-    <li><a href="/guides/zakat-on-stocks-and-401k">Zakat on stocks and your 401(k)</a></li>
-    <li><a href="/guides/masjid-nonprofit-endowment">Endowments for masjids and nonprofits</a></li>
-  </ul>
+  <div class="more-guides">
+    <div><p class="mg-h">Basics</p><ul><li><a href="/guides/split-your-paycheck">How to split your paycheck</a></li><li><a href="/guides/two-checking-accounts">Two checking accounts</a></li><li><a href="/guides/start-with-100-dollars">Only have $100?</a></li><li><a href="/guides/emergency-fund-without-interest">Emergency fund</a></li><li><a href="/guides/pay-off-debt-before-investing">Debt or invest first?</a></li><li><a href="/guides/halal-high-yield-savings-account">Halal alternatives to a high-yield savings account</a></li><li><a href="/guides/budgeting-golden-mean">Budgeting the Islamic way</a></li><li><a href="/guides/cost-of-coupons">The real cost of coupons</a></li></ul></div>
+    <div><p class="mg-h">Investing</p><ul><li><a href="/guides/how-to-start-investing-muslim">How to start investing</a></li><li><a href="/guides/halal-funds-we-recommend">The halal funds we recommend</a></li><li><a href="/guides/spus-vs-amana">SPUS vs Amana</a></li><li><a href="/guides/how-an-index-fund-works">How an index fund works</a></li><li><a href="/guides/active-vs-passive-investing">Active vs passive</a></li><li><a href="/guides/is-this-stock-halal">Is this stock halal?</a></li><li><a href="/guides/is-bitcoin-halal">Is Bitcoin halal?</a></li><li><a href="/guides/sticking-with-a-strategy">Sticking with a strategy</a></li><li><a href="/guides/staying-calm-when-markets-drop">When markets drop</a></li><li><a href="/guides/consistency-and-compounding">Compounding</a></li><li><a href="/guides/growth-vs-income-and-zakat">Net returns after zakat and tax</a></li><li><a href="/guides/psychology-of-money-muslims">The Psychology of Money for Muslims</a></li></ul></div>
+    <div><p class="mg-h">Your portfolio</p><ul><li><a href="/guides/halal-portfolio-in-10-minutes">Build a halal portfolio in 10 minutes</a></li><li><a href="/guides/helping-parents-income-investments">Helping your parents invest</a></li></ul></div>
+    <div><p class="mg-h">401(k) and IRA</p><ul><li><a href="/guides/halal-401k-vanguard-fidelity">A halal 401(k)</a></li><li><a href="/guides/roth-ira-in-your-20s">A Roth IRA in your 20s</a></li><li><a href="/guides/backdoor-roth-ira">The backdoor Roth IRA</a></li><li><a href="/guides/retirement-contribution-limits">2027 limits</a></li><li><a href="/guides/investing-without-a-retirement-account">No retirement account?</a></li></ul></div>
+    <div><p class="mg-h">Kids</p><ul><li><a href="/guides/open-esa-saturna">Open an ESA at Saturna</a></li><li><a href="/guides/esa-vs-529-vs-custodial">ESA vs 529 vs custodial account</a></li><li><a href="/guides/custodial-account-vs-savings-account">Custodial account vs savings account</a></li></ul></div>
+    <div><p class="mg-h">Charity and zakat</p><ul><li><a href="/guides/zakat-on-stocks-and-401k">Zakat on stocks and your 401(k)</a></li><li><a href="/guides/zakat-productive-wealth">Zakat and productive wealth</a></li><li><a href="/guides/donor-advised-funds-muslims">Donor-advised funds</a></li><li><a href="/guides/donate-stock-instead-of-cash">Donating stock</a></li><li><a href="/guides/masjid-nonprofit-endowment">Endowments for masjids</a></li></ul></div>
+    <div><p class="mg-h">Wills</p><ul><li><a href="/guides/why-muslims-need-a-will">Why every Muslim family needs a will</a></li></ul></div>
+  </div>
   <p>*Affiliated with Cordoba Funds, a real estate fund co-managed by the author, Safeer Mohiuddin.</p>
   <p>Note: any investment is speculative. This guide is general information, not personal financial, tax or religious advice.</p>
   <p><a href="mailto:info@muslim.finance">Feedback?</a> · <a href="https://x.com/umer_khan" target="_blank" rel="noopener">Sh. Umer on X</a> · <a href="https://x.com/SafeerInvests" target="_blank" rel="noopener">Safeer on X</a></p>
