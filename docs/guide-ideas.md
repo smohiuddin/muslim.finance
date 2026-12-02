@@ -2,16 +2,16 @@
 
 Hidden guide pages under /guides, built from Safeer's Oscar topics, best posts and talks.
 The weekly loop picks from here when search data or a strong post supports it.
-Needs Sh. Umer's review before going live: anything that sets out a Shariah ruling (marked ⚑).
+Recommend only what Safeer or Sh. Umer have said in a recording or past writing. Anything that sets out a Shariah ruling (marked ⚑) needs Sh. Umer.
 
 ## Drafted (PR #1)
 1. Halal alternatives to a high-yield savings account
 2. The Psychology of Money: lessons for Muslims
 3. Custodial account vs savings account for kids
-4. Halal ETFs and funds compared (SPUS, HLAL, Amana)
+4. The halal funds we recommend (SPUS, Amana)
 5. Two checking accounts: saving without tracking every dollar
 6. Zakat on stocks, 401(k)s and retirement accounts ⚑
-7. How a masjid or nonprofit should run an endowment
+7. Endowments for masjids and Muslim nonprofits
 8. ESA vs 529 vs custodial account
 
 ## Money habits
@@ -27,7 +27,7 @@ Needs Sh. Umer's review before going live: anything that sets out a Shariah ruli
 16. How to start investing as a Muslim
 17. How an index fund works (the Apple weighting example)
 18. Active vs passive investing
-19. SPUS vs HLAL
+19. SPUS vs the Amana funds
 20. How to check if a stock is halal ⚑
 21. Build a halal portfolio in 10 minutes (ties to the tracker)
 22. Sticking with a strategy: values don't cost returns

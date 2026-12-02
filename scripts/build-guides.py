@@ -26,10 +26,10 @@ dict(
 slug="halal-high-yield-savings-account",
 title="Halal alternatives to a high-yield savings account",
 h1="Is there a halal high-yield savings account?",
-desc="Why a high-yield savings account is really a loan to a bank, and the halal places Muslims can keep emergency funds and short-term cash instead.",
+desc="Why a high-yield savings account is really a loan to a bank, where to keep your emergency fund and short-term cash instead, and why a real halal alternative doesn't exist yet.",
 section="basics", section_name="Basics",
-short="Not really. A high-yield savings account pays you interest for lending your money to the bank. Keep your emergency fund in a regular account that pays no interest, and keep money you won't need for a few years in halal investments instead.",
-related=["two-checking-accounts","halal-etfs-compared","psychology-of-money-muslims","custodial-account-vs-savings-account"],
+short="Not really. A high-yield savings account pays you interest for lending your money to the bank. Keep your emergency fund and anything you need in the next year in a regular account, and invest for long-term goals instead.",
+related=["two-checking-accounts","halal-funds-we-recommend","psychology-of-money-muslims","custodial-account-vs-savings-account"],
 body="""
 <p>Most people think of a high-yield savings account as cash sitting safely in a vault. It isn't. When you deposit money, you're lending it to the bank so it can lend it out again, and the "yield" is the interest the bank pays you for that loan. That's why the rate moves up and down with interest rates.</p>
 <p>So the honest answer to "is a high-yield savings account halal?" is no. The return is interest on a loan, which is riba. A higher rate or a nicer app doesn't change what it is.</p>
@@ -45,23 +45,16 @@ body="""
 
 <h2>The emergency fund: a plain account</h2>
 <p>Keep your emergency fund in a regular checking or savings account that pays no interest. Yes, inflation slowly eats at it. That's the price of having money you can reach the same day without taking any risk. Three months of expenses is enough for most people. If your income is irregular, build those three months before you invest anything.</p>
-<p>If an account you already have pays a small amount of interest, the common guidance is not to keep it for yourself: give it away to charity, without counting it as sadaqah. Ask a scholar you trust how they handle this.</p>
 
 <h2>Money for the next year: keep it out of the market</h2>
 <p>Anything you'll need within about 12 months shouldn't be in the stock market, halal or not. Markets can drop 20% in a few months, and you don't want to be forced to sell at the bottom to pay for a car or Hajj. A plain account is fine here too.</p>
 
-<h2>Money for a few years out: halal investments</h2>
-<p>This is where a high-yield savings account tempts people most, and where halal options are better than most people think. In ethical finance, a return comes from sharing in risk, not from lending. So the halal version of "earning something on my savings" is a lower-risk investment:</p>
-<ul>
-  <li><b>Sukuk funds.</b> Sukuk give you a share in real assets or projects instead of a loan. Funds such as Amana Participation (AMAPX) and the SP Funds sukuk ETF (SPSK) hold baskets of them. Their prices move, so they're not a bank account, but they're far steadier than stocks.</li>
-  <li><b>Income-focused halal funds.</b> Amana Income (AMANX) holds stable, dividend-paying companies. It moves more than a sukuk fund but less than a growth fund.</li>
-  <li><b>For money you won't touch for 5+ years:</b> a halal stock fund. See <a href="/guides/halal-etfs-compared">halal ETFs and funds compared</a>.</li>
-</ul>
-<p>None of these is guaranteed, and that's the point. A guaranteed return on money you lend is what makes interest interest.</p>
+<h2>Money for long-term goals: invest it</h2>
+<p>In an ethical finance system, to receive a reward you have to take part in the risk. So the halal way to grow money isn't a better savings rate. It's investing. For long-term goals like a down payment or retirement, I invest, and the easiest place to start is passively investing in halal funds. See <a href="/guides/halal-funds-we-recommend">the halal funds we recommend</a>.</p>
 
 <h2>Why there's no perfect product yet</h2>
-<p>A real halal alternative would be low risk, steady, pay a modest return and let you get your money out easily. Today's options are either debt-based under the hood or not different enough from a stock fund. I think this is one of the most important gaps in Muslim finance, and I expect better products to show up over the next few years.</p>
-<p>Until then, the simple system works: a plain account for the next 12 months, halal funds for anything longer.</p>
+<p>One of the most critical pieces of a debt-free financial system is a savings account alternative: low risk, low volatility, a modest return and easy to get your money out. All of the options today are either debt-based or not different enough. I think it's one of the most important gaps in Muslim finance.</p>
+<p>Until it's filled, keep it simple: a plain account for the next 12 months, and invest for anything longer.</p>
 """),
 
 # ------------------------------------------------------------------ 2
@@ -69,10 +62,10 @@ dict(
 slug="psychology-of-money-muslims",
 title="The Psychology of Money: lessons for Muslims",
 h1="The Psychology of Money: what to take from it as a Muslim",
-desc="Why The Psychology of Money by Morgan Housel is the first money book we'd hand anyone, and how its lessons line up with Islamic teachings on wealth.",
+desc="Why The Psychology of Money by Morgan Housel is the first money book we'd hand anyone, its main lessons, and how I put them into practice.",
 section="investing", section_name="Investing",
-short="If you read one book on money, make it The Psychology of Money by Morgan Housel. It's short, it isn't about spreadsheets, and its main ideas (behaviour beats knowledge, have enough, give compounding time) fit closely with how Islam treats wealth.",
-related=["two-checking-accounts","halal-etfs-compared","halal-high-yield-savings-account","masjid-nonprofit-endowment"],
+short="If you read one book on money, make it The Psychology of Money by Morgan Housel. It's short, it isn't about spreadsheets, and it's critical to understanding the role your behaviour plays in money and investing.",
+related=["two-checking-accounts","halal-funds-we-recommend","halal-high-yield-savings-account","masjid-nonprofit-endowment"],
 body="""
 <p>If I could hand a 22-year-old one book on money, it would be <a href="https://www.amazon.com/Psychology-Money-Timeless-lessons-happiness/dp/0857197681" target="_blank" rel="noopener">The Psychology of Money</a> by Morgan Housel. It isn't about picking stocks or building a budget. It's about how you behave with money, which matters far more than how much you know about it.</p>
 <p>Here are the ideas I keep coming back to, in my own words, and where I see them in our tradition.</p>
@@ -81,7 +74,7 @@ body="""
 <p>Plenty of people who know a lot about finance end up broke, and plenty with no training end up comfortable. The difference is behaviour: spending less than you earn, staying patient, not panicking. That's encouraging, because behaviour is something anyone can work on.</p>
 
 <h2>2. Know what "enough" is</h2>
-<p>Housel's sharpest point is that the hardest financial skill is getting the goalpost to stop moving. People who already have plenty risk it all chasing more. Islam names this directly: contentment (qana'ah) and gratitude, and a warning against wealth becoming the goal instead of a tool.</p>
+<p>Housel's sharpest point is that the hardest financial skill is getting the goalpost to stop moving. People who already have plenty risk it all chasing more.</p>
 
 <h2>3. Time is the most powerful force in investing</h2>
 <p>Most of the great investing results in history come from ordinary returns held for a very long time. Consistency and starting early beat finding the perfect stock. In practice: invest a fixed amount every month, and leave it alone.</p>
@@ -95,15 +88,15 @@ body="""
 <h2>6. Respect other people's time horizons</h2>
 <p>Prices move every day because of people with very different goals from yours. A trader's panic shouldn't change the plan of a family investing for 20 years. Know your own horizon and ignore the noise.</p>
 
-<h2>Where it lines up with Islamic teaching</h2>
+<h2>My three takeaways</h2>
 <ul>
-  <li><b>Balance.</b> The Quran describes the believers as neither wasteful nor stingy, but in between. The book's idea of "reasonable, not perfectly rational" money decisions is close to this.</li>
-  <li><b>Contentment.</b> Knowing what's enough is a spiritual discipline before it's a financial one.</li>
-  <li><b>Giving.</b> Charity doesn't make wealth smaller in the way that matters. Build giving into your system from the start, not as an afterthought.</li>
+  <li><b>Understand the psychology of money.</b> Your behaviour drives how you save, spend and invest.</li>
+  <li><b>Financial peace comes from a system,</b> not from tracking every dollar. Mine is two separate bank accounts.</li>
+  <li><b>Keep a balance between stingy and lavish,</b> so money works for you instead of the other way around.</li>
 </ul>
 
 <h2>Where to go from here</h2>
-<p>Read the book, then put the ideas into a simple system: a <a href="/guides/two-checking-accounts">two-account setup</a> so you don't track every dollar, a fixed monthly investment in a <a href="/guides/halal-etfs-compared">halal fund</a>, and a giving amount you decide once a year.</p>
+<p>Read the book, then put the ideas into a simple system: a <a href="/guides/two-checking-accounts">two-account setup</a> so you don't track every dollar, a fixed monthly investment in a <a href="/guides/halal-funds-we-recommend">halal fund</a>, and a set share of your income for giving.</p>
 """),
 
 # ------------------------------------------------------------------ 3
@@ -114,7 +107,7 @@ h1="A custodial account vs a savings account for your kids",
 desc="Why a kids' brokerage (custodial) account can grow to more than double a savings account over 18 years, how UTMA/UGMA accounts work, and how to invest one halal.",
 section="kids", section_name="Saving for your kids",
 short="$100 a month for 18 years is $21,600 in an account that earns nothing. The same $100 in a halal stock fund growing at 8% a year becomes roughly $48,000. A custodial brokerage account is how you do that in your child's name.",
-related=["esa-vs-529-vs-custodial","halal-etfs-compared","two-checking-accounts","psychology-of-money-muslims"],
+related=["esa-vs-529-vs-custodial","halal-funds-we-recommend","two-checking-accounts","psychology-of-money-muslims"],
 body="""
 <p>My daughter's account is deliberately not a bank account. Here's the math that convinced me.</p>
 <div class="box">
@@ -138,7 +131,7 @@ body="""
 </ul>
 
 <h2>What to invest in</h2>
-<p>For money that won't be touched for 10+ years, a broad halal stock fund is the simplest choice. SPUS, HLAL or Amana Growth (AMAGX) all work. See <a href="/guides/halal-etfs-compared">halal ETFs and funds compared</a> for the differences. Set up an automatic monthly contribution and leave it alone.</p>
+<p>Use the same halal funds we recommend for any long-term investing: SPUS, or Amana Growth (AMAGX) and Amana Income (AMANX). See <a href="/guides/halal-funds-we-recommend">the halal funds we recommend</a>. Set up an automatic monthly contribution and leave it alone.</p>
 
 <h2>Custodial account, ESA or 529?</h2>
 <p>If the money is for education and your income is under the limit, an ESA grows tax-free and is usually the better first stop. A custodial account is the flexible option: no income limit, no contribution limit, and the money can be used for anything that benefits your child. <a href="/guides/esa-vs-529-vs-custodial">ESA vs 529 vs custodial account</a> compares all three.</p>
@@ -152,46 +145,42 @@ body="""
 
 # ------------------------------------------------------------------ 4
 dict(
-slug="halal-etfs-compared",
-title="Halal ETFs and funds compared: SPUS, HLAL, Amana",
-h1="Halal ETFs and mutual funds compared",
-desc="SPUS, HLAL, UMMA, SPRE, SPSK and the Amana funds side by side: what each holds, who it suits, and how to choose a halal fund for your portfolio.",
+slug="halal-funds-we-recommend",
+title="The halal funds we recommend: SPUS and Amana",
+h1="Which halal funds should I invest in?",
+desc="The halal funds Sh. Umer and Safeer recommend (SPUS, Amana Growth and Amana Income), what's in Safeer's public portfolio, and how to start investing in them.",
 section="investing", section_name="Investing",
-short="For most people, one broad halal stock fund is enough: SPUS or HLAL for US companies, Amana Growth (AMAGX) if you prefer a managed mutual fund. Add a sukuk or income fund only if you want a steadier part of your portfolio.",
-related=["halal-high-yield-savings-account","custodial-account-vs-savings-account","psychology-of-money-muslims","zakat-on-stocks-and-401k"],
+short="Sh. Umer highly recommends SPUS. Safeer also recommends Amana Growth (AMAGX) and Amana Income (AMANX), and his own portfolio is public if you want to invest alongside him. Most of your money should be in funds, not individual stocks.",
+related=["psychology-of-money-muslims","custodial-account-vs-savings-account","two-checking-accounts","zakat-on-stocks-and-401k"],
 body="""
-<p>For decades, halal investing in the US meant the Amana mutual funds. In the 2000s, Shariah-screened index funds and ETFs came along, and today there are enough choices that people get stuck choosing. Here's how I think about them.</p>
+<p>For decades, halal investing in the US meant the Amana mutual funds. Then Shariah-filtered ETFs came along in the 2000s. Today there are more choices than most people need. Here are the ones we actually recommend.</p>
 
-<h2>How halal funds work</h2>
-<p>A halal fund starts from a normal list of companies and removes the ones that don't qualify: businesses in prohibited industries (conventional banking and insurance, alcohol, gambling, pork and similar), and companies with too much debt or interest income on their balance sheet. A Shariah board oversees the rules. What's left is still a diversified basket of real businesses, tilted toward companies with little debt, which often means more technology and healthcare.</p>
+<h2>How a halal fund works</h2>
+<p>A halal fund starts from a normal list of companies and removes the ones that don't qualify, such as businesses in prohibited industries and companies with too much debt. What's left is still a basket of many real businesses. An index fund also adjusts on its own: as a company like Apple grows, its share of the fund grows, so the index makes the buying decisions for you instead of you managing it.</p>
 
-<h2>The main options</h2>
-<div class="table-scroll"><table class="wide">
-  <tr><th>Fund</th><th>Type</th><th>What it holds</th><th>Good for</th></tr>
-  <tr><td><b>SPUS</b></td><td>ETF</td><td>Large US companies from the S&amp;P 500 that pass Shariah screens</td><td>A simple core US holding. Sh. Umer's pick</td></tr>
-  <tr><td><b>HLAL</b></td><td>ETF</td><td>A broader set of US companies, large and mid-size, that pass screens</td><td>A core US holding with more companies</td></tr>
-  <tr><td><b>UMMA</b></td><td>ETF</td><td>Screened companies outside the US</td><td>Adding international exposure</td></tr>
-  <tr><td><b>SPRE</b></td><td>ETF</td><td>Real estate companies (REITs) that pass screens</td><td>A real estate slice</td></tr>
-  <tr><td><b>SPSK</b></td><td>ETF</td><td>Sukuk (asset-backed Islamic certificates)</td><td>A steadier, lower-risk slice</td></tr>
-  <tr><td><b>AMAGX</b></td><td>Mutual fund</td><td>Amana Growth: actively picked growth companies, heavy in tech</td><td>A managed core holding; available in ESAs</td></tr>
-  <tr><td><b>AMANX</b></td><td>Mutual fund</td><td>Amana Income: stable, dividend-paying companies</td><td>A steadier stock holding</td></tr>
-  <tr><td><b>AMAPX</b></td><td>Mutual fund</td><td>Amana Participation: sukuk and similar</td><td>Lower-risk savings for a few years out</td></tr>
-</table></div>
-<p>Fees differ, and they change. ETFs are generally cheaper than mutual funds. Check each fund's current expense ratio on its own site before you buy.</p>
+<h2>Our picks</h2>
+<div class="box">
+  <h3>SPUS</h3>
+  <p>Shaykh Umer highly recommends SPUS, a Shariah-screened fund of large US companies.</p>
+  <h3>Amana Growth (AMAGX) and Amana Income (AMANX)</h3>
+  <p style="margin:0">Safeer recommends these alongside SPUS. Amana Growth invests more aggressively, mostly in tech companies. Amana Income invests in stable, dividend-paying companies. They're also what we suggest for a kids' ESA, split 50/50.</p>
+</div>
 
-<h2>How to choose</h2>
-<ol>
-  <li><b>Start with one broad stock fund.</b> SPUS or HLAL. Either is a fine core holding. The difference between them matters far less than investing every month.</li>
-  <li><b>Prefer a mutual fund, or investing through an ESA?</b> Amana Growth does the same job with a manager picking the companies.</li>
-  <li><b>Want it steadier?</b> Put part of your money in AMANX, a sukuk fund (SPSK, AMAPX) or both. The closer your goal, the bigger this part should be.</li>
-  <li><b>Want more spread?</b> Add a little UMMA (international) or SPRE (real estate). Optional.</li>
-</ol>
+<h2>What Safeer invests in</h2>
+<p>My <a href="https://m1.finance/gaua-1u2MbQ7" target="_blank" rel="noopener">portfolio is public</a>, and you can invest alongside me. About 65% is the top of QQQ (the biggest Nasdaq companies, mostly tech) with non-compliant stocks filtered out using Zoya. The other 35% is a few handpicked tech stocks. If you do follow it, subscribe to the newsletter so you get updates when it changes.</p>
 
-<h2>ETF or mutual fund?</h2>
-<p>ETFs trade like stocks, usually have lower fees and need no minimum. Mutual funds are priced once a day, often have a minimum to start, and are what many 401(k) and ESA plans offer. Use whichever your account allows.</p>
+<h2>Funds over individual stocks</h2>
+<p>Index and mutual funds have historically done better than a hand-picked basket of stocks, so put most of your money in funds. If you do want to check whether a stock is halal, <a href="https://zoya.finance" target="_blank" rel="noopener">Zoya</a> helps.</p>
 
-<h2>What matters more than the fund</h2>
-<p>Picking the "best" halal fund is worth a fraction of a percent. Sticking with your plan through ups and downs is worth far more. The extra return from optimizing is nothing next to the cost of selling in a panic. Pick one, automate a monthly amount, and check it a few times a year, not every day.</p>
+<h2>How to start</h2>
+<ul>
+  <li><b>Start small.</b> I think the easiest place to start is passively investing in the stock market. You can start with $10 to $100.</li>
+  <li><b>Invest every month, automatically.</b> Nobody can time the market. Set up automatic monthly contributions for most of your investing budget.</li>
+  <li><b>Stay long term, and stick with it.</b> The extra fraction of a percent from optimizing is nothing next to the cost of abandoning your plan in a downturn.</li>
+</ul>
+
+<h2>In a 401(k)</h2>
+<p>If your 401(k) only offers a handful of Vanguard funds, pick the most tech-heavy, stock-based fund. If it's with Fidelity, you may be able to open a BrokerageLink account and buy the funds above.</p>
 """),
 
 # ------------------------------------------------------------------ 5
@@ -202,7 +191,7 @@ h1="Two checking accounts: how to save without tracking every dollar",
 desc="A simple system for saving and giving: split your paycheck between two checking accounts so you never have to track every dollar. With a worked example.",
 section="basics", section_name="Basics",
 short="Split your paycheck: about two-thirds goes to an account that pays every bill, and the rest goes to a second account you don't spend from. From the second account you give, save and invest. No daily tracking, no budgeting app.",
-related=["halal-high-yield-savings-account","psychology-of-money-muslims","custodial-account-vs-savings-account","halal-etfs-compared"],
+related=["halal-high-yield-savings-account","psychology-of-money-muslims","custodial-account-vs-savings-account","halal-funds-we-recommend"],
 body="""
 <p>I run two checking accounts so I don't have to track every dollar. Financial peace doesn't come from logging every coffee. It comes from building a system once, so the right thing happens automatically.</p>
 
@@ -228,9 +217,9 @@ body="""
 <h2>What to do with the second account</h2>
 <p>I put about two-thirds of my income toward living expenses and split the rest roughly evenly three ways: about 11% to giving, 11% to investing and 11% to savings. You don't have to copy those numbers. The point is to decide once, then let it run.</p>
 <ul>
-  <li><b>Giving:</b> set an automatic monthly donation, or keep a running balance for zakat and sadaqah.</li>
-  <li><b>Savings:</b> build an emergency fund of about three months of expenses first. See <a href="/guides/halal-high-yield-savings-account">where to keep it</a>.</li>
-  <li><b>Investing:</b> an automatic monthly amount into a <a href="/guides/halal-etfs-compared">halal fund</a>.</li>
+  <li><b>Giving:</b> about 11% of my income.</li>
+  <li><b>Savings:</b> an emergency fund of about three months of expenses first, plus anything I'll need in the next year. See <a href="/guides/halal-high-yield-savings-account">where to keep it</a>.</li>
+  <li><b>Investing:</b> a fixed amount every month into a <a href="/guides/halal-funds-we-recommend">halal fund</a>. Even $10 a month builds the habit.</li>
 </ul>
 
 <h2>Why it works</h2>
@@ -251,8 +240,8 @@ title="Zakat on stocks, 401(k)s and retirement accounts",
 h1="How to calculate zakat on stocks, ETFs and your 401(k)",
 desc="How Muslims calculate zakat on stocks, ETFs, mutual funds and retirement accounts like a 401(k) or IRA: the main scholarly approaches and the calculators that help.",
 section="giving", section_name="Charity and zakat",
-short="Zakat is 2.5% of zakatable wealth you've held for a lunar year above the nisab. For long-term stock and fund holdings, many scholars allow paying on the company assets your shares represent rather than the full market value. For a 401(k) or IRA, scholars differ on whether to pay now or when you can access the money. Pick a method from a scholar you trust and use it every year.",
-related=["masjid-nonprofit-endowment","halal-etfs-compared","two-checking-accounts","custodial-account-vs-savings-account"],
+short="Zakat is 2.5% of zakatable wealth you've held for a lunar year above the nisab. How it applies to stocks, funds and retirement accounts depends on how you hold them, and scholars differ. Sh. Umer walks through it in his Zakat for Investors session, and the calculators below do the math.",
+related=["masjid-nonprofit-endowment","halal-funds-we-recommend","two-checking-accounts","custodial-account-vs-savings-account"],
 review=True,
 body="""
 <p>Zakat on cash is simple. Zakat on investments is where most people get stuck, because a share of a fund isn't cash and a 401(k) isn't money you can spend today. Here's how the main approaches work. For a full walkthrough, watch Sh. Umer's session below.</p>
@@ -262,7 +251,7 @@ body="""
 <ul>
   <li><b>Rate:</b> 2.5% of your zakatable wealth.</li>
   <li><b>When:</b> once a lunar year (hawl), on a date you choose and keep.</li>
-  <li><b>Threshold:</b> only if your total zakatable wealth is above the nisab, the value of a set amount of gold or silver. Many people use the silver nisab because it's lower and so more cautious.</li>
+  <li><b>Threshold:</b> only if your total zakatable wealth is above the nisab, the value of a set amount of gold or silver.</li>
 </ul>
 
 <h2>Stocks, ETFs and mutual funds</h2>
@@ -271,7 +260,7 @@ body="""
 <p>Your shares are treated like trade goods: pay 2.5% on their full market value on your zakat date.</p>
 <h3>If you hold for the long term</h3>
 <p>This is most people investing in index funds. When you hold for growth, you aren't trading the shares. You own a slice of companies. Many contemporary scholars allow you to pay zakat only on the zakatable assets of those companies (their cash, receivables and inventory), in proportion to your shares, rather than on the full market value.</p>
-<p>Since that's hard to work out yourself, a common shortcut is to pay on a fixed portion of the market value (often around 25 to 30%), or to use a calculator that estimates it for each fund. Others prefer to pay on the full value to be safe. Both are followed. Choose one method and stay consistent.</p>
+<p>That's hard to work out yourself. The calculators below estimate it for you, and Sh. Umer walks through how to apply it in his session above.</p>
 
 <h2>401(k), IRA and other retirement accounts</h2>
 <p>Here scholars differ more, because you can't freely use the money until retirement without taxes and penalties. The main views:</p>
@@ -279,7 +268,7 @@ body="""
   <li><b>Pay each year on what you could access today:</b> the balance minus the early-withdrawal penalty and the taxes you'd owe. Then apply the same stock rule as above to what's left.</li>
   <li><b>Pay when you get access,</b> treating the money as not fully in your possession until then. Some say to pay once for the past years at that point; others say to pay from then on.</li>
 </ol>
-<p>A Roth account has an extra detail: contributions (not gains) can usually be withdrawn without penalty, so they're more clearly yours. A Roth account can also reduce your zakat burden over time compared with keeping the same money in a taxable account, since what you'd owe in tax is already paid.</p>
+<p>A Roth account has an extra detail: contributions (not gains) can usually be withdrawn without penalty, so they're more clearly yours. A Roth account can also reduce your zakat burden over time.</p>
 
 <h2>Calculators that help</h2>
 <ul>
@@ -288,53 +277,27 @@ body="""
 </ul>
 
 <h2>Paying it</h2>
-<p>Donating appreciated stock instead of cash is often better for you: you can usually deduct the full market value and avoid capital gains tax. A donor-advised fund makes this easy. Ask whether the charity or fund you use is set up to distribute zakat to eligible recipients.</p>
+<p>We recommend <a href="http://charityvest.org" target="_blank" rel="noopener">CharityVest</a> to streamline your giving through a donor-advised fund. It also makes it easy to donate stocks, which lets you deduct the full market value and avoid capital gains tax from selling the shares.</p>
 """),
 
 # ------------------------------------------------------------------ 7
 dict(
 slug="masjid-nonprofit-endowment",
-title="How a masjid or Muslim nonprofit should run an endowment",
-h1="How a masjid or Muslim nonprofit should run an endowment",
-desc="Endowments are central to Islamic tradition but most US masjids and nonprofits get little guidance. The basics: spending policy, an investment policy statement, halal investments and governance.",
+title="Endowments for masjids and Muslim nonprofits",
+h1="Endowments for masjids and Muslim nonprofits",
+desc="Endowments have been core to Muslim tradition for centuries, yet most US masjids and nonprofits get almost no guidance on running one. Why that matters, and where to start.",
 section="giving", section_name="Charity and zakat",
-short="An endowment keeps the money it's given, invests it, and spends only a small share each year so the gift lasts. Write down the rules in an investment policy statement before you invest a dollar: how much you spend each year, what you invest in, and who decides.",
-related=["zakat-on-stocks-and-401k","halal-etfs-compared","psychology-of-money-muslims","two-checking-accounts"],
+short="An endowment keeps the money it's given, invests it, and spends from it over time so the gift lasts. Most Muslim nonprofits in the US get almost no education on running one. Start with a written investment policy statement.",
+related=["zakat-on-stocks-and-401k","halal-funds-we-recommend","psychology-of-money-muslims","two-checking-accounts"],
 body="""
-<p>Endowments (waqf) have been core to Muslim life for centuries. They funded schools, hospitals, wells and masjids that served communities for generations. Yet most Muslim nonprofits in the US get almost no education on how to run one. Many have a reserve fund sitting in a bank account, or a well-meaning board making investment decisions meeting by meeting.</p>
-<p>Here's what a well-run endowment looks like. In 2024 I started a nonprofit that helps organizations do exactly this, so these are the questions we work through with every board.</p>
+<p>Muslim nonprofits in the US get almost no education on how to run an endowment, even though endowments have been core to our faith and traditions for centuries. Waqf funded schools, hospitals, wells and masjids that served communities for generations.</p>
 
-<h2>What an endowment is (and isn't)</h2>
-<p>An endowment is money given to be kept, not spent. It's invested, and each year the organization spends a small, predictable share of it. Done well, it supports the mission forever and grows with time. A reserve fund for a rainy day or a building fund for next year's project are different: they're meant to be spent, so they should be invested much more cautiously, or not at all.</p>
+<h2>What an endowment is</h2>
+<p>An endowment is money given to be kept, not spent. It's invested, and the organization spends from it over time, so the gift keeps supporting the mission long after it was made. That's different from a building fund or a reserve that's meant to be spent.</p>
 
-<h2>1. Set a spending policy</h2>
-<p>Decide what share of the endowment you'll spend each year. Many endowments spend around 4 to 5% of a multi-year average balance. Using an average keeps the budget steady when markets jump around. Spend too much and the endowment slowly shrinks; spend too little and today's community misses out.</p>
-
-<h2>2. Write an investment policy statement (IPS)</h2>
-<p>An IPS is a short document the board approves once and reviews every year. It turns investing from a debate at every meeting into a set of rules. It covers:</p>
-<ul>
-  <li><b>Purpose and time horizon</b> of the money.</li>
-  <li><b>Spending policy:</b> what you take out each year and how it's calculated.</li>
-  <li><b>Shariah guidelines:</b> which screens apply and who confirms compliance.</li>
-  <li><b>Target mix of investments</b> and the ranges you'll rebalance within.</li>
-  <li><b>Who decides:</b> an investment committee, how often it meets, and what it reports to the board.</li>
-  <li><b>How you'll measure success,</b> and against what.</li>
-</ul>
-
-<h2>3. Invest for the long term, halal</h2>
-<p>An endowment's time horizon is forever, so most of it can be in growth investments: broad halal stock funds (see <a href="/guides/halal-etfs-compared">halal ETFs and funds compared</a>), plus steadier holdings like sukuk, and real assets such as real estate. Keep enough in steady, liquid holdings to cover a couple of years of spending, so you never have to sell in a downturn.</p>
-
-<h2>4. Governance matters as much as returns</h2>
-<ul>
-  <li>Keep the endowment in a separate account from operating money.</li>
-  <li>Put investment decisions with a small committee, not the whole board.</li>
-  <li>Report to donors once a year: value, what you spent and what it funded.</li>
-  <li>Follow donors' restrictions on their gifts.</li>
-</ul>
-
-<h2>Why it matters</h2>
-<p>A masjid that depends only on Ramadan fundraising is always one bad year away from cutting programs. An endowment, even a small one to start, turns generosity into something permanent. That's the idea behind waqf, and it works just as well today.</p>
-<p>If your organization wants help writing its investment policy, <a href="mailto:info@muslim.finance">email us</a>.</p>
+<h2>Where to start: an investment policy statement</h2>
+<p>An investment policy statement (IPS) is a short document the board approves that sets out how the endowment is invested, how much is spent from it, and who makes the decisions. It turns investing from a debate at every board meeting into a set of agreed rules.</p>
+<p>In 2024 I started a nonprofit that helps endowments with best practices and an IPS template, customized for each organization. If your masjid or nonprofit wants help, <a href="mailto:info@muslim.finance">email us</a>.</p>
 """),
 
 # ------------------------------------------------------------------ 8
@@ -344,8 +307,8 @@ title="ESA vs 529 vs custodial account for Muslim families",
 h1="ESA vs 529 vs custodial account: saving for your kids' education",
 desc="Coverdell ESA, 529 plan or custodial account? How each works, their limits and tax benefits, and which gives Muslim families halal investment options.",
 section="kids", section_name="Saving for your kids",
-short="If your income is under the limit, start with a Coverdell ESA: it grows tax-free and you can hold halal funds like Amana's. Above the limit, or for more than $2,000 a year, add a custodial account. A 529 has big tax benefits but most state plans offer few or no halal funds.",
-related=["custodial-account-vs-savings-account","halal-etfs-compared","two-checking-accounts","zakat-on-stocks-and-401k"],
+short="If your income is under the limit, open a Coverdell ESA: it grows tax-free and you can invest it 50/50 in Amana Income and Amana Growth. Above the limit, create a custodial account. Most 529 plans don't have good investment options.",
+related=["custodial-account-vs-savings-account","halal-funds-we-recommend","two-checking-accounts","zakat-on-stocks-and-401k"],
 body="""
 <p>Most parents hear "open a 529" and stop there. For Muslim families the question is different, because the account only helps if you can invest it in something halal. Here's how the three main options compare.</p>
 
@@ -364,18 +327,17 @@ body="""
 <p>The catch is the income limit: eligibility phases out as household income rises (check the current IRS limits), and the money generally has to be used by age 30.</p>
 
 <h2>529 plan: big benefits, few halal options</h2>
-<p>529 plans have high limits and real tax breaks, and many states add a deduction. But each plan offers a fixed menu chosen by the state, and most have no Shariah-compliant fund. Before opening one, look at the plan's actual fund list. If there's nothing you're comfortable holding, the tax benefit doesn't help you. Unused 529 money can now also be rolled into the child's Roth IRA, up to a lifetime limit.</p>
+<p>529 plans have high limits and real tax breaks, and many states add a deduction. But I think most 529s don't have good investment options, because the menu is set by the state, and few include a Shariah-compliant fund.</p>
 
 <h2>Custodial account: the flexible option</h2>
 <p>A custodial account is a brokerage account in your child's name. No income limit, no contribution limit, any investment, and the money can be used for anything that benefits your child, not just school. The trade-offs: no special tax benefit, it counts more heavily against financial aid, and your child takes control at 18 or 21. See <a href="/guides/custodial-account-vs-savings-account">custodial account vs savings account</a> for how much difference it makes.</p>
 
 <h2>What I'd do</h2>
 <ol>
-  <li>Under the income limit: open an ESA and contribute up to $2,000 a year per child, in halal funds.</li>
-  <li>Want to save more, or over the limit: add a custodial account with a halal stock fund.</li>
-  <li>Only consider a 529 if your state's plan offers a fund you're comfortable with.</li>
+  <li>Under the income limit: open an ESA with Saturna and invest 50/50 in Amana Income and Amana Growth.</li>
+  <li>Over the limit: create a custodial account.</li>
 </ol>
-<p>Whichever you choose, the habit matters most: a fixed amount every month, starting as early as you can.</p>
+<p>Either way, set up automatic monthly contributions once the account is open.</p>
 """),
 ]
 
