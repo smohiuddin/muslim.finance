@@ -45,8 +45,8 @@ body="""
   <li><b>Rate:</b> 2.5% a year.</li>
   <li><b>On what:</b> your idle wealth, the money that isn't being put to use. Your home, car, furniture and clothes don't count. (Why? See <a href="/guides/zakat-productive-wealth">zakat and productive wealth</a>.)</li>
   <li><b>When:</b> once a year, on your zakat due date. Whatever is in your bank account that day is zakatable, including any dividends and income that came in during the year.</li>
-  <li><b>Threshold (nisab):</b> scholars differ on whether to use the gold or silver nisab. Sh. Umer notes many follow Sh. Yusuf al-Qaradawi's view of the gold nisab. The calculators below show today's value.</li>
-  <li><b>Debts:</b> money you owe is subtracted. Money you've lent and expect to get back is added.</li>
+  <li><b>Threshold (nisab):</b> scholars differ on whether to use the gold or silver nisab. Sh. Umer uses the gold nisab, the value of 85 grams of gold, as many do following Sh. Yusuf al-Qaradawi. It changes with the gold price, and the calculators below show today's value.</li>
+  <li><b>Debts:</b> subtract what you owe that's due in the next 30 days, not your whole mortgage or long-term loan. Money you've lent and expect to get back is added.</li>
 </ul>
 
 <h2>Stocks, ETFs and mutual funds</h2>
@@ -59,7 +59,7 @@ body="""
 <p><b>If you trade</b> (buying to sell soon), your shares are more like merchandise, and you pay 2.5% on their full value. Calculators ask whether each holding is long-term or short-term for this reason.</p>
 
 <h2>401(k), IRA and other retirement accounts</h2>
-<p>Asked about a 401(k), Sh. Umer said it's treated just like stocks, generally speaking. Use the same calculator on the funds inside it.</p>
+<p>Asked about a 401(k), Sh. Umer said it's treated just like stocks, generally speaking. Use the same calculator on the funds inside it. It's due every year, not only when you retire, and amounts that haven't vested yet owe nothing. You can pay it from other money.</p>
 
 <h2>Calculate it</h2>
 <ul>
@@ -961,7 +961,7 @@ body="""
   <tr><td><b>Personal</b></td><td>The home you live in, furniture, clothing, cars, jewelry that is worn</td><td>Cash, crypto, gold and silver, collectibles and art bought to appreciate, money you're owed</td></tr>
   <tr><td><b>Business</b></td><td>Buildings in use, machinery, rented real estate, intangible assets</td><td>Cash, crypto, inventory, receivables, real estate held unused</td></tr>
 </table></div>
-<p>Money you owe (payables) is subtracted. Agriculture, livestock and buried treasure have their own zakat rules.</p>
+<p>Money you owe that's due in the next 30 days is subtracted, not your whole mortgage or long-term loan. Agriculture, livestock and buried treasure have their own zakat rules.</p>
 
 <h2>A few cases he answered</h2>
 <ul>
