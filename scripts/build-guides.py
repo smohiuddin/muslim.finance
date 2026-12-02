@@ -5,6 +5,9 @@ Run from the repo root: python3 scripts/build-guides.py guides
 Edit a guide here, then rebuild; do not hand-edit the generated HTML."""
 import html, json, sys, pathlib
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from guides_batch2 import GUIDES2, ZAKAT_STOCKS  # noqa: E402
+
 OUT = pathlib.Path(sys.argv[1])
 
 POSTHOG = """<script>
@@ -233,52 +236,8 @@ body="""
 <p>If you spend 30 minutes a day hunting coupons to save $10, you're trading about 182 hours a year for a few thousand dollars. There's a limit to how much you can cut, and no limit to how much you can grow your income. Get the system right, then put your energy into earning more.</p>
 """),
 
-# ------------------------------------------------------------------ 6
-dict(
-slug="zakat-on-stocks-and-401k",
-title="Zakat on stocks, 401(k)s and retirement accounts",
-h1="How to calculate zakat on stocks, ETFs and your 401(k)",
-desc="How Muslims calculate zakat on stocks, ETFs, mutual funds and retirement accounts like a 401(k) or IRA: the main scholarly approaches and the calculators that help.",
-section="giving", section_name="Charity and zakat",
-short="Zakat is 2.5% of zakatable wealth you've held for a lunar year above the nisab. How it applies to stocks, funds and retirement accounts depends on how you hold them, and scholars differ. Sh. Umer walks through it in his Zakat for Investors session, and the calculators below do the math.",
-related=["masjid-nonprofit-endowment","halal-funds-we-recommend","two-checking-accounts","custodial-account-vs-savings-account"],
-review=True,
-body="""
-<p>Zakat on cash is simple. Zakat on investments is where most people get stuck, because a share of a fund isn't cash and a 401(k) isn't money you can spend today. Here's how the main approaches work. For a full walkthrough, watch Sh. Umer's session below.</p>
-""" + watch("yxCv4vqX6Zc", "Zakat for Investors", "Sh. Umer") + """
-
-<h2>The basics</h2>
-<ul>
-  <li><b>Rate:</b> 2.5% of your zakatable wealth.</li>
-  <li><b>When:</b> once a lunar year (hawl), on a date you choose and keep.</li>
-  <li><b>Threshold:</b> only if your total zakatable wealth is above the nisab, the value of a set amount of gold or silver.</li>
-</ul>
-
-<h2>Stocks, ETFs and mutual funds</h2>
-<p>Scholars generally separate two kinds of investor.</p>
-<h3>If you trade (buy to sell soon)</h3>
-<p>Your shares are treated like trade goods: pay 2.5% on their full market value on your zakat date.</p>
-<h3>If you hold for the long term</h3>
-<p>This is most people investing in index funds. When you hold for growth, you aren't trading the shares. You own a slice of companies. Many contemporary scholars allow you to pay zakat only on the zakatable assets of those companies (their cash, receivables and inventory), in proportion to your shares, rather than on the full market value.</p>
-<p>That's hard to work out yourself. The calculators below estimate it for you, and Sh. Umer walks through how to apply it in his session above.</p>
-
-<h2>401(k), IRA and other retirement accounts</h2>
-<p>Here scholars differ more, because you can't freely use the money until retirement without taxes and penalties. The main views:</p>
-<ol>
-  <li><b>Pay each year on what you could access today:</b> the balance minus the early-withdrawal penalty and the taxes you'd owe. Then apply the same stock rule as above to what's left.</li>
-  <li><b>Pay when you get access,</b> treating the money as not fully in your possession until then. Some say to pay once for the past years at that point; others say to pay from then on.</li>
-</ol>
-<p>A Roth account has an extra detail: contributions (not gains) can usually be withdrawn without penalty, so they're more clearly yours. A Roth account can also reduce your zakat burden over time.</p>
-
-<h2>Calculators that help</h2>
-<ul>
-  <li><a href="https://www.seemyzakat.com" target="_blank" rel="noopener">See My Zakat</a>: a complete calculator for all kinds of wealth.</li>
-  <li><a href="https://app.zoya.finance/zakat" target="_blank" rel="noopener">Zoya</a>: built for stocks, ETFs and mutual funds.</li>
-</ul>
-
-<h2>Paying it</h2>
-<p>We recommend <a href="http://charityvest.org" target="_blank" rel="noopener">CharityVest</a> to streamline your giving through a donor-advised fund. It also makes it easy to donate stocks, which lets you deduct the full market value and avoid capital gains tax from selling the shares.</p>
-"""),
+# ------------------------------------------------------------------ 6 (zakat: see guides_batch2.ZAKAT_STOCKS)
+ZAKAT_STOCKS,
 
 # ------------------------------------------------------------------ 7
 dict(
@@ -341,6 +300,7 @@ body="""
 """),
 ]
 
+GUIDES += GUIDES2
 SLUGS = {g["slug"]: g for g in GUIDES}
 
 
