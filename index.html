@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>muslim.finance: a personal finance guide by Sh. Umer and Safeer</title>
+<meta name="description" content="A one-page halal personal finance guide: budgeting and saving, investing, 401(k)s and IRAs, education savings, buying a home, charity, zakat and wills. With a free portfolio tracker.">
+<link rel="canonical" href="https://muslim.finance/">
+<meta property="og:title" content="muslim.finance">
+<meta property="og:description" content="A one-page halal personal finance guide by Sh. Umer and Safeer.">
+<meta property="og:url" content="https://muslim.finance/">
+<meta name="theme-color" content="#0f5c57">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"muslim.finance","url":"https://muslim.finance/","description":"A personal finance guide by Sh. Umer and Safeer"}</script>
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister identify alias reset get_distinct_id opt_in_capturing opt_out_capturing has_opted_out_capturing".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init("phc_A6I7R9LMrQAJHZqSArGVSpp2jLl7mkF0aqcPvJyjpG8", { api_host: "https://us.i.posthog.com", person_profiles: "identified_only" });
+  posthog.register({ site: "muslim.finance" });
+</script>
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --ink: #1c2321;
+    --muted: #55605d;
+    --line: #e4e1d9;
+    --accent: #0f5c57;
+    --accent-soft: #e3f0ee;
+    --accent-ink: #ffffff;
+    --bar: #0f5c57;
+    --bar-2: #7fb3ad;
+    --radius: 10px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121615;
+      --surface: #1a201f;
+      --ink: #e8ecea;
+      --muted: #a3aeab;
+      --line: #2c3533;
+      --accent: #5fb8ae;
+      --accent-soft: #1d2e2c;
+      --accent-ink: #0d1312;
+      --bar: #5fb8ae;
+      --bar-2: #2f625d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 Inter, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.2; margin: 0; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+  header.hero { padding: 72px 0 40px; }
+  .hero h1 { font-size: 44px; letter-spacing: -0.01em; }
+  .hero p.tag { font-size: 20px; color: var(--muted); margin: 12px 0 0; }
+  .hero p.by { margin: 8px 0 0; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .btn {
+    display: inline-block; padding: 10px 18px; border-radius: 999px;
+    font-weight: 600; font-size: 15px; text-decoration: none;
+    background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent);
+  }
+  .btn.secondary { background: transparent; color: var(--accent); }
+
+  nav.toc {
+    position: sticky; top: 0; z-index: 5;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav.toc ul {
+    display: flex; gap: 2px; list-style: none; margin: 0 auto; padding: 10px 10px;
+    max-width: 760px; overflow-x: auto; scrollbar-width: none;
+  }
+  nav.toc ul::-webkit-scrollbar { display: none; }
+  nav.toc a {
+    display: block; white-space: nowrap; padding: 6px 10px; border-radius: 999px;
+    font-size: 14px; font-weight: 500; color: var(--muted); text-decoration: none;
+  }
+  nav.toc a:hover, nav.toc a.on { background: var(--accent-soft); color: var(--accent); }
+
+  section { padding: 48px 0 8px; }
+  section > h2 { font-size: 30px; margin-bottom: 8px; }
+  h3 { font-size: 21px; margin: 32px 0 8px; }
+  p { margin: 0 0 14px; }
+  ol, ul { padding-left: 22px; margin: 0 0 14px; }
+  li { margin-bottom: 6px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 20px 22px; margin: 16px 0;
+  }
+  .card h3 { margin-top: 0; }
+  blockquote {
+    margin: 16px 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--accent);
+    color: var(--muted); font-style: italic;
+  }
+  blockquote cite { display: block; font-style: normal; font-size: 15px; margin-top: 6px; }
+  details { border-top: 1px solid var(--line); padding: 12px 0; }
+  details:last-of-type { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin-top: 10px; }
+  .example { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; max-width: 320px; }
+  .example .n { font-variant-numeric: tabular-nums; text-align: right; }
+  .muted { color: var(--muted); }
+  .small { font-size: 14px; }
+
+  /* Portfolio tracker */
+  .pt-table { width: 100%; border-collapse: collapse; font-size: 15px; table-layout: fixed; }
+  .pt-table th:nth-child(1) { width: 27%; }
+  .pt-table th:nth-child(2) { width: 22%; }
+  .pt-table th:nth-child(3) { width: 20%; }
+  .pt-table th:nth-child(4) { width: 18%; }
+  .pt-table th:nth-child(5) { width: 8%; }
+  .pt-table th:nth-child(6) { width: 5%; }
+  .pt-table th { text-align: left; font-weight: 600; color: var(--muted); font-size: 13px; padding: 0 6px 6px; }
+  .pt-table td { padding: 4px 6px; vertical-align: middle; }
+  .pt-table input, .pt-table select {
+    -webkit-appearance: none; appearance: none;
+    width: 100%; height: 40px; font: inherit; font-size: 15px; color: var(--ink);
+    background-color: var(--bg); border: 1px solid var(--line); border-radius: 8px;
+    padding: 0 10px; box-shadow: none; margin: 0;
+  }
+  .pt-table select {
+    padding-right: 28px; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%238a9592' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 10px center;
+  }
+  .pt-table input:hover, .pt-table select:hover { border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+  .pt-table input:focus, .pt-table select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .pt-table input.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .pt-table td.pct { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
+  .pt-del { background: none; border: 0; color: var(--muted); cursor: pointer; font-size: 18px; width: 32px; height: 32px; border-radius: 8px; }
+  .pt-del:hover { background: var(--accent-soft); color: var(--ink); }
+  .pt-row-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 4px; }
+  .pt-row-actions button {
+    font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+    background: transparent; color: var(--accent); border: 1px solid var(--line);
+    border-radius: 999px; padding: 6px 14px;
+  }
+  .pt-totals { display: flex; flex-wrap: wrap; gap: 28px; margin: 18px 0 8px; }
+  .pt-totals div span { display: block; font-size: 13px; color: var(--muted); }
+  .pt-totals div strong { font-size: 24px; font-variant-numeric: tabular-nums; }
+  .pt-mix { margin-top: 14px; }
+  .pt-mix .row { display: grid; grid-template-columns: 110px 1fr 104px; gap: 10px; align-items: center; margin-bottom: 8px; font-size: 15px; }
+  .pt-mix .track { height: 10px; background: var(--accent-soft); border-radius: 999px; overflow: hidden; }
+  .pt-mix .fill { height: 100%; background: var(--bar); border-radius: 999px; }
+  .pt-mix .v { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .pt-legend { font-size: 13px; color: var(--muted); }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    header.hero { padding: 48px 0 28px; }
+    .hero h1 { font-size: 34px; }
+    section > h2 { font-size: 26px; }
+    .pt-table thead { display: none; }
+    .pt-table tr { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "n n" "c t" "b p"; gap: 6px; padding: 12px 0; border-bottom: 1px solid var(--line); align-items: center; }
+    .pt-table td { padding: 0; }
+    .pt-table td:nth-child(1) { grid-area: n; }
+    .pt-table td:nth-child(2) { grid-area: c; }
+    .pt-table td:nth-child(3) { grid-area: t; }
+    .pt-table td:nth-child(4) { grid-area: b; }
+    .pt-table td:nth-child(5) { grid-area: p; justify-self: start; padding-left: 8px; }
+    .pt-table td:nth-child(6) { grid-area: p; justify-self: end; }
+    .pt-mix .row { grid-template-columns: 90px 1fr 96px; }
+  }
+
+  /* Scannable blocks */
+  section + section { border-top: 1px solid var(--line); margin-top: 32px; }
+  .tldr {
+    background: var(--accent-soft); border-radius: var(--radius);
+    padding: 14px 18px; margin: 14px 0 24px; font-size: 17px;
+  }
+  .tldr b { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
+  .steps { list-style: none; padding: 0; margin: 20px 0 8px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; counter-reset: step; }
+  .steps li {
+    counter-increment: step; margin: 0; background: var(--surface);
+    border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 16px 14px;
+  }
+  .steps li::before {
+    content: counter(step); display: inline-grid; place-items: center;
+    width: 28px; height: 28px; border-radius: 50%; margin-bottom: 10px;
+    background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 14px;
+  }
+  .steps strong { display: block; font-size: 17px; margin-bottom: 2px; }
+  .steps span { display: block; font-size: 15px; color: var(--muted); line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 16px 0 20px; }
+  .tile {
+    display: block; background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 16px 18px; text-decoration: none; color: var(--ink);
+  }
+  a.tile:hover { border-color: var(--accent); }
+  .tile .tk { font-family: "Source Serif 4", Georgia, serif; font-size: 22px; font-weight: 600; color: var(--accent); }
+  .tile .who { display: block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 2px 0 6px; }
+  .tile p, .tile span.d { display: block; margin: 0; font-size: 15px; color: var(--muted); line-height: 1.5; }
+  .tile .nm { display: block; font-weight: 600; color: var(--accent); }
+  details.adv summary::after {
+    content: "Advanced"; margin-left: 10px; font-size: 11px; font-weight: 600; letter-spacing: .06em;
+    text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; vertical-align: 2px;
+  }
+  .start { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 3px 9px; margin-bottom: 10px; }
+  dl.words { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 16px 0 8px; }
+  dl.words div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  dl.words dt { font-weight: 600; }
+  dl.words dd { margin: 2px 0 0; font-size: 15px; color: var(--muted); line-height: 1.5; }
+  @media (max-width: 640px) { dl.words { grid-template-columns: 1fr; } }
+  .watches { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 16px 0 20px; }
+  .watch {
+    display: grid; grid-template-columns: 120px 1fr; gap: 12px; align-items: center;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 10px; text-decoration: none; color: var(--ink);
+  }
+  .watch:hover { border-color: var(--accent); }
+  .watch img { width: 120px; height: 68px; object-fit: cover; border-radius: 6px; display: block; background: var(--line); }
+  .watch b { display: block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .watch .t { display: block; font-weight: 600; font-size: 15px; line-height: 1.35; }
+  .watch .m { display: block; font-size: 13px; color: var(--muted); }
+  @media (max-width: 640px) { .watches { grid-template-columns: 1fr; } }
+  .group-label { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 20px 0 -6px; }
+  @media (max-width: 640px) {
+    .steps { grid-template-columns: 1fr 1fr; }
+    .grid { grid-template-columns: 1fr; }
+  }
+
+  footer { margin: 56px 0 0; padding: 28px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>muslim.finance</h1>
+    <p class="tag">“I have $X, what should I do?”</p>
+    <p class="by">A personal finance guide by <a href="http://shaykhumerkhan.com" target="_blank" rel="noopener">Sh. Umer</a> and <a href="http://safeer.me" target="_blank" rel="noopener">Safeer</a>.</p>
+    <div class="actions">
+      <a class="btn" href="https://101finance.substack.com" target="_blank" rel="noopener">Our newsletter</a>
+      <a class="btn secondary" href="#portfolio">Track your portfolio</a>
+      <a class="btn secondary" href="https://m1.finance/HHzBmLDxgpLE" target="_blank" rel="noopener">Safeer's portfolio</a>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <ul>
+    <li><a href="#basics">Basics</a></li>
+    <li><a href="#words">Terms</a></li>
+    <li><a href="#investing">Investing</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#retirement">401(k) &amp; IRA</a></li>
+    <li><a href="#kids">Kids</a></li>
+    <li><a href="#home">Buying a home</a></li>
+    <li><a href="#giving">Charity &amp; zakat</a></li>
+    <li><a href="#wills">Wills</a></li>
+  </ul>
+</nav>
+
+<main class="wrap">
+
+<section id="basics">
+  <span class="start">Start here</span>
+  <h2>Keys to financial peace</h2>
+  <p class="muted">Six steps, in order. Start at the first one you haven't done yet.</p>
+  <ol class="steps">
+    <li><strong>Budget</strong><span>Know where your money goes. Budget and save first, then invest.</span></li>
+    <li><strong>Save 20%</strong><span>Of your salary, every month. <a href="#save">Here's how</a>.</span></li>
+    <li><strong>Clear debt</strong><span>Pay off debt before you invest.</span></li>
+    <li><strong>Get the 401(k) match</strong><span>Free money, plus tax advantages. <a href="#retirement">More</a>.</span></li>
+    <li><strong>Set goals</strong><span>A house, tuition, Hajj. Know what you're saving for.</span></li>
+    <li><strong>Invest</strong><span>Simple, halal and long term. <a href="#investing">Our strategy</a>.</span></li>
+  </ol>
+
+  <div class="card" id="save">
+    <h3>How to save subconsciously</h3>
+    <ol>
+      <li>Create a monthly budget (rent, car payment, etc.) and add a buffer for miscellaneous spending.</li>
+      <li>Create a secondary checking account (it won't collect interest and has no restrictions on transfers).</li>
+      <li>Split your direct-deposit paycheck. The budget goes to the main account and the rest to the other.</li>
+      <li>Pay all expenses from your main account and forget about the other one.</li>
+      <li>Have a big expense or emergency? Borrow from your other account.</li>
+    </ol>
+    <p class="muted small">Example: salary $70K, paycheck after taxes and 401(k): $4,000.</p>
+    <div class="example small">
+      <span>Main account</span><span class="n">$3,000</span>
+      <span>Secondary account</span><span class="n">$1,000</span>
+    </div>
+  </div>
+  <div class="watches">
+    <a class="watch" href="https://www.youtube.com/watch?v=XoDydlcs2XQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/XoDydlcs2XQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>Watch</b><span class="t">Practical Guide to Essentials of Money Management</span><span class="m">Safeer · 44 min</span></span></a>
+    <a class="watch" href="https://www.youtube.com/watch?v=O2xybIR9jzA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/O2xybIR9jzA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>Watch</b><span class="t">Islamic Principles of Wealth</span><span class="m">Sh. Umer · 1 hr 16 min</span></span></a>
+  </div>
+</section>
+
+<section id="words">
+  <h2>Words to know</h2>
+  <p class="muted">New to this? These come up again and again below.</p>
+  <dl class="words">
+    <div><dt>Riba</dt><dd>Interest. Islam forbids paying or earning it, which is why this guide avoids loans, bonds and savings interest.</dd></div>
+    <div><dt>Index fund or ETF</dt><dd>One purchase that holds many companies at once, so you're not betting on a single stock.</dd></div>
+    <div><dt>Mutual fund</dt><dd>Like an ETF, but run by managers who pick the companies. Amana's funds are halal mutual funds.</dd></div>
+    <div><dt>401(k)</dt><dd>A retirement account through your job, funded straight from your paycheck, with tax benefits.</dd></div>
+    <div><dt>Employer match</dt><dd>Money your employer adds when you contribute to your 401(k), usually 2–5% of your pay. Free money.</dd></div>
+    <div><dt>IRA</dt><dd>A retirement account you open yourself, outside of work.</dd></div>
+    <div><dt>Traditional vs Roth</dt><dd>Traditional: pay tax later, when you withdraw. Roth: pay tax now, and withdrawals in retirement are tax-free.</dd></div>
+    <div><dt>Zakat</dt><dd>The obligatory yearly charity of 2.5% on wealth you've held for a lunar year above the minimum (nisab).</dd></div>
+    <div><dt>Donor-advised fund</dt><dd>An account you give to once, get the tax deduction for, and then send to charities over time.</dd></div>
+    <div><dt>ESA</dt><dd>An Education Savings Account: saves for your children's schooling, and the growth isn't taxed.</dd></div>
+  </dl>
+</section>
+
+<section id="investing">
+  <h2>Keys to investing</h2>
+  <div class="tldr"><b>Short answer</b>Pick a halal fund, invest a fixed amount every month, and hold it for decades.</div>
+  <ol>
+    <li>Decide your Islamic principles and stick with them.</li>
+    <li>Keep it simple and to what you know.</li>
+    <li>Long term rather than short term.</li>
+  </ol>
+  <blockquote>
+    Few things matter more in investing than understanding your own time horizon and not being persuaded by the price actions caused by people with different time horizons.
+    <cite>Morgan Housel, <a href="https://www.collaborativefund.com/uploads/Collaborative%20Fund%20Bubbles.pdf" target="_blank" rel="noopener">The Reasonable Formation of Unreasonable Things</a> (a must-read, and short)</cite>
+  </blockquote>
+
+  <h3>Understanding money</h3>
+  <p>We recommend reading <a href="https://www.amazon.com/Psychology-Money-Timeless-lessons-happiness/dp/0857197681" target="_blank" rel="noopener">The Psychology of Money</a> by Morgan Housel. It is critical to understanding the role your behavior plays in money and investing.</p>
+
+  <h3>What should I invest in the stock market?</h3>
+  <div class="grid">
+    <div class="tile"><span class="tk">SPUS</span><span class="who">Sh. Umer's pick</span><p>A Shariah-screened fund of large US companies. Shaykh Umer highly recommends it.</p></div>
+    <a class="tile" href="https://m1.finance/gaua-1u2MbQ7" target="_blank" rel="noopener"><span class="tk">Safeer's basket</span><span class="who">Public portfolio</span><p>65% the top of <span class="nm" style="display:inline">QQQ</span> (Nasdaq's biggest tech companies) with non-compliant stocks filtered out using Zoya; 35% handpicked tech stocks.</p></a>
+    <a class="tile" href="https://www.saturna.com/amana/growth-fund#/overview" target="_blank" rel="noopener"><span class="tk">AMAGX</span><span class="who">Amana Growth</span><p>Invests more aggressively, mostly in tech companies.</p></a>
+    <a class="tile" href="https://www.saturna.com/amana/income-fund#/overview" target="_blank" rel="noopener"><span class="tk">AMANX</span><span class="who">Amana Income</span><p>Stable, dividend-paying companies.</p></a>
+  </div>
+  <p>You can invest alongside Safeer by copying his public portfolio. If you do, please subscribe to our <a href="https://safeer.substack.com/subscribe" target="_blank" rel="noopener">investing newsletter</a> so you get the latest updates.</p>
+  <details class="adv">
+    <summary>Why so much tech?</summary>
+    <p>Technology stocks have performed and will continue to perform well in the next few decades. These companies are fast growing due to the digital landscape and have much better profit margins.</p>
+  </details>
+  <p>If you have a Fidelity 401(k), see the <a href="#retirement">401(k) section</a> on how you can invest in these there. <a href="https://investroo.com/" target="_blank" rel="noopener">Zoya</a> helps you find halal stocks.</p>
+
+  <div class="watches">
+    <a class="watch" href="https://www.youtube.com/watch?v=06yuCTuoavA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/06yuCTuoavA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>Watch</b><span class="t">Building a High Performance Portfolio</span><span class="m">Talk · 1 hr 58 min</span></span></a>
+    <a class="watch" href="https://www.youtube.com/watch?v=5fqHjJV71wY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/5fqHjJV71wY/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>Watch</b><span class="t">Do We Have Halal Finance?</span><span class="m">With Sh. Joe Bradford · 1 hr</span></span></a>
+  </div>
+  <details>
+    <summary>Should I buy individual stocks?</summary>
+    <p>Index and mutual funds have historically performed better than a selected basket of stocks. It is highly recommended to invest most of your money in these types of funds.</p>
+  </details>
+  <details>
+    <summary>When should I invest?</summary>
+    <p>There will always be ups and downs, and nobody can time the market. We recommend setting up automatic monthly contributions for the majority of your investing budget.</p>
+  </details>
+
+  <details class="adv">
+    <summary>Balancing investments beyond stocks</summary>
+    <p>Many focus only on the stock market when thinking about investing. Consider investing in other avenues such as real estate. Real estate forces you to be long term and there are many tax benefits. When evaluating rental properties and funds, prioritize cash flow with some appreciation rather than just appreciation.</p>
+  </details>
+  <details class="adv">
+    <summary>Bitcoin</summary>
+    <p>The world is struggling with currency devaluation. For those in the US, buying Bitcoin may serve as a hedge against inflation. How Bitcoin materializes into an actively used currency is still to be determined, but it could play a role in your portfolio.</p>
+  </details>
+</section>
+
+<section id="portfolio">
+  <h2>Track your portfolio</h2>
+  <p>List every account you have, and see your total, your mix of stocks, cash, real estate and alternatives, and how much of it sits outside retirement accounts. It stays in your browser: nothing you type here is sent anywhere.</p>
+
+  <div class="card">
+    <table class="pt-table" aria-label="Your accounts">
+      <thead>
+        <tr><th>Account</th><th>Asset class</th><th>Type</th><th>Balance</th><th>Share</th><th></th></tr>
+      </thead>
+      <tbody id="pt-rows"></tbody>
+    </table>
+    <div class="pt-row-actions">
+      <button type="button" id="pt-add">+ Add account</button>
+      <button type="button" id="pt-example">Show an example</button>
+      <button type="button" id="pt-clear">Clear</button>
+    </div>
+
+    <div class="pt-totals">
+      <div><span>Total</span><strong id="pt-total">$0</strong></div>
+      <div><span>Outside retirement</span><strong id="pt-nonret">$0</strong></div>
+    </div>
+
+    <div class="pt-mix" id="pt-mix" aria-live="polite"></div>
+    <p class="pt-legend">Bars show each asset class as a share of your total. The number in brackets is its share of what's outside retirement accounts.</p>
+  </div>
+  <p class="small muted">Prefer a spreadsheet? <a id="pt-sheet" href="https://docs.google.com/spreadsheets/d/1y9zoInwUcup3vvZ9SqTnWdiNiY3KTtrsc2E_G9YS9W8/copy" target="_blank" rel="noopener">Make your own copy of our Google Sheet template</a>.</p>
+</section>
+
+<section id="retirement">
+  <h2>401(k) and IRA</h2>
+  <div class="tldr"><b>Short answer</b>Put in at least enough to get your employer's full match, and choose the most stock-heavy fund on offer.</div>
+  <p>A 401(k) is an account provided by employers for retirement that has many benefits and tax advantages. 401(k)s are funded directly from your paycheck, and many employers match contributions up to a certain threshold (typically 2–5%). Many 401(k)s only let you choose from a handful of Vanguard funds. If that's the case, pick the most tech-heavy, equity-based fund. This will be the most Shariah-compliant and the best long-term performer. If you can choose any stocks, see our <a href="#investing">recommended basket of stocks</a>.</p>
+  <p>Make sure to contribute at least the minimum needed for your employer's match (it's free money). The contribution limit is $23,500 a year for 2025 (there are exceptions if you are over 50).</p>
+  <details class="adv">
+    <summary>Is your 401(k) with Fidelity?</summary>
+    <p>Fidelity 401(k)s are more flexible in letting you choose your investments, depending on your employer's plan. Fidelity lets you open a BrokerageLink account tied to your 401(k), so you can invest in mutual funds and stocks beyond the basic target funds typically offered.</p>
+  </details>
+  <details class="adv">
+    <summary>Traditional or Roth, and the backdoor Roth IRA</summary>
+    <p>There are two types of 401(k): Traditional (pre-tax contributions) and Roth (post-tax contributions). Contributions to a Traditional 401(k) can be deducted from your gross income that year, but you pay income tax when you withdraw at retirement. With a Roth 401(k), tax is paid up front, since you contribute post-tax dollars. A Roth 401(k) is great for young professionals, as you will probably earn more, and be in a higher tax bracket, later. You will also end up with a reduced zakat burden over time.</p>
+    <p>You can also open a Roth IRA yourself, but there are limits on how much you can contribute and how much you can earn ($236K married, $150K single adjusted gross income in 2025). If the income limit applies to you, use the backdoor Roth IRA: contribute to a Traditional IRA and then immediately roll it over to a Roth.</p>
+  </details>
+</section>
+
+<section id="kids">
+  <h2>Saving for your kids' education</h2>
+  <div class="tldr"><b>Short answer</b>Open an ESA at Saturna, split it between AMANX and AMAGX, and automate a monthly deposit.</div>
+  <p>An Education Savings Account (ESA) lets you save for your children's education expenses. Money in an ESA grows tax-free: no taxes are paid on the gains. Contributions are limited to $2,000 a year per child. You're only eligible if your adjusted gross income is less than $110K for single filers or $220K for joint filers.</p>
+  <p>You can open an account with <a href="https://www.saturna.com/individual/esa/education-savings-accounts" target="_blank" rel="noopener">Saturna</a> and invest 50/50 in Amana Income (AMANX) and Amana Growth (AMAGX). We highly recommend setting up automatic monthly contributions once you've opened the account.</p>
+</section>
+
+<section id="home">
+  <h2>Buying a home</h2>
+  <p class="group-label">Preferred</p>
+  <div class="grid">
+    <a class="tile" href="https://neeyah.com" target="_blank" rel="noopener"><span class="nm">Neeyah*</span><span class="d">neeyah.com</span></a>
+    <a class="tile" href="http://www.ameenhousing.com" target="_blank" rel="noopener"><span class="nm">Ameen Housing</span><span class="d">ameenhousing.com</span></a>
+  </div>
+  <p class="group-label">Also good</p>
+  <div class="grid">
+    <a class="tile" href="http://www.myuif.com" target="_blank" rel="noopener"><span class="nm">UIF</span><span class="d">myuif.com</span></a>
+    <a class="tile" href="https://www.guidanceresidential.com" target="_blank" rel="noopener"><span class="nm">Guidance</span><span class="d">guidanceresidential.com</span></a>
+    <a class="tile" href="https://www.devonbank.com" target="_blank" rel="noopener"><span class="nm">Devon</span><span class="d">devonbank.com</span></a>
+  </div>
+  <div class="watches">
+    <a class="watch" href="https://www.youtube.com/watch?v=jGUdGaMrZtI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/jGUdGaMrZtI/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>Watch</b><span class="t">How Halal are Islamic Mortgages?</span><span class="m">Sh. Umer · 1 hr 28 min</span></span></a>
+  </div>
+</section>
+
+<section id="giving">
+  <h2>Charity and zakat</h2>
+  <div class="tldr"><b>Short answer</b>Give through a donor-advised fund, donate stock instead of cash when you can, and use a calculator for zakat.</div>
+  <p>We highly recommend using <a href="http://charityvest.org" target="_blank" rel="noopener">CharityVest</a> to streamline your donations through a donor-advised fund. CharityVest also makes it easy to donate stocks, which lets you take a deduction on the full market value and avoid capital gains taxes from selling shares.</p>
+  <h3>Zakat calculators</h3>
+  <div class="grid">
+    <a class="tile" href="https://www.seemyzakat.com" target="_blank" rel="noopener"><span class="nm">See My Zakat</span><span class="d">A complete, comprehensive calculator.</span></a>
+    <a class="tile" href="https://app.zoya.finance/zakat" target="_blank" rel="noopener"><span class="nm">Zoya</span><span class="d">For stocks, ETFs and mutual funds.</span></a>
+  </div>
+  <div class="watches">
+    <a class="watch" href="https://www.youtube.com/watch?v=yxCv4vqX6Zc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yxCv4vqX6Zc/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>Watch</b><span class="t">Zakat for Investors</span><span class="m">Sh. Umer</span></span></a>
+  </div>
+</section>
+
+<section id="wills">
+  <h2>Wills and estate planning</h2>
+  <div class="grid">
+    <a class="tile" href="https://shariawiz.sjv.io/gOjBaA" target="_blank" rel="noopener"><span class="nm">ShariaWiz</span><span class="d">Islamic wills online.</span></a>
+    <a class="tile" href="https://islamicinheritance.com/free-templates-vault/" target="_blank" rel="noopener"><span class="nm">Islamic Inheritance</span><span class="d">Free will templates.</span></a>
+    <a class="tile" href="https://www.mywassiyah.com/" target="_blank" rel="noopener"><span class="nm">MyWassiyah</span><span class="d">Islamic wills and estate plans.</span></a>
+  </div>
+  <h3>Student loans</h3>
+  <ul>
+    <li><a href="http://acceducate.org" target="_blank" rel="noopener">A Continuous Charity</a></li>
+  </ul>
+
+  <h3>More questions or need advice?</h3>
+  <p>Please <a href="mailto:info@muslim.finance">email us</a>. Email us to organize a halal personal finance session in your local community or with your group of friends.</p>
+</section>
+
+<footer>
+  <p>*Affiliated with Cordoba Funds, a real estate fund co-managed by the author, Safeer Mohiuddin.</p>
+  <p>Note: any investment is speculative. This guide is general information, not personal financial, tax or religious advice.</p>
+  <p><a href="mailto:info@muslim.finance">Feedback?</a> · <a href="https://x.com/umer_khan" target="_blank" rel="noopener">Sh. Umer on X</a> · <a href="https://x.com/SafeerInvests" target="_blank" rel="noopener">Safeer on X</a></p>
+</footer>
+
+</main>
+
+<script>
+(() => {
+  const CLASSES = ["Stocks", "Cash", "Real Estate", "Alternatives", "Bonds/Sukuk"];
+  const TYPES = ["401(k)", "Roth IRA", "Traditional IRA", "Regular", "HSA", "ESA"];
+  const RETIREMENT = new Set(["401(k)", "Roth IRA", "Traditional IRA"]);
+  const KEY = "mf_portfolio_v1";
+  const EXAMPLE = [
+    { name: "Roth IRA", cls: "Stocks", type: "Roth IRA", bal: 25000 },
+    { name: "Work 401(k)", cls: "Stocks", type: "401(k)", bal: 60000 },
+    { name: "Brokerage", cls: "Stocks", type: "Regular", bal: 40000 },
+    { name: "Emergency fund", cls: "Cash", type: "Regular", bal: 15000 },
+    { name: "Real estate fund", cls: "Real Estate", type: "Regular", bal: 20000 },
+    { name: "Bitcoin", cls: "Alternatives", type: "Regular", bal: 3000 },
+  ];
+  const $ = (id) => document.getElementById(id);
+  const money = (n) => "$" + Math.round(n).toLocaleString("en-US");
+  const pct = (n, d) => (d > 0 ? ((n / d) * 100).toFixed(1) + "%" : "–");
+
+  let rows;
+  try { rows = JSON.parse(localStorage.getItem(KEY) || "null"); } catch { rows = null; }
+  if (!Array.isArray(rows) || !rows.length) rows = EXAMPLE.map((r) => ({ ...r }));
+
+  let used = false;
+  const save = () => {
+    try { localStorage.setItem(KEY, JSON.stringify(rows)); } catch {}
+    if (!used) { used = true; window.posthog && posthog.capture("portfolio_tool_used"); }
+  };
+
+  const opt = (list, v) => list.map((o) => `<option${o === v ? " selected" : ""}>${o}</option>`).join("");
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  function render() {
+    $("pt-rows").innerHTML = rows.map((r, i) => `
+      <tr data-i="${i}">
+        <td class="name"><input aria-label="Account name" data-k="name" value="${esc(r.name)}" placeholder="Account"></td>
+        <td><select aria-label="Asset class" data-k="cls">${opt(CLASSES, r.cls)}</select></td>
+        <td><select aria-label="Account type" data-k="type">${opt(TYPES, r.type)}</select></td>
+        <td><input class="num" aria-label="Balance" data-k="bal" inputmode="decimal" value="${r.bal ? Math.round(r.bal).toLocaleString("en-US") : ""}" placeholder="0"></td>
+        <td class="pct" data-pct></td>
+        <td><button type="button" class="pt-del" aria-label="Remove account" data-del>×</button></td>
+      </tr>`).join("");
+    totals();
+  }
+
+  function totals() {
+    const total = rows.reduce((s, r) => s + (r.bal || 0), 0);
+    const outside = rows.filter((r) => !RETIREMENT.has(r.type));
+    const nonret = outside.reduce((s, r) => s + (r.bal || 0), 0);
+    $("pt-total").textContent = money(total);
+    $("pt-nonret").textContent = money(nonret);
+    document.querySelectorAll("#pt-rows tr").forEach((tr) => {
+      const r = rows[tr.dataset.i];
+      tr.querySelector("[data-pct]").textContent = pct(r.bal || 0, total);
+    });
+    $("pt-mix").innerHTML = CLASSES.map((c) => {
+      const all = rows.filter((r) => r.cls === c).reduce((s, r) => s + (r.bal || 0), 0);
+      if (!all) return "";
+      const out = outside.filter((r) => r.cls === c).reduce((s, r) => s + (r.bal || 0), 0);
+      const w = total ? (all / total) * 100 : 0;
+      return `<div class="row"><span>${c}</span><div class="track"><div class="fill" style="width:${w.toFixed(1)}%"></div></div><span class="v">${w.toFixed(0)}% <span class="muted small">(${nonret ? Math.round((out / nonret) * 100) : 0}%)</span></span></div>`;
+    }).join("");
+  }
+
+  $("pt-rows").addEventListener("input", (e) => {
+    const k = e.target.dataset.k; if (!k) return;
+    const r = rows[e.target.closest("tr").dataset.i];
+    r[k] = k === "bal" ? Number(String(e.target.value).replace(/[^0-9.]/g, "")) || 0 : e.target.value;
+    save(); totals();
+  });
+  $("pt-rows").addEventListener("change", (e) => {
+    if (e.target.dataset.k === "bal") render();
+  });
+  $("pt-rows").addEventListener("click", (e) => {
+    if (!e.target.closest("[data-del]")) return;
+    rows.splice(Number(e.target.closest("tr").dataset.i), 1); save(); render();
+  });
+  $("pt-add").onclick = () => { rows.push({ name: "", cls: "Stocks", type: "Regular", bal: 0 }); save(); render(); };
+  $("pt-example").onclick = () => { rows = EXAMPLE.map((r) => ({ ...r })); save(); render(); };
+  $("pt-clear").onclick = () => { rows = [{ name: "", cls: "Stocks", type: "Regular", bal: 0 }]; save(); render(); };
+  render();
+
+  // Highlight the section in view in the sticky nav.
+  const links = [...document.querySelectorAll("nav.toc a")];
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => {
+      if (!en.isIntersecting) return;
+      links.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + en.target.id));
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  document.querySelectorAll("main section[id]").forEach((s) => io.observe(s));
+})();
+</script>
+</body>
+</html>
