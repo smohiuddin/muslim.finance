@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financial Peace — mock · muslim.finance</title>
+<meta name="description" content="Clickable UI mock: a calm allocation system for muslim.finance.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f5c57">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a2422;
+    --muted: #5a6864;
+    --line: #d9e0dd;
+    --bg: #f3f6f4;
+    --bg-deep: #e7eeeb;
+    --paper: #fbfcfb;
+    --accent: #0f5c57;
+    --accent-2: #1a7a72;
+    --accent-soft: #d7ebe7;
+    --accent-ink: #f7fffd;
+    --warn: #8a5a28;
+    --warn-soft: #f3e6d4;
+    --ok: #0f5c57;
+    --radius: 14px;
+    --shadow-soft: 0 1px 0 color-mix(in srgb, var(--ink) 6%, transparent);
+    --font-display: "Fraunces", Georgia, serif;
+    --font-body: "DM Sans", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font: 16px/1.55 var(--font-body);
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 600px at 12% -10%, #dceee9 0%, transparent 55%),
+      radial-gradient(900px 500px at 100% 0%, #e8efe4 0%, transparent 50%),
+      linear-gradient(180deg, #eef3f1 0%, var(--bg) 40%, #e9efec 100%);
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input, select { font: inherit; color: inherit; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.15; margin: 0; letter-spacing: -0.02em; }
+
+  .mock-banner {
+    position: sticky; top: 0; z-index: 40;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 8px 16px;
+    background: color-mix(in srgb, var(--ink) 92%, var(--accent));
+    color: #e8efed; font-size: 13px;
+  }
+  .mock-banner b { font-weight: 600; color: #fff; }
+  .mock-banner a { color: #b7d9d4; }
+  .screen-pills {
+    display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end;
+  }
+  .screen-pills button {
+    border: 0; background: transparent; color: #9db5b1;
+    padding: 4px 8px; border-radius: 999px; cursor: pointer; font-size: 12px;
+  }
+  .screen-pills button.on, .screen-pills button:hover {
+    background: color-mix(in srgb, #fff 12%, transparent); color: #fff;
+  }
+
+  .app-shell {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px 16px 64px;
+  }
+
+  .phone-frame {
+    max-width: 420px;
+    margin: 0 auto;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    overflow: hidden;
+    min-height: 760px;
+    display: flex; flex-direction: column;
+    position: relative;
+    box-shadow: var(--shadow-soft);
+    animation: rise 0.55s ease both;
+  }
+  @media (min-width: 900px) {
+    .layout {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .brief { position: sticky; top: 56px; padding-top: 12px; }
+    .phone-frame { margin: 0; }
+  }
+
+  .brief h1 { font-size: clamp(34px, 4vw, 48px); max-width: 14ch; }
+  .brief .lede { color: var(--muted); font-size: 18px; margin: 14px 0 22px; max-width: 38ch; }
+  .brief dl { margin: 0; display: grid; gap: 14px; }
+  .brief dt { font-family: var(--font-display); font-size: 18px; }
+  .brief dd { margin: 4px 0 0; color: var(--muted); font-size: 15px; max-width: 42ch; }
+  .brief .note {
+    margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line);
+    font-size: 14px; color: var(--muted);
+  }
+
+  .view { display: none; flex: 1; flex-direction: column; min-height: 0; }
+  .view.on { display: flex; animation: fade 0.35s ease both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  @keyframes barIn { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulseSoft { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 20px 8px;
+  }
+  .brand-mark {
+    font-family: var(--font-display); font-size: 15px; font-weight: 600;
+    color: var(--accent); letter-spacing: -0.01em;
+  }
+  .brand-mark span { color: var(--muted); font-weight: 500; }
+  .ghost {
+    border: 0; background: transparent; color: var(--muted);
+    font-size: 13px; font-weight: 500; cursor: pointer; padding: 6px 8px;
+  }
+
+  .hero-view {
+    padding: 8px 22px 28px;
+    display: flex; flex-direction: column; flex: 1;
+    background:
+      linear-gradient(165deg, transparent 40%, var(--accent-soft) 140%),
+      radial-gradient(420px 280px at 80% 0%, #cfe8e2 0%, transparent 60%);
+  }
+  .hero-view .eyebrow {
+    font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin: 18px 0 10px;
+  }
+  .hero-view h1 { font-size: 40px; max-width: 9ch; }
+  .hero-view p { color: var(--muted); margin: 12px 0 0; font-size: 16px; max-width: 28ch; }
+  .hero-visual {
+    margin: 28px 0 24px;
+    height: 220px;
+    border-radius: 18px;
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(135deg, #0f5c57 0%, #1f7f76 48%, #3d9a8e 100%);
+  }
+  .hero-visual::after {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 20% 80%, rgba(255,255,255,0.18), transparent 40%),
+      radial-gradient(circle at 85% 20%, rgba(255,255,255,0.12), transparent 35%);
+  }
+  .mix-preview {
+    position: absolute; inset: 28px 24px 24px;
+    display: grid; gap: 10px; z-index: 1;
+  }
+  .mix-preview .row {
+    display: grid; grid-template-columns: 72px 1fr; gap: 10px; align-items: center;
+    color: rgba(255,255,255,0.92); font-size: 12px; font-weight: 500;
+  }
+  .mix-preview .track {
+    height: 8px; border-radius: 999px; background: rgba(255,255,255,0.18); overflow: hidden;
+  }
+  .mix-preview .fill {
+    height: 100%; border-radius: 999px; background: #fff;
+    transform-origin: left center;
+    animation: barIn 0.9s cubic-bezier(.2,.8,.2,1) both;
+  }
+  .cta-stack { margin-top: auto; display: grid; gap: 10px; }
+  .btn {
+    appearance: none; border: 0; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: 0 18px; border-radius: 999px;
+    background: var(--accent); color: var(--accent-ink);
+    font-weight: 600; font-size: 15px; text-decoration: none;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .btn:hover { background: var(--accent-2); }
+  .btn:active { transform: scale(0.98); }
+  .btn.secondary {
+    background: transparent; color: var(--accent);
+    border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line));
+  }
+
+  .pad { padding: 8px 20px 24px; flex: 1; display: flex; flex-direction: column; }
+  .pad h1 { font-size: 28px; }
+  .pad .sub { color: var(--muted); margin: 8px 0 20px; font-size: 15px; }
+
+  .choice-grid { display: grid; gap: 10px; }
+  .choice {
+    text-align: left; cursor: pointer;
+    border: 1px solid var(--line); background: #fff;
+    border-radius: var(--radius); padding: 14px 16px;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .choice:hover { border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+  .choice.on {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent-soft) 55%, #fff);
+  }
+  .choice strong { display: block; font-size: 16px; margin-bottom: 2px; }
+  .choice span { color: var(--muted); font-size: 14px; }
+
+  .horizon-slider {
+    margin: 8px 0 4px;
+    display: grid; gap: 12px;
+  }
+  .horizon-slider input[type="range"] {
+    width: 100%; accent-color: var(--accent);
+  }
+  .horizon-labels {
+    display: flex; justify-content: space-between;
+    font-size: 12px; color: var(--muted); font-weight: 500;
+  }
+  .target-chip {
+    margin-top: 18px;
+    padding: 14px 16px;
+    border-radius: var(--radius);
+    background: var(--bg-deep);
+  }
+  .target-chip b { display: block; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .target-chip .nums {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 16px;
+    font-variant-numeric: tabular-nums; font-size: 14px;
+  }
+  .target-chip .nums span { color: var(--muted); }
+  .target-chip .nums strong { display: block; font-size: 18px; font-family: var(--font-display); }
+
+  .status-hero {
+    margin: 4px 0 18px;
+    padding: 22px 18px;
+    border-radius: 18px;
+    background:
+      linear-gradient(160deg, var(--accent) 0%, #1a736c 100%);
+    color: #f4fffc;
+  }
+  .status-hero .kicker {
+    font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+    opacity: 0.8; font-weight: 600;
+  }
+  .status-hero h2 { font-size: 26px; margin: 8px 0 6px; color: #fff; max-width: 16ch; }
+  .status-hero p { margin: 0; opacity: 0.9; font-size: 14px; max-width: 30ch; }
+  .status-hero .action {
+    margin-top: 16px;
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #fff; color: var(--accent);
+    border: 0; border-radius: 999px; padding: 10px 14px;
+    font-weight: 600; font-size: 14px; cursor: pointer;
+  }
+
+  .quiet-list { display: grid; gap: 0; margin: 8px 0 0; }
+  .quiet-list button, .quiet-list .row {
+    display: grid; grid-template-columns: 1fr auto; gap: 12px;
+    align-items: center; width: 100%; text-align: left;
+    padding: 14px 0; border: 0; border-bottom: 1px solid var(--line);
+    background: transparent; cursor: pointer;
+  }
+  .quiet-list .label { font-weight: 600; font-size: 15px; }
+  .quiet-list .meta { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .quiet-list .val { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--accent); }
+
+  .compare { display: grid; gap: 14px; margin-top: 4px; }
+  .compare .item { display: grid; gap: 6px; }
+  .compare .head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 14px;
+  }
+  .compare .head span { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .dual {
+    position: relative; height: 14px; border-radius: 999px;
+    background: var(--bg-deep); overflow: hidden;
+  }
+  .dual .actual {
+    position: absolute; inset: 0 auto 0 0; height: 100%;
+    background: var(--accent); border-radius: 999px;
+    transform-origin: left; animation: barIn 0.8s ease both;
+  }
+  .dual .target {
+    position: absolute; top: 0; bottom: 0; width: 2px;
+    background: color-mix(in srgb, var(--ink) 55%, transparent);
+  }
+  .legend {
+    display: flex; gap: 14px; margin-top: 8px; font-size: 12px; color: var(--muted);
+  }
+  .legend i {
+    display: inline-block; width: 10px; height: 10px; border-radius: 2px;
+    margin-right: 6px; vertical-align: -1px;
+  }
+  .legend .a { background: var(--accent); }
+  .legend .t { background: color-mix(in srgb, var(--ink) 55%, transparent); width: 2px; }
+
+  .gap-callout {
+    margin-top: 18px; padding: 14px 16px; border-radius: var(--radius);
+    background: var(--warn-soft); color: var(--warn); font-size: 14px;
+  }
+  .gap-callout.ok { background: var(--accent-soft); color: var(--ok); }
+
+  .account {
+    display: grid; grid-template-columns: 1fr auto; gap: 8px 12px;
+    padding: 14px 0; border-bottom: 1px solid var(--line);
+  }
+  .account .name { font-weight: 600; }
+  .account .tags { font-size: 12px; color: var(--muted); }
+  .account .bal { font-variant-numeric: tabular-nums; font-weight: 600; font-family: var(--font-display); font-size: 18px; }
+  .totals-line {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin: 16px 0 8px; padding-top: 8px;
+  }
+  .totals-line span { color: var(--muted); font-size: 13px; }
+  .totals-line strong { font-family: var(--font-display); font-size: 28px; font-variant-numeric: tabular-nums; }
+
+  .guide {
+    display: block; text-decoration: none; color: inherit;
+    padding: 14px 0; border-bottom: 1px solid var(--line);
+  }
+  .guide .why { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  .guide .title { font-family: var(--font-display); font-size: 20px; margin: 4px 0 2px; }
+  .guide .blurb { color: var(--muted); font-size: 14px; margin: 0; }
+
+  .tabbar {
+    margin-top: auto;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--line);
+    background: color-mix(in srgb, var(--paper) 90%, #fff);
+    padding: 6px 4px 10px;
+  }
+  .tabbar button {
+    border: 0; background: transparent; cursor: pointer;
+    padding: 10px 4px; border-radius: 10px;
+    color: var(--muted); font-size: 11px; font-weight: 600;
+  }
+  .tabbar button.on { color: var(--accent); background: var(--accent-soft); }
+  .tabbar button .ico {
+    display: block; width: 18px; height: 18px; margin: 0 auto 4px;
+    border: 1.5px solid currentColor; border-radius: 5px;
+    opacity: 0.9;
+  }
+  .tabbar button[data-go="home"] .ico { border-radius: 50%; }
+  .tabbar button[data-go="mix"] .ico {
+    background: linear-gradient(90deg, currentColor 0 55%, transparent 55%);
+    border: 0; height: 4px; margin-top: 7px; margin-bottom: 11px; border-radius: 999px; opacity: 0.85;
+  }
+  .tabbar button[data-go="accounts"] .ico { border-radius: 3px; }
+  .tabbar button[data-go="guides"] .ico {
+    border: 0; height: 14px; margin-top: 2px;
+    background:
+      linear-gradient(currentColor, currentColor) 0 2px / 100% 1.5px no-repeat,
+      linear-gradient(currentColor, currentColor) 0 7px / 70% 1.5px no-repeat,
+      linear-gradient(currentColor, currentColor) 0 12px / 85% 1.5px no-repeat;
+  }
+
+  .footer-cta {
+    margin-top: auto; padding-top: 20px; display: grid; gap: 10px;
+  }
+
+  .desktop-hint { display: none; }
+  @media (min-width: 900px) {
+    .desktop-hint { display: block; margin-top: 18px; font-size: 13px; color: var(--muted); }
+  }
+</style>
+</head>
+<body>
+  <div class="mock-banner">
+    <div><b>Mock</b> · Financial Peace · not live</div>
+    <div class="screen-pills" id="jump" aria-label="Jump to screen">
+      <button type="button" data-go="landing" class="on">Landing</button>
+      <button type="button" data-go="setup">Setup</button>
+      <button type="button" data-go="home">Home</button>
+      <button type="button" data-go="mix">Mix</button>
+      <button type="button" data-go="accounts">Accounts</button>
+      <button type="button" data-go="guides">Guides</button>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <div class="layout">
+      <aside class="brief">
+        <h1>Financial Peace</h1>
+        <p class="lede">A product-shaped layer on muslim.finance: set your mix, list accounts, see the one gap that matters, then leave it alone.</p>
+        <dl>
+          <div>
+            <dt>Not another net-worth app</dt>
+            <dd>Recalibrate a few times a year. Home shows a next action, not charts to check daily.</dd>
+          </div>
+          <div>
+            <dt>Same framework as the guides</dt>
+            <dd>Growth → transition → income targets, paycheck system, and physician path as onboarding flavor.</dd>
+          </div>
+          <div>
+            <dt>Privacy first</dt>
+            <dd>v1 stays in the browser like today’s tracker. Spreadsheet export remains.</dd>
+          </div>
+        </dl>
+        <p class="note">Use the top bar or the phone chrome to click through screens. Sample data is preloaded for a mid-career attending physician.</p>
+        <p class="desktop-hint">Wider screens show this brief beside the phone mock.</p>
+      </aside>
+
+      <div class="phone-frame" id="phone" aria-live="polite">
+
+        <!-- LANDING -->
+        <section class="view on" data-view="landing">
+          <div class="topbar">
+            <div class="brand-mark">muslim.finance</div>
+            <button class="ghost" type="button" data-go="guides">Guides</button>
+          </div>
+          <div class="hero-view">
+            <div class="eyebrow">Financial Peace</div>
+            <h1>A system for your money</h1>
+            <p>Decide the mix once. Automate the rest. Recalibrate a few times a year.</p>
+            <div class="hero-visual" aria-hidden="true">
+              <div class="mix-preview">
+                <div class="row"><span>Stocks</span><div class="track"><div class="fill" style="width:72%; animation-delay:.05s"></div></div></div>
+                <div class="row"><span>Real estate</span><div class="track"><div class="fill" style="width:18%; animation-delay:.15s"></div></div></div>
+                <div class="row"><span>Cash</span><div class="track"><div class="fill" style="width:7%; animation-delay:.25s"></div></div></div>
+                <div class="row"><span>Other</span><div class="track"><div class="fill" style="width:3%; animation-delay:.35s"></div></div></div>
+              </div>
+            </div>
+            <div class="cta-stack">
+              <button class="btn" type="button" data-go="setup">Start in 10 minutes</button>
+              <button class="btn secondary" type="button" data-go="home">Preview with sample data</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- SETUP -->
+        <section class="view" data-view="setup">
+          <div class="topbar">
+            <button class="ghost" type="button" data-go="landing">← Back</button>
+            <div class="brand-mark">Setup</div>
+            <span style="width:48px"></span>
+          </div>
+          <div class="pad">
+            <h1>Who is this for?</h1>
+            <p class="sub">Same product either way. Physicians get residency / attending copy and account types.</p>
+            <div class="choice-grid" id="path-choices">
+              <button type="button" class="choice on" data-path="physician">
+                <strong>Physician</strong>
+                <span>Residency through attending. 403(b), 457(b), backdoor Roth.</span>
+              </button>
+              <button type="button" class="choice" data-path="general">
+                <strong>Everyone else</strong>
+                <span>The same Framework of Financial Peace.</span>
+              </button>
+            </div>
+
+            <h2 style="font-size:22px; margin:28px 0 8px">When will you need most of this money?</h2>
+            <p class="sub" style="margin-top:0">Sets your target mix. You can change it later.</p>
+            <div class="horizon-slider">
+              <input id="horizon" type="range" min="0" max="2" step="1" value="1" aria-label="Time horizon">
+              <div class="horizon-labels"><span>20+ yrs</span><span>10+ yrs</span><span>Under 10</span></div>
+            </div>
+            <div class="target-chip" id="target-chip"></div>
+            <div class="footer-cta">
+              <button class="btn" type="button" data-go="home">See my peace home</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- HOME -->
+        <section class="view" data-view="home">
+          <div class="topbar">
+            <div class="brand-mark">Peace <span>· sample</span></div>
+            <button class="ghost" type="button" data-go="setup">Edit setup</button>
+          </div>
+          <div class="pad">
+            <div class="status-hero">
+              <div class="kicker" id="home-kicker">Next action</div>
+              <h2 id="home-title">Point new money at stocks</h2>
+              <p id="home-body">You’re about 8 points light versus your transition target. Don’t sell — redirect contributions until the next check-in.</p>
+              <button class="action" type="button" data-go="mix">Review the mix →</button>
+            </div>
+            <div class="quiet-list">
+              <button type="button" data-go="accounts">
+                <div>
+                  <div class="label">Accounts</div>
+                  <div class="meta" id="home-accounts-meta">6 accounts · last updated just now</div>
+                </div>
+                <div class="val" id="home-total">$163k</div>
+              </button>
+              <button type="button" data-go="mix">
+                <div>
+                  <div class="label">Target horizon</div>
+                  <div class="meta" id="home-horizon-meta">Transition · 10+ years</div>
+                </div>
+                <div class="val">On track?</div>
+              </button>
+              <button type="button" data-go="guides">
+                <div>
+                  <div class="label">Read next</div>
+                  <div class="meta">Retirement accounts for physicians</div>
+                </div>
+                <div class="val">Guide</div>
+              </button>
+            </div>
+          </div>
+          <nav class="tabbar" aria-label="App">
+            <button type="button" class="on" data-go="home"><span class="ico"></span>Home</button>
+            <button type="button" data-go="mix"><span class="ico"></span>Mix</button>
+            <button type="button" data-go="accounts"><span class="ico"></span>Accounts</button>
+            <button type="button" data-go="guides"><span class="ico"></span>Guides</button>
+          </nav>
+        </section>
+
+        <!-- MIX -->
+        <section class="view" data-view="mix">
+          <div class="topbar">
+            <div class="brand-mark">Your mix</div>
+            <button class="ghost" type="button" data-go="setup">Change target</button>
+          </div>
+          <div class="pad">
+            <h1 id="mix-heading">Transition</h1>
+            <p class="sub" id="mix-sub">Actual vs target. Bars are your portfolio; the tick is the target.</p>
+            <div class="legend"><span><i class="a"></i>Actual</span><span><i class="t"></i>Target</span></div>
+            <div class="compare" id="mix-compare"></div>
+            <div class="gap-callout" id="mix-callout"></div>
+          </div>
+          <nav class="tabbar" aria-label="App">
+            <button type="button" data-go="home"><span class="ico"></span>Home</button>
+            <button type="button" class="on" data-go="mix"><span class="ico"></span>Mix</button>
+            <button type="button" data-go="accounts"><span class="ico"></span>Accounts</button>
+            <button type="button" data-go="guides"><span class="ico"></span>Guides</button>
+          </nav>
+        </section>
+
+        <!-- ACCOUNTS -->
+        <section class="view" data-view="accounts">
+          <div class="topbar">
+            <div class="brand-mark">Accounts</div>
+            <button class="ghost" type="button">+ Add</button>
+          </div>
+          <div class="pad">
+            <div class="totals-line">
+              <span>Total · stays on this device</span>
+              <strong id="acct-total">$163,000</strong>
+            </div>
+            <div id="acct-list"></div>
+            <p class="sub" style="margin-top:16px">Same model as the live tracker: name, asset class, account type, balance. Outside-retirement share is computed, not entered.</p>
+          </div>
+          <nav class="tabbar" aria-label="App">
+            <button type="button" data-go="home"><span class="ico"></span>Home</button>
+            <button type="button" data-go="mix"><span class="ico"></span>Mix</button>
+            <button type="button" class="on" data-go="accounts"><span class="ico"></span>Accounts</button>
+            <button type="button" data-go="guides"><span class="ico"></span>Guides</button>
+          </nav>
+        </section>
+
+        <!-- GUIDES -->
+        <section class="view" data-view="guides">
+          <div class="topbar">
+            <div class="brand-mark">For you</div>
+            <button class="ghost" type="button" data-go="landing">Site</button>
+          </div>
+          <div class="pad">
+            <h1>Guides that match this step</h1>
+            <p class="sub">Content stays on muslim.finance. The app only queues what helps right now.</p>
+            <div id="guide-list"></div>
+          </div>
+          <nav class="tabbar" aria-label="App">
+            <button type="button" data-go="home"><span class="ico"></span>Home</button>
+            <button type="button" data-go="mix"><span class="ico"></span>Mix</button>
+            <button type="button" data-go="accounts"><span class="ico"></span>Accounts</button>
+            <button type="button" class="on" data-go="guides"><span class="ico"></span>Guides</button>
+          </nav>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+<script>
+(() => {
+  const TARGETS = [
+    { key: "growth", label: "Growth", horizon: "20+ years", stocks: 90, re: 5, alt: 0, cash: 5 },
+    { key: "transition", label: "Transition", horizon: "10+ years", stocks: 70, re: 20, alt: 0, cash: 10 },
+    { key: "income", label: "Income & stability", horizon: "Under 10 years", stocks: 20, re: 50, alt: 0, cash: 30 },
+  ];
+  const ACCOUNTS = [
+    { name: "Hospital 403(b)", cls: "Stocks", type: "403(b)", bal: 72000 },
+    { name: "457(b)", cls: "Stocks", type: "457(b)", bal: 28000 },
+    { name: "Backdoor Roth", cls: "Stocks", type: "Roth IRA", bal: 34000 },
+    { name: "Brokerage", cls: "Stocks", type: "Regular", bal: 18000 },
+    { name: "Emergency fund", cls: "Cash", type: "Regular", bal: 16000 },
+    { name: "Neeyah / RE fund", cls: "Real Estate", type: "Regular", bal: 25000 },
+  ];
+  const GUIDES = {
+    physician: [
+      { why: "Your path", title: "Financial peace for physicians", blurb: "Residency-to-attending cliff, paycheck split, and the system.", href: "/guides/financial-peace-for-physicians" },
+      { why: "Accounts", title: "Retirement accounts for physicians", blurb: "403(b), 457(b), mega backdoor, Solo 401(k).", href: "/guides/retirement-accounts-for-physicians" },
+      { why: "Watch outs", title: "Physician money mistakes", blurb: "What not to chase after attending pay hits.", href: "/guides/physician-money-mistakes" },
+      { why: "Mix", title: "Build a halal portfolio in 10 minutes", blurb: "The same targets this app uses.", href: "/guides/halal-portfolio-in-10-minutes" },
+    ],
+    general: [
+      { why: "System", title: "How to split your paycheck", blurb: "Two-thirds living, then giving, saving, investing.", href: "/guides/split-your-paycheck" },
+      { why: "Mix", title: "Build a halal portfolio in 10 minutes", blurb: "Strategic allocation by time horizon.", href: "/guides/halal-portfolio-in-10-minutes" },
+      { why: "Funds", title: "The halal funds we recommend", blurb: "SPUS and the Amana funds.", href: "/guides/halal-funds-we-recommend" },
+      { why: "Stick with it", title: "Sticking with a strategy", blurb: "Values raise the odds you stay invested.", href: "/guides/sticking-with-a-strategy" },
+    ],
+  };
+
+  const state = { view: "landing", path: "physician", horizon: 1 };
+
+  const money = (n) => "$" + Math.round(n).toLocaleString("en-US");
+  const moneyShort = (n) => {
+    if (n >= 1000) return "$" + Math.round(n / 1000) + "k";
+    return money(n);
+  };
+  const total = ACCOUNTS.reduce((s, a) => s + a.bal, 0);
+  const byClass = (cls) => ACCOUNTS.filter((a) => a.cls === cls).reduce((s, a) => s + a.bal, 0);
+  const actual = {
+    stocks: (byClass("Stocks") / total) * 100,
+    re: (byClass("Real Estate") / total) * 100,
+    alt: (byClass("Alternatives") / total) * 100,
+    cash: (byClass("Cash") / total) * 100,
+  };
+
+  function go(view) {
+    state.view = view;
+    document.querySelectorAll(".view").forEach((el) => el.classList.toggle("on", el.dataset.view === view));
+    document.querySelectorAll("#jump button").forEach((b) => b.classList.toggle("on", b.dataset.go === view));
+    document.querySelectorAll(".tabbar").forEach((bar) => {
+      bar.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.go === view));
+    });
+    if (view === "mix" || view === "home" || view === "setup") renderDynamic();
+    if (view === "guides") renderGuides();
+  }
+
+  function renderDynamic() {
+    const t = TARGETS[state.horizon];
+    const chip = document.getElementById("target-chip");
+    chip.innerHTML = `<b>${t.label} target</b><div class="nums">
+      <div><span>Stocks</span><strong>${t.stocks}%</strong></div>
+      <div><span>Real estate</span><strong>${t.re}%</strong></div>
+      <div><span>Cash</span><strong>${t.cash}%</strong></div>
+      <div><span>Alternatives</span><strong>${t.alt}%</strong></div>
+    </div>`;
+
+    document.getElementById("home-horizon-meta").textContent = `${t.label} · ${t.horizon}`;
+    document.getElementById("home-total").textContent = moneyShort(total);
+    document.getElementById("home-accounts-meta").textContent = `${ACCOUNTS.length} accounts · sample attending`;
+
+    const stockGap = t.stocks - actual.stocks;
+    const homeTitle = document.getElementById("home-title");
+    const homeBody = document.getElementById("home-body");
+    const homeKicker = document.getElementById("home-kicker");
+    if (Math.abs(stockGap) < 5 && Math.abs(t.re - actual.re) < 8) {
+      homeKicker.textContent = "You're set";
+      homeTitle.textContent = "Leave it alone until spring";
+      homeBody.textContent = "Within range of your target. Recalibrate 2–4 times a year — not every market wiggle.";
+    } else if (stockGap > 0) {
+      homeKicker.textContent = "Next action";
+      homeTitle.textContent = "Point new money at stocks";
+      homeBody.textContent = `You're about ${Math.round(stockGap)} points light versus your ${t.label.toLowerCase()} target. Don't sell — redirect contributions until the next check-in.`;
+    } else {
+      homeKicker.textContent = "Next action";
+      homeTitle.textContent = "Let real estate catch up";
+      homeBody.textContent = `Stocks are ahead of the ${t.label.toLowerCase()} band. New savings can lean toward real estate or cash until you're back in range.`;
+    }
+
+    document.getElementById("mix-heading").textContent = t.label;
+    document.getElementById("mix-sub").textContent = `${t.horizon} target · actual from sample accounts`;
+    const rows = [
+      ["Stocks", actual.stocks, t.stocks],
+      ["Real estate", actual.re, t.re],
+      ["Cash", actual.cash, t.cash],
+      ["Alternatives", actual.alt, t.alt],
+    ];
+    document.getElementById("mix-compare").innerHTML = rows.map(([label, a, tgt], i) => `
+      <div class="item">
+        <div class="head"><strong>${label}</strong><span>${a.toFixed(0)}% vs ${tgt}%</span></div>
+        <div class="dual">
+          <div class="actual" style="width:${Math.min(a, 100)}%; animation-delay:${i * 0.06}s"></div>
+          <div class="target" style="left:${tgt}%"></div>
+        </div>
+      </div>`).join("");
+
+    const callout = document.getElementById("mix-callout");
+    if (Math.abs(stockGap) < 5) {
+      callout.className = "gap-callout ok";
+      callout.textContent = "Within the ±10% band. No trade needed — keep automating contributions.";
+    } else if (stockGap > 0) {
+      callout.className = "gap-callout";
+      callout.textContent = `Gap: stocks ${Math.round(stockGap)} pts low. Prefer fixing with new money over selling.`;
+    } else {
+      callout.className = "gap-callout";
+      callout.textContent = `Gap: stocks ${Math.round(-stockGap)} pts high. Slow new stock buys or add real estate / cash.`;
+    }
+  }
+
+  function renderAccounts() {
+    document.getElementById("acct-total").textContent = money(total);
+    document.getElementById("acct-list").innerHTML = ACCOUNTS.map((a) => `
+      <div class="account">
+        <div>
+          <div class="name">${a.name}</div>
+          <div class="tags">${a.cls} · ${a.type}</div>
+        </div>
+        <div class="bal">${money(a.bal)}</div>
+      </div>`).join("");
+  }
+
+  function renderGuides() {
+    const list = GUIDES[state.path] || GUIDES.general;
+    document.getElementById("guide-list").innerHTML = list.map((g) => `
+      <a class="guide" href="${g.href}" target="_blank" rel="noopener">
+        <div class="why">${g.why}</div>
+        <div class="title">${g.title}</div>
+        <p class="blurb">${g.blurb}</p>
+      </a>`).join("");
+  }
+
+  document.body.addEventListener("click", (e) => {
+    const goEl = e.target.closest("[data-go]");
+    if (goEl) {
+      e.preventDefault();
+      go(goEl.dataset.go);
+    }
+    const pathEl = e.target.closest("[data-path]");
+    if (pathEl) {
+      state.path = pathEl.dataset.path;
+      document.querySelectorAll("#path-choices .choice").forEach((c) => c.classList.toggle("on", c === pathEl));
+      renderGuides();
+    }
+  });
+
+  document.getElementById("horizon").addEventListener("input", (e) => {
+    state.horizon = Number(e.target.value);
+    renderDynamic();
+  });
+
+  renderAccounts();
+  renderDynamic();
+  renderGuides();
+})();
+</script>
+</body>
+</html>
