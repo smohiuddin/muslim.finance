@@ -63,3 +63,10 @@ All of 9–40 below are drafted except the three marked **not drafted**. ⚑ gui
 - Debt-free real estate investing
 - Home co-ownership
 - Families opting out of owning a home
+- "Do We Have Halal Finance?" (Neeyah speaker series with Sh. Joe Bradford). Not drafted here: we don't have a transcript, so a page would be guessing at what was said.
+
+## Drafted from existing talks and the main page
+- Buying a home: the mortgage example plus the preferred / also-good list
+- Zakat nisab, debts due in 30 days, and a 401(k) every year
+- No shorting, options or margin
+- Cash flow vs appreciation
