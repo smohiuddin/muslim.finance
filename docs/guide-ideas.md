@@ -15,7 +15,13 @@ Recommend only what Safeer or Sh. Umer have said in a recording or past writing.
 8. ESA vs 529 vs custodial account
 
 ## Drafted in the second batch (guides-batch-2)
-All of 9–40 below are drafted except the three marked **not drafted**. ⚑ guides are flagged `review=True` in the generator.
+All of 9–40 below are drafted except the two marked **not drafted**. ⚑ guides are flagged `review=True` in the generator.
+
+## Physicians (from Financial Peace for Physicians deck)
+- Financial peace for physicians: residency to attending (`financial-peace-for-physicians`)
+- Physician money mistakes (`physician-money-mistakes`)
+- Roth IRA for resident physicians (`roth-ira-for-resident-physicians`)
+- Retirement accounts for physicians: mega backdoor, 403(b)+457(b), Solo 401(k) (`retirement-accounts-for-physicians`)
 
 ## Money habits
 9. How to split your paycheck (two-thirds to living expenses, then about 11% each to giving, saving and investing)
@@ -48,7 +54,7 @@ All of 9–40 below are drafted except the three marked **not drafted**. ⚑ gui
 
 ## Family
 32. Helping your parents move to income-based investments
-33. Money for physicians: from residency to attending pay (**not drafted**: no recording or writing from Safeer or Sh. Umer yet)
+33. Money for physicians: from residency to attending pay → see **Physicians** section above (drafted from FPP deck)
 34. Why every Muslim family needs a will, and the US options
 35. Wassiyah and inheritance basics ⚑ (**not drafted**: needs Sh. Umer's guidance)
 
