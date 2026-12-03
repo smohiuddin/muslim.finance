@@ -386,11 +386,64 @@ body="""
 <p>An active fund, usually a mutual fund, has managers who choose the companies. Amana's funds are halal mutual funds run this way: Amana Growth (AMAGX) invests more aggressively, mostly in tech companies, and Amana Income (AMANX) in stable, dividend-paying companies.</p>
 
 <h2>What we do</h2>
-<p>We use both. Sh. Umer highly recommends SPUS, an index fund. I also recommend the two Amana funds, and they're what we suggest for a kids' ESA. My own <a href="https://m1.finance/gaua-1u2MbQ7" target="_blank" rel="noopener">public portfolio</a> is about 65% the top of QQQ, filtered for compliance with Zoya, and 35% a few handpicked tech stocks.</p>
+<p>We use both. Sh. Umer highly recommends SPUS, an index fund. I also recommend the two Amana funds, and they're what we suggest for a kids' ESA. My own <a href="/guides/safeers-stock-portfolio">stock portfolio</a> is about 75% the top of QQQ, filtered for compliance with Zoya, and 25% a few handpicked tech stocks.</p>
 
 <h2>What matters more</h2>
 <p>The bigger decision isn't active vs passive. It's funds vs picking stocks yourself: index and mutual funds have historically done better than a selected basket of stocks, so put most of your money in funds. And whichever you choose, the best strategy is the one you'll <a href="/guides/sticking-with-a-strategy">stick with</a>.</p>
 """,
+),
+
+dict(
+slug="safeers-stock-portfolio",
+title="Safeer's halal stock portfolio, explained",
+h1="How I build my own stock portfolio",
+desc="What's in Safeer's public stock portfolio (the top of QQQ, filtered, plus a few tech picks), why it's built that way, how it has changed since 2021, and how to copy it.",
+section="investing", section_name="Investing",
+short="About 75% is the top of QQQ, Nasdaq's 100 biggest companies, with a few filtered out for things like too much debt. The other 25% is a few tech stocks I pick myself. I buy every week. You can copy it, but it won't update itself when I change it.",
+related=["active-vs-passive-investing","how-an-index-fund-works","consistency-and-compounding","halal-portfolio-in-10-minutes"],
+body="""
+<p>I've shared my stock portfolio every year since 2021, first with friends and now in our newsletter. Here's what's in it, why, and how it has changed.</p>
+
+<h2>What's in it</h2>
+<ul>
+  <li><b>About 75%: the top of QQQ.</b> QQQ is an index of the 100 largest companies on Nasdaq, including the biggest tech companies. I hold the top 75% of it, with a few companies filtered out (too much debt, etc.). I use <a href="https://zoya.finance" target="_blank" rel="noopener">Zoya</a> to check them.</li>
+  <li><b>About 25%: a few handpicked stocks</b> across the technology sector.</li>
+</ul>
+<p>Here's <a href="https://m1.finance/HHzBmLDxgpLE" target="_blank" rel="noopener">my 2025 portfolio</a> on M1.</p>
+
+<h2>Why most of it follows an index</h2>
+<p>Active investors statistically do worse than passive investors, and no one can time the market. So most of my portfolio follows the index instead of my guesses. Because QQQ is weighted by size, companies that do well become a bigger share of it, and companies that decline fall out. The index does that pruning for me. <a href="/guides/how-an-index-fund-works">How an index fund works</a>.</p>
+
+<h2>Why so much tech</h2>
+<p>I think technology companies will keep performing well over the next few decades. They're growing fast because of the digital landscape, and they have much better profit margins than most businesses.</p>
+<p>I care about fundamentals more than hype. In 2023 we saw a big difference between companies with strong fundamentals and those without, and I expect that to continue: the ones with good fundamentals keep growing, and the ones with lofty valuations and little underneath get crushed. As Charlie Munger put it, "A great business at a fair price is superior to a fair business at a great price."</p>
+
+<h2>My one rule: I buy every week</h2>
+<p>My secret is simple. I buy every week, whatever the market is doing. Consistency hedges against timing the market. <a href="/guides/consistency-and-compounding">Why consistency beats stock picking</a>.</p>
+
+<h2>How it has changed</h2>
+<div class="table-scroll"><table>
+  <tr><th>Year</th><th>Top of QQQ, filtered</th><th>Handpicked tech</th></tr>
+  <tr><td>2021</td><td class="num">65%</td><td class="num">35%</td></tr>
+  <tr><td>2022</td><td class="num">65%</td><td class="num">35%</td></tr>
+  <tr><td>2023</td><td class="num">70%</td><td class="num">30%</td></tr>
+  <tr><td>2024</td><td class="num">75%</td><td class="num">25%</td></tr>
+  <tr><td>2025</td><td class="num">75%</td><td class="num">25%</td></tr>
+</table></div>
+<p>The approach hasn't changed: mostly the index, a smaller set of picks, and buying every week. Over the years, the index part has grown.</p>
+
+<h2>Copying it</h2>
+<p>You can invest alongside me by copying my public portfolio on M1:</p>
+<ol>
+  <li>Open <a href="https://m1.finance/HHzBmLDxgpLE" target="_blank" rel="noopener">the portfolio link</a>, log in to M1 and click "Save to my account".</li>
+  <li>In the M1 app, go to Manage pie, then Edit pie, then the + button.</li>
+  <li>Under My Pies, select "Safeer's 2025 Portfolio" and click Done.</li>
+</ol>
+<p>Two things to know. Your copy won't update itself when I change mine, so you'll need to switch to each new year's version yourself. And switching pies in M1 may create a taxable event, so I list each year's changes in the newsletter if you'd rather update by hand. If you copy it, <a href="https://101finance.substack.com" target="_blank" rel="noopener">subscribe to the newsletter</a> so you get those updates.</p>
+
+<h2>This is only the stock part</h2>
+<p>This portfolio is just how I invest in stocks. How much of your money goes into stocks at all, versus real estate and cash, depends on when you'll need it. <a href="/guides/halal-portfolio-in-10-minutes">Set that first</a>. And if you'd rather hold one simple fund, Sh. Umer highly recommends SPUS. See <a href="/guides/halal-funds-we-recommend">the halal funds we recommend</a>.</p>
+""" + W_PORTFOLIO,
 ),
 
 dict(
