@@ -202,14 +202,22 @@ dict(
 slug="why-debt-weighs-on-you",
 title="Why Islam forbids riba: debt vs partnership",
 h1="Why is riba forbidden? Debt vs partnership, in plain numbers",
-desc="Sh. Umer's simple case studies on why riba is about more than a rule: interest-based debt is unfair to the borrower and misaligns the people involved.",
+desc="Sh. Umer's simple case studies on why riba is about more than a rule: interest-based debt is unjust to the borrower, creates conflicts of interest, and does the same thing in a mortgage.",
 section="basics", section_name="Basics",
 short="Riba isn't forbidden only because Allah said so. Sh. Umer shows why it's unjust: a lender gets back $110 whether the borrower's business doubles or goes to zero. A partner shares in both the profit and the loss.",
 related=["pay-off-debt-before-investing","how-to-start-investing-muslim","is-this-stock-halal","psychology-of-money-muslims"],
 review=True,
 body="""
-<p>Riba is usually translated as interest, or usury: lending money and requiring it back, guaranteed, plus something extra. It's one of the gravest sins in Islam. A lot of people think that's the whole story. In his Islamic Principles of Wealth session, Sh. Umer walks through simple examples of why it's more than that.</p>
+<p>Riba is usually translated as interest, or usury: lending money and requiring it back, guaranteed, plus something extra. It's one of the gravest sins in Islam. A lot of people think that's the whole story. In his talks on wealth and on Islamic mortgages, Sh. Umer walks through simple examples of why it's more than that.</p>
 """ + W_WEALTH + """
+
+<h2>What the prohibition protects against</h2>
+<p>Sh. Umer sums it up in three words:</p>
+<ul>
+  <li><b>Injustice:</b> one side is guaranteed a gain.</li>
+  <li><b>Oppression:</b> the risk is pushed onto the weaker side.</li>
+  <li><b>Unfairness:</b> a reward without any exposure.</li>
+</ul>
 
 <h2>Debt is unfair to one side</h2>
 <p>Say you lend someone $100 at 10% to start a business.</p>
@@ -223,7 +231,17 @@ body="""
 <p>Now say you invest $100 as a partner instead. If the business doubles, you both share the gain. If it fails, you both share the loss. Your interests are aligned: you both want the business to do well. In Islamic finance, profits and losses should be shared. That's why ethical finance means equity and partnership, not lending at interest.</p>
 
 <h2>Debt creates conflicts of interest</h2>
-<p>When a company is financed with debt, the lenders and the owners want different things. Lenders want their fixed payment and care less about growth; owners take the risk for the upside. The bigger the debt, the bigger the conflict.</p>
+<p>When a company is financed with debt, the lenders and the owners want different things. Sh. Umer's example is a drug company worth $40 billion, funded with $20 billion from equity investors and $20 billion from lenders. It has one risky research bet: if it works, the company is worth $400 billion; if it fails, it's worth nothing.</p>
+<ul>
+  <li>The <b>equity investors</b> want to go for it. They share in the upside.</li>
+  <li>The <b>lenders</b> just want to get repaid. The most they can ever get is their money back plus interest, so all the bet offers them is the chance to lose.</li>
+</ul>
+<p>Same company, same decision, opposite interests. In a partnership, everyone who puts money in wants the same thing.</p>
+
+<h2>The same problem in a mortgage</h2>
+<p>A mortgage is the same debt, secured against your home. Say you borrow $500,000 to buy a $600,000 home. If you sell it for $700,000, the bank gets back its $500,000 plus interest, say $550,000. If you miss payments and the home is foreclosed and sold for $550,000, the bank still gets its $550,000, and you lose the $100,000 you put in. Either way, the bank's return doesn't depend on how things go for you.</p>
+<p>Islamic home financing, and how close each model comes to a real partnership, is covered on neeyah.com: <a href="https://neeyah.com/learn/halal-mortgages-us" target="_blank" rel="noopener">how halal mortgages work in the US</a>.</p>
+""" + watch("jGUdGaMrZtI", "How Halal Are Islamic Mortgages?", "Sh. Umer") + """
 
 <h2>What this means for your money</h2>
 <ul>
