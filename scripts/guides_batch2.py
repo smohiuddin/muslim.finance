@@ -59,7 +59,7 @@ body="""
 <p><b>If you trade</b> (buying to sell soon), your shares are more like merchandise, and you pay 2.5% on their full value. Calculators ask whether each holding is long-term or short-term for this reason.</p>
 
 <h2>401(k), IRA and other retirement accounts</h2>
-<p>Asked about a 401(k), Sh. Umer said it's treated just like stocks, generally speaking. Use the same calculator on the funds inside it. It's due every year, not only when you retire, and amounts that haven't vested yet owe nothing. You can pay it from other money.</p>
+<p>Asked about a 401(k), Sh. Umer said it's treated just like stocks, generally speaking. Use the same calculator on the funds inside it. It's due every year, not only when you retire, and amounts that haven't vested yet owe nothing. You can pay it from other money. The nisab and which debts to subtract are in <a href="/guides/zakat-nisab-debts-and-401k">zakat: nisab, debts and your 401(k)</a>.</p>
 
 <h2>Calculate it</h2>
 <ul>
@@ -240,7 +240,7 @@ body="""
 
 <h2>The same problem in a mortgage</h2>
 <p>A mortgage is the same debt, secured against your home. Say you borrow $500,000 to buy a $600,000 home. If you sell it for $700,000, the bank gets back its $500,000 plus interest, say $550,000. If you miss payments and the home is foreclosed and sold for $550,000, the bank still gets its $550,000, and you lose the $100,000 you put in. Either way, the bank's return doesn't depend on how things go for you.</p>
-<p>Islamic home financing, and how close each model comes to a real partnership, is covered on neeyah.com: <a href="https://neeyah.com/learn/halal-mortgages-us" target="_blank" rel="noopener">how halal mortgages work in the US</a>.</p>
+<p>Islamic home financing, and how close each model comes to a real partnership, is covered on neeyah.com: <a href="https://neeyah.com/learn/halal-mortgages-us" target="_blank" rel="noopener">how halal mortgages work in the US</a>. The options we list are in <a href="/guides/buying-a-home">buying a home</a>.</p>
 """ + watch("jGUdGaMrZtI", "How Halal Are Islamic Mortgages?", "Sh. Umer") + """
 
 <h2>What this means for your money</h2>
@@ -496,7 +496,7 @@ body="""
 <p>Most companies have a small amount of interest somewhere in their finances. Scholars have allowed investing where that amount is very small. You don't need to work this out by hand: <a href="https://zoya.finance" target="_blank" rel="noopener">Zoya</a> screens individual stocks, and Sh. Umer recommends using an app like it.</p>
 
 <h2>How you hold it matters too</h2>
-<p>Asked what trading strategies are Shariah-approved, Sh. Umer's answer: only going long on halal stocks. No short selling, no derivatives (call or put options, CFDs), and no margin accounts.</p>
+<p>Asked what trading strategies are Shariah-approved, Sh. Umer's answer: only going long on halal stocks. No short selling, no derivatives (call or put options, CFDs), and no margin accounts. <a href="/guides/no-shorting-options-or-margin">That limit, on its own</a>.</p>
 
 <h2>Purify what's left</h2>
 <p>Even a compliant company may earn a small slice of impermissible income. You purify it by giving that share of your dividends and gains to charity. Sh. Umer points people to Zoya's step-by-step guide, <a href="https://blog.zoya.finance/stock-purification-guide/" target="_blank" rel="noopener">How to Purify Stocks</a>.</p>
@@ -907,7 +907,7 @@ body="""
 <p>Amana Income (AMANX) invests in stable, dividend-paying companies. It's steadier than a growth or tech-heavy fund, which suits money that will be needed sooner.</p>
 
 <h2>Real estate for income</h2>
-<p>Real estate rentals offer medium returns with medium volatility, and they pay income along the way. When evaluating rental properties and funds, prioritize cash flow with some appreciation rather than appreciation alone. Sh. Umer also notes there's no zakat on rental property itself.</p>
+<p>Real estate rentals offer medium returns with medium volatility, and they pay income along the way. When evaluating rental properties and funds, prioritize cash flow with some appreciation rather than appreciation alone. <a href="/guides/cash-flow-vs-appreciation">Cash flow vs appreciation</a>. Sh. Umer also notes there's no zakat on rental property itself.</p>
 
 <h2>Cash, but not too much</h2>
 <p>A larger cash share makes sense near retirement. But idle cash loses value to inflation and carries zakat every year, so don't let it grow beyond what they'll actually need. See <a href="/guides/emergency-fund-without-interest">how much cash to keep</a>.</p>
@@ -1047,5 +1047,123 @@ body="""
 <h2>The lesson</h2>
 <p>Sh. Umer's point is that the design of zakat pushes us to move wealth from idle to productive. Either we put it to use and it creates benefit, or 2.5% of it is given away and creates benefit anyway. Keep the cash you need, then invest the rest with the intention of doing good.</p>
 """,
+),
+
+dict(
+slug="buying-a-home",
+title="Buying a home: what we list, and why a mortgage is still debt",
+h1="How should a Muslim think about buying a home?",
+desc="Sh. Umer's mortgage example of why interest-based debt doesn't share the outcome, and the home options listed on muslim.finance. How close each model is to a partnership is on neeyah.com.",
+section="home", section_name="Buying a home",
+short="A conventional mortgage is the same riba problem as any other loan: the lender's return doesn't depend on how things go for you. We list Neeyah and Ameen Housing first, then UIF, Guidance and Devon. How close each model comes to a real partnership is covered on neeyah.com.",
+related=["why-debt-weighs-on-you","pay-off-debt-before-investing","cash-flow-vs-appreciation","halal-portfolio-in-10-minutes"],
+review=True,
+body="""
+<p>The home section of this site is a short list, not a ruling on every product in the market. What Sh. Umer has walked through, in his talk on Islamic mortgages, is why a conventional mortgage has the same problem as any other interest-based loan.</p>
+""" + watch("jGUdGaMrZtI", "How Halal Are Islamic Mortgages?", "Sh. Umer · 1 hr 28 min") + """
+
+<h2>The mortgage example</h2>
+<p>A mortgage is debt secured against your home. Say you borrow $500,000 to buy a $600,000 home. If you sell it for $700,000, the bank gets back its $500,000 plus interest, say $550,000. If you miss payments and the home is foreclosed and sold for $550,000, the bank still gets its $550,000, and you lose the $100,000 you put in. Either way, the bank's return doesn't depend on how things go for you.</p>
+<p>That's the same shape as his other examples: one side is guaranteed a gain, and the risk sits on the other side. The longer version, including the $100 business loan and the drug-company conflict, is in <a href="/guides/why-debt-weighs-on-you">why riba is forbidden</a>.</p>
+
+<h2>What this site lists</h2>
+<p>Preferred:</p>
+<ul>
+  <li><a href="https://neeyah.com" target="_blank" rel="noopener">Neeyah</a></li>
+  <li><a href="http://www.ameenhousing.com" target="_blank" rel="noopener">Ameen Housing</a></li>
+</ul>
+<p>Also good:</p>
+<ul>
+  <li><a href="http://www.myuif.com" target="_blank" rel="noopener">UIF</a></li>
+  <li><a href="https://www.guidanceresidential.com" target="_blank" rel="noopener">Guidance Residential</a></li>
+  <li><a href="https://www.devonbank.com" target="_blank" rel="noopener">Devon Bank</a></li>
+</ul>
+<p>Islamic home financing, and how close each model comes to a real partnership, is covered on neeyah.com: <a href="https://neeyah.com/learn/halal-mortgages-us" target="_blank" rel="noopener">how halal mortgages work in the US</a>. Debt-free real estate, co-ownership, and choosing not to own a home are taught there too, not here.</p>
+<p class="byline">Neeyah is affiliated with Cordoba Funds, a real estate fund co-managed by Safeer Mohiuddin.</p>
+""",
+),
+
+dict(
+slug="zakat-nisab-debts-and-401k",
+title="Zakat nisab, which debts count, and your 401(k)",
+h1="Zakat: the nisab, which debts you subtract, and your 401(k)",
+desc="Three answers from Sh. Umer's investor session that people search for on their own: the gold nisab, debts due within 30 days, and zakat on a 401(k) every year.",
+section="giving", section_name="Charity and zakat",
+short="Sh. Umer uses the gold nisab, the value of 85 grams of gold. Subtract only debts due in the next 30 days, not your whole mortgage. A 401(k) is treated like stocks and is due every year, not only when you retire. Unvested amounts owe nothing.",
+related=["zakat-on-stocks-and-401k","zakat-productive-wealth","is-bitcoin-halal","halal-401k-vanguard-fidelity"],
+review=True,
+body="""
+<p>These three answers sit inside the longer zakat guides. They're the ones people ask on their own, from Sh. Umer's session for investors.</p>
+""" + W_ZAKAT + """
+
+<h2>Which nisab</h2>
+<p>Scholars differ on whether to use the gold or silver nisab. Sh. Umer uses the gold nisab, the value of 85 grams of gold, as many do following Sh. Yusuf al-Qaradawi. It changes with the gold price. Zakat is due once a year, on your zakat date. Whatever is in your bank account that day is zakatable, including dividends and income that came in during the year.</p>
+
+<h2>Which debts</h2>
+<p>Subtract what you owe that's due in the next 30 days. Do not subtract your whole mortgage or another long-term loan. Money you've lent, and expect to get back, is added.</p>
+
+<h2>Your 401(k)</h2>
+<p>Asked about a 401(k), Sh. Umer said it's treated just like stocks, generally speaking. Use the same calculation on the funds inside it. It's due every year, not only when you retire. Amounts that haven't vested yet owe nothing. You can pay the zakat from other money.</p>
+<p>For the calculation itself, pay on the company's idle wealth (cash, receivables, inventory), not the full value of the shares. <a href="/guides/zakat-on-stocks-and-401k">How to calculate zakat on stocks and a 401(k)</a>. The wider grid, including a home and a rental, is in <a href="/guides/zakat-productive-wealth">zakat and productive wealth</a>.</p>
+
+<h2>Calculators</h2>
+<ul>
+  <li><a href="https://www.seemyzakat.com" target="_blank" rel="noopener">See My Zakat</a>, a full calculator. It shows today's nisab.</li>
+  <li>""" + ZOYA_ZAKAT + """, for stocks, ETFs and mutual funds.</li>
+</ul>
+""",
+),
+
+dict(
+slug="no-shorting-options-or-margin",
+title="No shorting, no options, no margin",
+h1="Can I short a stock, trade options, or use margin?",
+desc="Asked which trading strategies are Shariah-approved, Sh. Umer's answer was only going long on halal stocks: no short selling, no derivatives, and no margin.",
+section="investing", section_name="Investing",
+short="Sh. Umer's answer: only go long on halal stocks. No short selling, no derivatives (call or put options, CFDs), and no margin accounts. The same limit applies to Bitcoin. Screen the stock, then purify any impermissible income.",
+related=["is-this-stock-halal","is-bitcoin-halal","halal-funds-we-recommend","why-debt-weighs-on-you"],
+review=True,
+body="""
+<p>Asked what trading strategies are Shariah-approved, Sh. Umer's answer was short: only going long on halal stocks.</p>
+<ul>
+  <li>No short selling.</li>
+  <li>No derivatives: call or put options, or CFDs.</li>
+  <li>No margin accounts.</li>
+</ul>
+<p>He gives the same limit for Bitcoin: own it outright. No derivatives and no margin. See <a href="/guides/is-bitcoin-halal">is Bitcoin halal?</a></p>
+
+<h2>Going long still needs a screen</h2>
+<p>Owning a stock outright doesn't make the company halal. Screen the business and the debt. Sh. Umer recommends an app like <a href="https://zoya.finance" target="_blank" rel="noopener">Zoya</a> rather than doing that by hand. <a href="/guides/is-this-stock-halal">How to check if a stock is halal</a>.</p>
+
+<h2>Then purify what's left</h2>
+<p>Even a compliant company may earn a small slice of impermissible income. You purify it by giving that share of your dividends and gains to charity. Sh. Umer points people to Zoya's step-by-step guide, <a href="https://blog.zoya.finance/stock-purification-guide/" target="_blank" rel="noopener">How to Purify Stocks</a>.</p>
+
+<h2>Or don't pick stocks</h2>
+<p>For most of your money, a screened fund does this work for you. <a href="/guides/halal-funds-we-recommend">The halal funds we recommend</a>.</p>
+""" + W_WEALTH,
+),
+
+dict(
+slug="cash-flow-vs-appreciation",
+title="Cash flow vs appreciation in real estate",
+h1="Cash flow or appreciation: how we look at a rental",
+desc="When you look at a rental property or a real estate fund, prioritize cash flow with some appreciation, not appreciation alone. How that fits the allocation, and the zakat difference.",
+section="portfolio", section_name="Track your portfolio",
+short="When you evaluate a rental or a real estate fund, prioritize cash flow with some appreciation, not price going up by itself. Real estate is a larger share of the mix when you'll need the money sooner. There's no zakat on a rented property; there is on land held only to appreciate.",
+related=["halal-portfolio-in-10-minutes","helping-parents-income-investments","growth-vs-income-and-zakat","zakat-productive-wealth"],
+body="""
+<p>Many people only think about the stock market when they think about investing. Real estate is the other long-term piece, and it forces a long horizon. There are also tax benefits. The test we use is narrower than "is real estate good."</p>
+
+<h2>Cash flow first</h2>
+<p>When evaluating rental properties and funds, prioritize cash flow with some appreciation rather than appreciation alone. A rental offers medium returns with medium volatility, and it pays income along the way. Buying only because you hope the price rises is a different bet.</p>
+
+<h2>Where it sits in the mix</h2>
+<p>How much real estate you hold depends on when you'll need the money. In the allocation we use, real estate is about 5% when the horizon is 20 years or more, about 20% at 10 years or more, and about half when it's under 10 years. Stocks do the opposite. <a href="/guides/halal-portfolio-in-10-minutes">The full mix</a>.</p>
+
+<h2>Zakat is not the same in both cases</h2>
+<p>Sh. Umer: there is no zakat on a rental property itself. It's providing value to the tenants. Land you are holding so you can sell it for a profit is idle, and zakat is due on its value. <a href="/guides/zakat-productive-wealth">The zakat grid</a>. Compare investments on the net return after tax and zakat, not the headline number. <a href="/guides/growth-vs-income-and-zakat">Growth vs income</a>.</p>
+
+<p>How to buy real estate without debt, including co-ownership, is taught on neeyah.com, not on this page.</p>
+""" + W_PORTFOLIO,
 ),
 ]
