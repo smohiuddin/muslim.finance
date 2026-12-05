@@ -702,7 +702,7 @@ h1="A Roth IRA in your 20s",
 desc="Traditional vs Roth explained, why Roth accounts suit young professionals, the 2027 income limits, and what to invest in once it's open.",
 section="retirement", section_name="401(k) and IRA",
 short="With a Roth, you pay tax now and withdrawals in retirement are tax-free. That's great for young professionals, who will probably earn more and be in a higher tax bracket later. Fill it with halal funds and automate it.",
-related=["backdoor-roth-ira","roth-ira-for-resident-physicians","retirement-contribution-limits","halal-401k-vanguard-fidelity"],
+related=["backdoor-roth-ira","retirement-contribution-limits","halal-401k-vanguard-fidelity","halal-funds-we-recommend"],
 body="""
 <h2>Traditional vs Roth</h2>
 <div class="table-scroll"><table>
@@ -824,7 +824,7 @@ h1="401(k) and IRA limits for 2027",
 desc="The 2027 contribution limits for 401(k)s and IRAs, catch-up amounts, and Roth IRA income limits, with what changed from 2026.",
 section="retirement", section_name="401(k) and IRA",
 short="For 2027: up to $25,500 in a 401(k) and $7,500 in an IRA. If you're 50 or older you can add more. Roth IRA eligibility phases out from $158,000 (single) and $250,000 (married filing jointly).",
-related=["roth-ira-in-your-20s","roth-ira-for-resident-physicians","retirement-accounts-for-physicians","backdoor-roth-ira"],
+related=["roth-ira-in-your-20s","backdoor-roth-ira","halal-401k-vanguard-fidelity","investing-without-a-retirement-account"],
 body="""
 <p>These are the IRS limits for 2027, announced in November 2026. We update this page each year.</p>
 
@@ -844,9 +844,7 @@ body="""
 <ul>
   <li>At minimum, contribute enough to your 401(k) to get the full employer match.</li>
   <li>Young and early in your career? Consider <a href="/guides/roth-ira-in-your-20s">Roth</a>.</li>
-  <li>In residency or fellowship? <a href="/guides/roth-ira-for-resident-physicians">Use the Roth window before attending pay</a>.</li>
   <li>Above the Roth income limit? Use the <a href="/guides/backdoor-roth-ira">backdoor Roth IRA</a>.</li>
-  <li>Physician with a 403(b), 457(b) or 1099 side income? <a href="/guides/retirement-accounts-for-physicians">Physician retirement optimizations</a>.</li>
   <li>Only conventional funds in your plan? <a href="/guides/halal-401k-vanguard-fidelity">Here's what to pick</a>.</li>
 </ul>
 """,
