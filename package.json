@@ -3,7 +3,7 @@
   "private": true,
   "description": "muslim.finance static site + /peace Plan app",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "build": "node scripts/prepare-dist.mjs",
