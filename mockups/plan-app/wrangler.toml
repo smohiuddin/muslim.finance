@@ -1,0 +1,8 @@
+name = "muslim-finance-plan-mockups"
+account_id = "3c1a2b414b52f1607ba6601ee6dc9710"
+compatibility_date = "2025-11-01"
+workers_dev = true
+
+[assets]
+directory = "."
+not_found_handling = "single-page-application"
