@@ -1,12 +1,15 @@
-# Cloudflare Pages — static site (no build step)
-# Deploy from this repo root once DNS is on Cloudflare.
-#
-# Local (after wrangler login):
-#   npx wrangler pages project create muslim-finance --production-branch master
-#   npx wrangler pages deploy . --project-name muslim-finance --branch master
-# Then attach muslim.finance as a custom domain in the Pages project.
-# After cutover is confirmed, make the GitHub repo private and turn off GitHub Pages.
+# Cloudflare Workers — static site + /peace Plan SPA
+# Deploy: npm run deploy
+# Dashboard: Workers & Pages → muslim-finance
+# Preview command tip: npx wrangler versions upload
 
 name = "muslim-finance"
 compatibility_date = "2025-12-01"
-pages_build_output_dir = "."
+
+# Required for `npx wrangler preview` (Workers Builds PR previews)
+[previews]
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
