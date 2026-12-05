@@ -23,6 +23,13 @@ All of 9–40 below are drafted except the two marked **not drafted**. ⚑ guide
 - Roth IRA for resident physicians (`roth-ira-for-resident-physicians`)
 - Retirement accounts for physicians: mega backdoor, 403(b)+457(b), Solo 401(k) (`retirement-accounts-for-physicians`)
 
+## Bond alternatives (guides-bond-alternatives)
+From Safeer's notes, Dec 2026. Source list and fund-fact dates are in `scripts/guides_bonds.py`; refresh fund numbers when touched.
+- Halal bonds: why I'd choose real estate over sukuk (`halal-bonds-sukuk-vs-real-estate`) ⚑
+- Interest-free fixed income: sukuk, sukuk funds and real estate compared (`interest-free-fixed-income`) ⚑
+- Halal bond alternatives in an IRA (`halal-bond-alternatives-ira`)
+- How to diversify away from stocks without bonds (`diversify-without-bonds`)
+
 ## Money habits
 9. How to split your paycheck (two-thirds to living expenses, then about 11% each to giving, saving and investing)
 10. Only have $100 saved? That's where to start

@@ -8,6 +8,7 @@ import html, json, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from guides_batch2 import GUIDES2, ZAKAT_STOCKS  # noqa: E402
 from guides_physicians import GUIDES_PHYSICIANS  # noqa: E402
+from guides_bonds import GUIDES_BONDS  # noqa: E402
 
 OUT = pathlib.Path(sys.argv[1])
 
@@ -303,6 +304,7 @@ body="""
 
 GUIDES += GUIDES2
 GUIDES += GUIDES_PHYSICIANS
+GUIDES += GUIDES_BONDS
 SLUGS = {g["slug"]: g for g in GUIDES}
 
 
