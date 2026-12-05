@@ -312,8 +312,8 @@ def page(g):
     related = "".join(f'<li><a href="/guides/{s}">{html.escape(SLUGS[s]["title"])}</a></li>' for s in g["related"])
     robots = '<meta name="robots" content="noindex, nofollow">\n' if hidden else ""
     if hidden:
-        back_href, back_label = "/peace", "← Peace"
-        crumb = '<p class="crumb"><a href="/">muslim.finance</a> / <a href="/peace">Peace</a></p>'
+        back_href, back_label = "/", "← muslim.finance"
+        crumb = '<p class="crumb"><a href="/">muslim.finance</a> / <span>Unlisted</span></p>'
     else:
         back_href, back_label = f"/#{g['section']}", "← The full guide"
         crumb = f'<p class="crumb"><a href="/">muslim.finance</a> / <a href="/#{g["section"]}">{g["section_name"]}</a></p>'
@@ -371,65 +371,11 @@ def page(g):
 """
 
 
-def peace_hub(hidden_guides):
-    """Unlisted door for physician Financial Peace pages: muslim.finance/peace"""
-    items = "".join(
-        f'<li><a href="/guides/{g["slug"]}"><strong>{html.escape(g["h1"])}</strong>'
-        f'<span>{html.escape(g["short"])}</span></a></li>'
-        for g in hidden_guides
-    )
-    return f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Peace · Financial peace for physicians | muslim.finance</title>
-<meta name="description" content="Unlisted physician guides: the residency-to-attending money system, common mistakes, Roth in residency, and retirement account moves.">
-<meta name="robots" content="noindex, nofollow">
-<link rel="canonical" href="https://muslim.finance/peace">
-<meta name="theme-color" content="#0f5c57">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/guides/guide.css">
-{POSTHOG}
-</head>
-<body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="/">muslim.finance</a>
-  <a class="back" href="/">← Home</a>
-</div></header>
-<main class="wrap">
-<article>
-  <p class="crumb"><a href="/">muslim.finance</a> / Peace</p>
-  <h1>Financial peace for physicians</h1>
-  <p class="byline">By Safeer Mohiuddin and Sh. Umer Khan · unlisted for now</p>
-  <div class="tldr"><b>Share this</b>muslim.finance/peace — not linked from the homepage yet. Start with the framework, then pick residency or attending.</div>
-  <p>You spent almost a decade getting here. Don't spend your 7-off working for your money. Let it work for you.</p>
-  <ul class="peace-list">
-{items}
-  </ul>
-</article>
-</main>
-<footer><div class="wrap">
-  <p>This guide is general information, not personal financial, tax or religious advice. Any investment can lose value.</p>
-  <p><a href="/">muslim.finance</a> · <a href="mailto:info@muslim.finance">Questions or feedback?</a></p>
-</div></footer>
-</body>
-</html>
-"""
-
-
 for g in GUIDES:
     (OUT / f"{g['slug']}.html").write_text(page(g))
     print(g["slug"], "hidden" if g.get("hidden") else ("review" if g.get("review") else ""))
 
-HIDDEN = [g for g in GUIDES if g.get("hidden")]
-peace_dir = OUT.parent / "peace"
-peace_dir.mkdir(exist_ok=True)
-(peace_dir / "index.html").write_text(peace_hub(HIDDEN))
-print("peace/", len(HIDDEN), "guides")
-
+# /peace is the Financial Peace product app (hand-maintained). Do not overwrite it here.
 # Sitemap: public pages only (hidden guides + /peace stay off it)
 urls = ["https://muslim.finance/"] + [
     f"https://muslim.finance/guides/{g['slug']}" for g in GUIDES if not g.get("hidden")
