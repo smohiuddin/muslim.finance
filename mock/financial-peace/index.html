@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>muslim.finance — Plan (mockups)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+
+    <!-- ========== SCREEN: My Plan (entry) ========== -->
+    <section class="screen active" data-screen="plan" aria-label="My plan">
+      <aside class="sidebar">
+        <a class="brand" href="#" data-go="plan">muslim.finance</a>
+        <p class="side-stage">Plan</p>
+        <nav class="side-nav">
+          <button class="nav-item is-active" data-go="plan">My Plan</button>
+          <button class="nav-item" data-go="assets">Assets</button>
+          <button class="nav-item" data-go="ethics">Ethics</button>
+          <button class="nav-item" data-go="guides">Guides</button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="main-head">
+          <div>
+            <p class="crumb">My Plan</p>
+            <h1>Your plan</h1>
+          </div>
+        </header>
+
+        <div class="module-grid" id="module-grid">
+          <article class="module" data-module="foundations">
+            <div class="module-top">
+              <span class="badge badge-done status-badge">Open</span>
+              <span class="ring" style="--p:1"><span>3/3</span></span>
+            </div>
+            <h2>Foundations</h2>
+            <p class="module-desc">Paycheck split, emergency fund, two checking accounts.</p>
+            <ul class="bars">
+              <li><span>Paycheck split</span><i class="bar full"></i></li>
+              <li><span>Emergency fund</span><i class="bar full"></i></li>
+              <li><span>Two checking accounts</span><i class="bar full"></i></li>
+            </ul>
+            <div class="module-actions">
+              <button class="btn btn-soft" data-go="module-foundations">Continue checklist</button>
+              <button class="btn-text" type="button" data-na>Not relevant</button>
+            </div>
+          </article>
+
+          <article class="module" data-module="investing">
+            <div class="module-top">
+              <span class="badge status-badge">Open</span>
+              <span class="ring" style="--p:.5"><span>2/4</span></span>
+            </div>
+            <h2>Investing</h2>
+            <p class="module-desc">Pick Growth, Transition, or Income — then compare your allocation to the guidelines.</p>
+            <ul class="bars">
+              <li><span>Purpose: Growth</span><i class="bar half"></i></li>
+              <li><span>Halal portfolio setup</span><i class="bar half"></i></li>
+              <li><span>Compare to guidelines</span><i class="bar empty"></i></li>
+            </ul>
+            <div class="module-actions">
+              <button class="btn btn-soft" data-go="module-investing">Continue</button>
+              <button class="btn-text" type="button" data-na>Not relevant</button>
+            </div>
+          </article>
+
+          <article class="module" data-module="retirement">
+            <div class="module-top">
+              <span class="badge status-badge">Open</span>
+              <span class="ring" style="--p:.33"><span>1/3</span></span>
+            </div>
+            <h2>Retirement accounts</h2>
+            <p class="module-desc">Employer match first, then Roth / backdoor paths and halal fund choices.</p>
+            <ul class="bars">
+              <li><span>Employer match</span><i class="bar full"></i></li>
+              <li><span>Roth / backdoor path</span><i class="bar empty"></i></li>
+              <li><span>Halal fund choices</span><i class="bar empty"></i></li>
+            </ul>
+            <div class="module-actions">
+              <button class="btn btn-soft">Go to tasks</button>
+              <button class="btn-text" type="button" data-na>Not relevant</button>
+            </div>
+          </article>
+
+          <article class="module" data-module="estate">
+            <div class="module-top">
+              <span class="badge badge-todo status-badge">Open</span>
+              <span class="ring" style="--p:.14"><span>1/7</span></span>
+            </div>
+            <h2>Trust &amp; estate</h2>
+            <p class="module-desc">Will / wassiyah, healthcare directive, power of attorney.</p>
+            <ul class="bars">
+              <li><span>Will / wassiyah</span><i class="bar empty"></i></li>
+              <li><span>Healthcare directive</span><i class="bar empty"></i></li>
+              <li><span>Beneficiaries</span><i class="bar empty"></i></li>
+            </ul>
+            <div class="module-actions">
+              <button class="btn btn-soft" data-go="module-estate">Start module</button>
+              <button class="btn-text" type="button" data-na>Not relevant</button>
+            </div>
+          </article>
+
+          <article class="module" data-module="education">
+            <div class="module-top">
+              <span class="badge badge-todo status-badge">Open</span>
+              <span class="ring" style="--p:0"><span>0/4</span></span>
+            </div>
+            <h2>Education for kids</h2>
+            <p class="module-desc">ESA vs custodial vs 529 — pick a vehicle, open it, automate a small amount.</p>
+            <ul class="bars">
+              <li><span>ESA vs custodial</span><i class="bar empty"></i></li>
+              <li><span>Open &amp; automate</span><i class="bar empty"></i></li>
+            </ul>
+            <div class="module-actions">
+              <button class="btn btn-soft">Start module</button>
+              <button class="btn-text" type="button" data-na>Not relevant</button>
+            </div>
+          </article>
+
+          <article class="module" data-module="home">
+            <div class="module-top">
+              <span class="badge badge-todo status-badge">Open</span>
+              <span class="ring" style="--p:0"><span>0/3</span></span>
+            </div>
+            <h2>Home</h2>
+            <p class="module-desc">When you’re ready: halal financing options and whether buying fits your plan.</p>
+            <ul class="bars">
+              <li><span>Halal financing</span><i class="bar empty"></i></li>
+              <li><span>Ready vs waiting</span><i class="bar empty"></i></li>
+            </ul>
+            <div class="module-actions">
+              <button class="btn btn-soft">Start module</button>
+              <button class="btn-text" type="button" data-na>Not relevant</button>
+            </div>
+          </article>
+
+          <article class="module" data-module="giving">
+            <div class="module-top">
+              <span class="badge badge-todo status-badge">Open</span>
+              <span class="ring" style="--p:.66"><span>2/3</span></span>
+            </div>
+            <h2>Giving &amp; zakat</h2>
+            <p class="module-desc">Zakat on accounts and ongoing charity.</p>
+            <ul class="bars">
+              <li><span>Zakat on accounts</span><i class="bar half"></i></li>
+              <li><span>Donor-advised fund</span><i class="bar empty"></i></li>
+            </ul>
+            <div class="module-actions">
+              <button class="btn btn-soft">Continue</button>
+              <button class="btn-text" type="button" data-na>Not relevant</button>
+            </div>
+          </article>
+        </div>
+      </main>
+    </section>
+
+    <!-- ========== SCREEN: Foundations module (guides as curriculum) ========== -->
+    <section class="screen" data-screen="module-foundations" aria-label="Foundations module">
+      <aside class="sidebar">
+        <a class="brand" href="#" data-go="plan">muslim.finance</a>
+        <p class="side-stage">Plan</p>
+        <nav class="side-nav">
+          <button class="nav-item is-active" data-go="plan">My Plan</button>
+          <div class="nav-sub">
+            <button class="nav-sub-item is-active">Foundations <span class="mini-ring done"></span></button>
+            <button class="nav-sub-item" data-go="module-investing">Investing <span class="mini-ring mid"></span></button>
+            <button class="nav-sub-item" data-go="module-estate">Trust &amp; estate <span class="mini-ring low"></span></button>
+          </div>
+          <button class="nav-item" data-go="assets">Assets</button>
+          <button class="nav-item" data-go="ethics">Ethics</button>
+          <button class="nav-item" data-go="guides">Guides</button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="main-head tight">
+          <div>
+            <p class="crumb"><a href="#" data-go="plan">My Plan</a> · Foundations</p>
+            <h1>Foundations</h1>
+            <p class="sub">Checklist for paycheck split and two checking accounts.</p>
+          </div>
+          <p class="progress-label" id="coach-progress">Step 1 of 4</p>
+        </header>
+
+        <div class="coach" id="coach-two-checking" data-step="0">
+          <div class="coach-rail" aria-hidden="true">
+            <span class="coach-dot is-on"></span>
+            <span class="coach-dot"></span>
+            <span class="coach-dot"></span>
+            <span class="coach-dot"></span>
+          </div>
+
+          <!-- Step 0: idea -->
+          <div class="coach-step is-active" data-coach-step="0">
+            <p class="coach-kicker">Two checking accounts</p>
+            <h2 class="coach-title">Two checking accounts</h2>
+            <p class="coach-body">Set up the split once with your numbers.</p>
+            <div class="coach-insight">
+              <b>The idea</b>
+              One account for living expenses. A second for giving, saving, and investing.
+            </div>
+            <div class="coach-actions">
+              <button type="button" class="btn btn-primary" data-coach-next>Build it with my paycheck</button>
+            </div>
+          </div>
+
+          <!-- Step 1: their number -->
+          <div class="coach-step" data-coach-step="1">
+            <p class="coach-kicker">Your paycheck</p>
+            <h2 class="coach-title">What’s your take-home in a typical month?</h2>
+            <p class="coach-body">After taxes and any 401(k) already pulled out.</p>
+            <label class="coach-field">
+              <span>Monthly take-home</span>
+              <div class="coach-input-wrap">
+                <span class="coach-prefix">$</span>
+                <input id="coach-takehome" type="number" inputmode="decimal" value="4000" min="0" step="100" />
+              </div>
+            </label>
+            <div class="coach-actions">
+              <button type="button" class="btn btn-ghost" data-coach-back>Back</button>
+              <button type="button" class="btn btn-primary" data-coach-next>Show my split</button>
+            </div>
+          </div>
+
+          <!-- Step 2: live split -->
+          <div class="coach-step" data-coach-step="2">
+            <p class="coach-kicker">Your split</p>
+            <h2 class="coach-title">Suggested split</h2>
+            <p class="coach-body">About two-thirds for living. The rest to giving, saving, and investing from the second account.</p>
+            <div class="coach-split" id="coach-split">
+              <!-- filled by JS -->
+            </div>
+            <p class="coach-note">You can adjust these later.</p>
+            <div class="coach-actions">
+              <button type="button" class="btn btn-ghost" data-coach-back>Back</button>
+              <button type="button" class="btn btn-primary" data-coach-next>Next · open the second account</button>
+            </div>
+          </div>
+
+          <!-- Step 3: do the work -->
+          <div class="coach-step" data-coach-step="3">
+            <p class="coach-kicker">Do this at your bank</p>
+            <h2 class="coach-title">Two moves. Check them off as you go.</h2>
+            <p class="coach-body">Same bank is fine. No interest needed on either account.</p>
+            <ul class="coach-todos">
+              <li>
+                <label>
+                  <input type="checkbox" data-coach-todo />
+                  <span>
+                    <strong>Open a second checking account</strong>
+                    <em>Nickname it “Give / Save / Invest” so you don’t spend from it by habit.</em>
+                  </span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" data-coach-todo />
+                  <span>
+                    <strong>Split direct deposit</strong>
+                    <em id="coach-dd-hint">Send the living amount to main; the rest to the second account.</em>
+                  </span>
+                </label>
+              </li>
+            </ul>
+            <div class="coach-actions">
+              <button type="button" class="btn btn-ghost" data-coach-back>Back</button>
+              <button type="button" class="btn btn-primary" data-coach-next disabled id="coach-finish">I’ve done both</button>
+            </div>
+          </div>
+
+          <!-- Step 4: done -->
+          <div class="coach-step" data-coach-step="4">
+            <p class="coach-kicker">Done</p>
+            <h2 class="coach-title">Done</h2>
+            <p class="coach-body">Pay living expenses from the main account. Use the second for giving, saving, investing, or emergencies.</p>
+            <div class="coach-insight">
+              <b>Next</b>
+              Size an emergency buffer (no interest) from the living amount above.
+            </div>
+            <div class="coach-actions">
+              <button type="button" class="btn btn-primary" data-go="plan">Back to plan</button>
+              <button type="button" class="btn btn-ghost" data-coach-restart>Restart checklist</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ========== SCREEN: Trust & Estate module ========== -->
+    <section class="screen" data-screen="module-estate" aria-label="Trust and estate module">
+      <aside class="sidebar">
+        <a class="brand" href="#" data-go="plan">muslim.finance</a>
+        <p class="side-stage">Plan</p>
+        <nav class="side-nav">
+          <button class="nav-item is-active" data-go="plan">My Plan</button>
+          <div class="nav-sub">
+            <button class="nav-sub-item" data-go="plan">Foundations <span class="mini-ring done"></span></button>
+            <button class="nav-sub-item" data-go="module-investing">Investing <span class="mini-ring mid"></span></button>
+            <button class="nav-sub-item is-active">Trust &amp; estate <span class="mini-ring low"></span></button>
+            <button class="nav-sub-item">Home <span class="mini-ring"></span></button>
+          </div>
+          <button class="nav-item" data-go="assets">Assets</button>
+          <button class="nav-item" data-go="ethics">Ethics</button>
+          <button class="nav-item" data-go="guides">Guides</button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="main-head tight">
+          <div>
+            <p class="crumb"><a href="#" data-go="plan">My Plan</a> · Trust &amp; estate</p>
+            <h1>Trust &amp; estate</h1>
+            <p class="sub">Checklist for will, directives, and beneficiaries.</p>
+          </div>
+          <p class="progress-label">1 of 7 done</p>
+        </header>
+
+        <ol class="check-list">
+          <li class="check is-open">
+            <div class="check-main">
+              <button type="button" class="check-toggle" aria-pressed="false" title="Mark done"></button>
+              <div class="check-copy">
+                <strong>Get a will / wassiyah in place</strong>
+                <p class="check-do">US default inheritance isn’t Islamic inheritance — put a document in place.</p>
+              </div>
+            </div>
+            <div class="check-teach">
+              <div class="teach-tldr">
+                <b>From the guide</b>
+                A will / wassiyah is the practical fix. We educate; a specialist service drafts.
+              </div>
+              <div class="service-chips">
+                <span>ShariaWiz</span>
+                <span>MyWassiyah</span>
+                <span>Islamic Inheritance templates</span>
+              </div>
+              <div class="teach-actions">
+                <button type="button" class="btn btn-ghost btn-sm" data-open-guide="will">Read full guide</button>
+                <a class="btn btn-primary btn-sm" href="#">Open a service</a>
+                <button type="button" class="btn btn-ghost btn-sm">Mark step done</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="check">
+            <div class="check-main">
+              <button type="button" class="check-toggle" aria-pressed="false" title="Mark done"></button>
+              <div class="check-copy">
+                <strong>Advance healthcare directive</strong>
+                <p class="check-do">Name who speaks for you — and tell them.</p>
+              </div>
+            </div>
+            <div class="check-teach">
+              <div class="teach-tldr">
+                <b>From the guide</b>
+                Gather the decisions first; the form is secondary to the conversation.
+              </div>
+              <div class="teach-actions">
+                <button type="button" class="btn btn-ghost btn-sm">Mark step done</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="check">
+            <div class="check-main">
+              <button type="button" class="check-toggle" aria-pressed="false" title="Mark done"></button>
+              <div class="check-copy">
+                <strong>Power of attorney</strong>
+                <p class="check-do">Someone who can handle finances if you can’t.</p>
+              </div>
+            </div>
+            <div class="check-teach">
+              <div class="teach-tldr">
+                <b>From the guide</b>
+                Know the types; pick what fits; execute with counsel or a trusted service.
+              </div>
+              <div class="teach-actions">
+                <button type="button" class="btn btn-ghost btn-sm">Mark step done</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="check">
+            <div class="check-main">
+              <button type="button" class="check-toggle" aria-pressed="false" title="Mark done"></button>
+              <div class="check-copy">
+                <strong>Update retirement beneficiaries</strong>
+                <p class="check-do">401(k), IRA, brokerage — often overlooked after the will.</p>
+              </div>
+            </div>
+            <div class="check-teach">
+              <div class="teach-tldr">
+                <b>Why this matters</b>
+                Account beneficiaries can override a will. Align them with your wassiyah.
+              </div>
+              <div class="teach-actions">
+                <button type="button" class="btn btn-ghost btn-sm">Mark step done</button>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </main>
+    </section>
+
+    <!-- ========== SCREEN: Investing module ========== -->
+    <section class="screen" data-screen="module-investing" aria-label="Investing module">
+      <aside class="sidebar">
+        <a class="brand" href="#" data-go="plan">muslim.finance</a>
+        <p class="side-stage">Plan</p>
+        <nav class="side-nav">
+          <button class="nav-item is-active" data-go="plan">My Plan</button>
+          <div class="nav-sub">
+            <button class="nav-sub-item" data-go="plan">Foundations <span class="mini-ring done"></span></button>
+            <button class="nav-sub-item is-active">Investing <span class="mini-ring mid"></span></button>
+            <button class="nav-sub-item" data-go="module-estate">Trust &amp; estate <span class="mini-ring low"></span></button>
+          </div>
+          <button class="nav-item" data-go="assets">Assets</button>
+          <button class="nav-item" data-go="ethics">Ethics</button>
+          <button class="nav-item" data-go="guides">Guides</button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="main-head tight">
+          <div>
+            <p class="crumb"><a href="#" data-go="plan">My Plan</a> · Investing</p>
+            <h1>Investing</h1>
+            <p class="sub">Pick a purpose and compare allocation to the guidelines.</p>
+          </div>
+          <p class="progress-label">2 of 4 done</p>
+        </header>
+
+        <div class="purpose-row">
+          <p class="label">Your investing purpose</p>
+          <div class="purposes">
+            <button class="purpose is-selected" data-purpose="growth">
+              <strong>Growth</strong>
+              <span>Long runway. Equity-heavy.</span>
+            </button>
+            <button class="purpose" data-purpose="transition">
+              <strong>Transition</strong>
+              <span>Near a big change.</span>
+            </button>
+            <button class="purpose" data-purpose="income">
+              <strong>Income &amp; stability</strong>
+              <span>Preserve and draw.</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="guidelines-panel">
+          <div class="guidelines-head">
+            <h2>Investment guidelines</h2>
+            <p>Target ranges for <strong id="purpose-name">Growth</strong>. Fixed income has no good option in this framework.</p>
+          </div>
+          <div class="guidelines-table-wrap">
+            <table class="guidelines" id="guidelines-table">
+              <thead>
+                <tr>
+                  <th>Asset class</th>
+                  <th>Target</th>
+                  <th>Your portfolio</th>
+                  <th>Gap</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- filled by JS -->
+              </tbody>
+            </table>
+          </div>
+          <p class="caption">Guidelines from your Investment Portfolio Template · your balances from Assets.</p>
+          <div class="guidelines-actions">
+            <button class="btn btn-primary" data-go="assets">Open assets &amp; allocation</button>
+            <a class="btn btn-ghost" href="https://docs.google.com/spreadsheets/d/1y9zoInwUcup3vvZ9SqTnWdiNiY3KTtrsc2E_G9YS9W8/edit?gid=285200142" target="_blank" rel="noopener">View spreadsheet</a>
+          </div>
+        </div>
+
+        <ol class="check-list">
+          <li class="check done">
+            <div class="check-main">
+              <button type="button" class="check-toggle" aria-pressed="true" title="Done"></button>
+              <div class="check-copy">
+                <strong>Build a simple halal portfolio</strong>
+                <p class="check-do">Purpose chosen · funds picked · contributions automated.</p>
+              </div>
+            </div>
+            <div class="check-teach">
+              <div class="teach-tldr">
+                <b>From the guide</b>
+                Ten minutes: pick purpose, choose funds, turn on auto-invest. We don’t hold the assets.
+              </div>
+              <div class="teach-actions">
+                <button type="button" class="linkish" data-open-guide="portfolio">Read full guide</button>
+                <span class="meta">Done</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="check is-open">
+            <div class="check-main">
+              <button type="button" class="check-toggle" aria-pressed="false" title="Mark done"></button>
+              <div class="check-copy">
+                <strong>Choose your core funds</strong>
+                <p class="check-do">Open SPUS and/or Amana where you already invest.</p>
+              </div>
+            </div>
+            <div class="check-teach">
+              <div class="teach-tldr">
+                <b>From the guide</b>
+                Keep it simple: SPUS and the Amana funds cover most of what you need. Index-style beats stock-picking for most people.
+              </div>
+              <div class="teach-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-open-guide="funds">Read full guide</button>
+                <button type="button" class="btn btn-ghost btn-sm">Mark step done</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="check">
+            <div class="check-main">
+              <button type="button" class="check-toggle" aria-pressed="false" title="Mark done"></button>
+              <div class="check-copy">
+                <strong>Compare allocation to guidelines</strong>
+                <p class="check-do">Use Assets — Growth / Transition / Income bands.</p>
+              </div>
+            </div>
+            <div class="check-teach">
+              <div class="teach-tldr">
+                <b>Tied to Assets</b>
+                Your spreadsheet view shows actual vs target. Fixed income: no good option in this framework.
+              </div>
+              <div class="teach-actions">
+                <button type="button" class="btn btn-ghost btn-sm" data-go="assets">Open assets</button>
+                <button type="button" class="btn btn-ghost btn-sm">Mark step done</button>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </main>
+    </section>
+
+    <!-- ========== SCREEN: Assets ========== -->
+    <section class="screen" data-screen="assets" aria-label="Assets">
+      <aside class="sidebar">
+        <a class="brand" href="#" data-go="plan">muslim.finance</a>
+        <p class="side-stage">Plan</p>
+        <nav class="side-nav">
+          <button class="nav-item" data-go="plan">My Plan</button>
+          <button class="nav-item is-active" data-go="assets">Assets</button>
+          <button class="nav-item" data-go="ethics">Ethics</button>
+          <button class="nav-item" data-go="guides">Guides</button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="main-head">
+          <div>
+            <p class="crumb">Assets</p>
+            <h1 class="total">$342,558</h1>
+            <p class="sub">Total portfolio</p>
+          </div>
+          <div class="head-actions">
+            <button class="btn btn-ghost">Add account</button>
+            <button class="btn btn-primary">Sync / import</button>
+          </div>
+        </header>
+
+        <div class="bands-bar">
+          <div class="bands-purpose">
+            <label for="assets-purpose">Bands</label>
+            <select id="assets-purpose">
+              <option value="growth" selected>Growth</option>
+              <option value="transition">Transition</option>
+              <option value="income">Income &amp; stability</option>
+            </select>
+          </div>
+          <p class="bands-summary" id="bands-summary">Compared to Growth targets</p>
+          <button type="button" class="linkish" data-go="module-investing">Edit in Investing</button>
+        </div>
+
+        <div class="alloc-ribbon" id="alloc-ribbon" aria-label="Allocation vs bands">
+          <!-- filled by JS -->
+        </div>
+
+        <div class="sheet-panel">
+          <div class="sheet-head">
+            <h2>Accounts</h2>
+            <p>Spreadsheet view — same shape as your Investment Portfolio Template.</p>
+          </div>
+          <div class="table-scroll">
+            <table class="sheet">
+              <thead>
+                <tr>
+                  <th>Account</th>
+                  <th>Asset class</th>
+                  <th>Type</th>
+                  <th>Retirement?</th>
+                  <th class="num">Balance</th>
+                  <th class="num">Allocation</th>
+                  <th class="num">Non-retirement</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Schwab — Roth IRA</td>
+                  <td>Stocks</td>
+                  <td>Roth IRA</td>
+                  <td>Yes</td>
+                  <td class="num">$52,342</td>
+                  <td class="num">15.3%</td>
+                  <td class="num muted">—</td>
+                </tr>
+                <tr>
+                  <td>Fidelity</td>
+                  <td>Stocks</td>
+                  <td>401(k)</td>
+                  <td>Yes</td>
+                  <td class="num">$79,235</td>
+                  <td class="num">23.1%</td>
+                  <td class="num muted">—</td>
+                </tr>
+                <tr>
+                  <td>Chase Brokerage</td>
+                  <td>Stocks</td>
+                  <td>Regular</td>
+                  <td>No</td>
+                  <td class="num">$109,000</td>
+                  <td class="num">31.8%</td>
+                  <td class="num">51.7%</td>
+                </tr>
+                <tr>
+                  <td>M1</td>
+                  <td>Stocks</td>
+                  <td>Regular</td>
+                  <td>No</td>
+                  <td class="num">$41,981</td>
+                  <td class="num">12.3%</td>
+                  <td class="num">19.9%</td>
+                </tr>
+                <tr>
+                  <td>Cash</td>
+                  <td>Cash</td>
+                  <td>Regular</td>
+                  <td>No</td>
+                  <td class="num">$20,000</td>
+                  <td class="num">5.8%</td>
+                  <td class="num">9.5%</td>
+                </tr>
+                <tr>
+                  <td>Real Estate Funds</td>
+                  <td>Real Estate</td>
+                  <td>Regular</td>
+                  <td>No</td>
+                  <td class="num">$35,000</td>
+                  <td class="num">10.2%</td>
+                  <td class="num">16.6%</td>
+                </tr>
+                <tr>
+                  <td>Bitcoin</td>
+                  <td>Alternatives</td>
+                  <td>Regular</td>
+                  <td>No</td>
+                  <td class="num">$5,000</td>
+                  <td class="num">1.5%</td>
+                  <td class="num">2.4%</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="4">Total</td>
+                  <td class="num">$342,558</td>
+                  <td></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td colspan="4">Non-retirement</td>
+                  <td class="num">$210,981</td>
+                  <td></td>
+                  <td></td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ========== SCREEN: Ethics ========== -->
+    <section class="screen" data-screen="ethics" aria-label="Ethics screening">
+      <aside class="sidebar">
+        <a class="brand" href="#" data-go="plan">muslim.finance</a>
+        <p class="side-stage">Plan</p>
+        <nav class="side-nav">
+          <button class="nav-item" data-go="plan">My Plan</button>
+          <button class="nav-item" data-go="assets">Assets</button>
+          <button class="nav-item is-active" data-go="ethics">Ethics</button>
+          <button class="nav-item" data-go="guides">Guides</button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="main-head">
+          <div>
+            <p class="crumb">Ethics</p>
+            <h1>Ethics screen</h1>
+            <p class="sub">Zoya-style baseline, then customize. Scores your equity holdings against the current rules.</p>
+          </div>
+        </header>
+
+        <div class="ethics-score" id="ethics-score">
+          <!-- filled by JS -->
+        </div>
+
+        <div class="ethics-presets" role="group" aria-label="Screening baseline">
+          <button type="button" class="ethics-preset is-selected" data-ethics-preset="zoya">
+            <strong>Zoya baseline</strong>
+            <span>Business + financial screens used by Zoya-style AAOIFI screening.</span>
+          </button>
+          <button type="button" class="ethics-preset" data-ethics-preset="strict">
+            <strong>Stricter</strong>
+            <span>Weapons on, lower debt and interest caps.</span>
+          </button>
+          <button type="button" class="ethics-preset" data-ethics-preset="custom">
+            <strong>Custom</strong>
+            <span>Your last edits. Change any rule below.</span>
+          </button>
+        </div>
+
+        <div class="ethics-layout">
+          <div class="ethics-rules">
+            <div class="ethics-card">
+              <h2>Business screens</h2>
+              <p class="ethics-card-sub">Exclude companies whose primary business is in these areas.</p>
+              <ul class="ethics-toggles" id="ethics-business">
+                <!-- filled by JS -->
+              </ul>
+            </div>
+
+            <div class="ethics-card">
+              <h2>Financial screens</h2>
+              <p class="ethics-card-sub">Caps on leverage and interest-related income.</p>
+              <div class="ethics-sliders" id="ethics-financial">
+                <!-- filled by JS -->
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" id="ethics-reset">Reset to Zoya baseline</button>
+            </div>
+          </div>
+
+          <div class="ethics-holdings-panel">
+            <div class="ethics-card">
+              <div class="ethics-holdings-head">
+                <h2>Your equities</h2>
+                <p class="ethics-card-sub">Mock holdings from Assets · scored against your current rules.</p>
+              </div>
+              <div class="table-scroll">
+                <table class="ethics-table" id="ethics-table">
+                  <thead>
+                    <tr>
+                      <th>Holding</th>
+                      <th class="num">Weight</th>
+                      <th>Status</th>
+                      <th>Why</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ========== SCREEN: Guides library ========== -->
+    <section class="screen" data-screen="guides" aria-label="Guides library">
+      <aside class="sidebar">
+        <a class="brand" href="#" data-go="plan">muslim.finance</a>
+        <p class="side-stage">Plan</p>
+        <nav class="side-nav">
+          <button class="nav-item" data-go="plan">My Plan</button>
+          <button class="nav-item" data-go="assets">Assets</button>
+          <button class="nav-item" data-go="ethics">Ethics</button>
+          <button class="nav-item is-active" data-go="guides">Guides</button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="main-head">
+          <div>
+            <p class="crumb">Guides</p>
+            <h1>Guides</h1>
+          </div>
+        </header>
+
+        <div class="guide-groups">
+          <div class="guide-group">
+            <h2>Basics</h2>
+            <ul class="guide-list">
+              <li>
+                <button type="button" data-open-guide="paycheck">
+                  <strong>How to split your paycheck</strong>
+                  <span>In Foundations</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-open-guide="two-checking">
+                  <strong>Two checking accounts</strong>
+                  <span>In Foundations</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-open-guide="emergency">
+                  <strong>Emergency fund without interest</strong>
+                  <span>In Foundations</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div class="guide-group">
+            <h2>Investing</h2>
+            <ul class="guide-list">
+              <li>
+                <button type="button" data-open-guide="start-investing">
+                  <strong>How to start investing as a Muslim</strong>
+                  <span>In Investing</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-open-guide="funds">
+                  <strong>Halal funds</strong>
+                  <span>In Investing</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-open-guide="portfolio">
+                  <strong>Halal portfolio setup</strong>
+                  <span>In Investing</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div class="guide-group">
+            <h2>Family</h2>
+            <ul class="guide-list">
+              <li>
+                <button type="button" data-open-guide="will">
+                  <strong>Will / wassiyah</strong>
+                  <span>In Trust &amp; estate</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-open-guide="esa">
+                  <strong>ESA vs 529 vs custodial</strong>
+                  <span>In Education</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-open-guide="zakat">
+                  <strong>Zakat on stocks and 401(k)s</strong>
+                  <span>In Giving &amp; zakat</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+    </section>
+
+  </div>
+
+  <!-- In-plan guide reader -->
+  <div class="guide-drawer" id="guide-drawer" hidden>
+    <div class="guide-drawer-backdrop" data-close-guide></div>
+    <aside class="guide-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="guide-drawer-title">
+      <header class="guide-drawer-head">
+        <p class="guide-drawer-kicker">Guide</p>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-guide>Close</button>
+      </header>
+      <article class="guide-drawer-body">
+        <p class="crumb" id="guide-drawer-crumb">Basics</p>
+        <h1 id="guide-drawer-title">Guide</h1>
+        <p class="byline">By Safeer Mohiuddin and Sh. Umer Khan</p>
+        <div class="tldr"><b>Short answer</b><span id="guide-drawer-tldr"></span></div>
+        <div id="guide-drawer-body"></div>
+      </article>
+      <footer class="guide-drawer-foot">
+        <button type="button" class="btn btn-primary" data-close-guide data-mark-guide-done>Mark guide done · back to plan</button>
+        <a class="btn btn-ghost" id="guide-drawer-full" href="#" target="_blank" rel="noopener">Open full guide ↗</a>
+      </footer>
+    </aside>
+  </div>
+
+  <div class="mock-bar" aria-hidden="false">
+    <span>Mockups</span>
+    <button data-go="plan">1 · Plan</button>
+    <button data-go="module-foundations">2 · Foundations</button>
+    <button data-go="module-estate">3 · Estate</button>
+    <button data-go="module-investing">4 · Investing</button>
+    <button data-go="guides">5 · Guides</button>
+    <button data-go="assets">6 · Assets</button>
+    <button data-go="ethics">7 · Ethics</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

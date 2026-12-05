@@ -1,0 +1,7 @@
+name = "muslim-finance-plan"
+compatibility_date = "2024-11-01"
+account_id = "3c1a2b414b52f1607ba6601ee6dc9710"
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
