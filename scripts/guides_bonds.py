@@ -10,7 +10,7 @@ Sources:
   for Muslims yet", Sh. Umer's list of riba investments, Amana Income for steadier
   stocks, 401(k) advice to avoid bond and target-date funds.
 - Fund facts are from the fund companies' own pages, checked Dec 2026:
-  sp-funds.com (SPSK, SPRE, data as of 11/30/2026) and saturna.com (Amana
+  sp-funds.com (SPSK, data as of 11/30/2026) and saturna.com (Amana
   Participation). Refresh them when this guide is next touched.
 - AAOIFI Feb 2008 sukuk guidance and Sh. Taqi Usmani's 2008 remark (~85% of
   sukuk not compliant), as reported by Arab News and the Washington Times.
@@ -25,7 +25,6 @@ The two sukuk guides judge compliance, so they are flagged review=True for Sh. U
 
 SPSK = '<a href="https://www.sp-funds.com/spsk/" target="_blank" rel="noopener">SPSK</a>'
 AMAPX = '<a href="https://www.saturna.com/amana/participation-fund" target="_blank" rel="noopener">Amana Participation (AMAPX)</a>'
-SPRE = '<a href="https://www.sp-funds.com/spre/" target="_blank" rel="noopener">SPRE</a>'
 NEEYAH = '<a href="https://neeyah.com" target="_blank" rel="noopener">Neeyah</a>'
 
 GUIDES_BONDS = [
@@ -112,7 +111,7 @@ body="""
 <ul>
   <li><b>Own a rental outright.</b> Full control, real work, and a lot of money in one property.</li>
   <li><b>A debt-free real estate fund.</b> A share of many properties, with someone else managing them. """ + NEEYAH + """ is one; I help run it, so I'm not neutral.</li>
-  <li><b>A Shariah-screened REIT fund</b> such as """ + SPRE + """ (fee 0.50%). Easy to buy and sell, but it trades on the stock market and swings more like a stock.</li>
+  <li><b>A Shariah-screened REIT fund.</b> Easy to buy and sell, but it trades on the stock market and swings more like a stock.</li>
 </ul>
 <p>When comparing rentals and funds, prioritize cash flow with some appreciation rather than appreciation alone.</p>
 
@@ -146,7 +145,7 @@ body="""
 <h2>In a regular brokerage IRA</h2>
 <ul>
   <li><b>Sukuk funds.</b> """ + SPSK + """ is an ETF you can buy at any brokerage. """ + AMAPX + """ is a mutual fund from Saturna, with no minimum for tax-sheltered accounts. Both hold mostly Gulf and Asian issuers; read <a href="/guides/halal-bonds-sukuk-vs-real-estate">why I'm wary of sukuk</a> before you buy.</li>
-  <li><b>A Shariah-screened REIT fund,</b> such as """ + SPRE + """. It's real estate, but it trades like a stock, so don't expect it to be steady.</li>
+  <li><b>A Shariah-screened REIT fund.</b> It's real estate, but it trades like a stock, so don't expect it to be steady.</li>
   <li><b>Steadier stocks.</b> Amana Income (AMANX) invests in stable, dividend-paying companies. It's not fixed income, but it's a calmer stock fund for money you'll need sooner.</li>
   <li><b>Check your cash.</b> Uninvested cash in an IRA is often swept into an account that pays interest. Ask your brokerage what happens to idle cash and keep it small.</li>
 </ul>
