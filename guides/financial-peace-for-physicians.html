@@ -33,16 +33,31 @@
   <h1>Financial peace for physicians</h1>
   <p class="byline">By Safeer Mohiuddin and Sh. Umer Khan</p>
   <div class="tldr"><b>Short answer</b>The jump from residency to attending is sudden. Build a simple automatic system before the raise hits: two-thirds for living expenses, and the last third split between giving, investing and saving. Keep it simple, automatic and long-term.</div>
+<p class="paths">If you want a starting point: <a href="#split">the paycheck split</a>, <a href="#mix">the investment mix</a>, <a href="/guides/roth-ira-for-resident-physicians">still in residency</a>, or <a href="/guides/retirement-accounts-for-physicians">already attending</a>.</p>
+
 <p>You spent almost a decade getting here. Don't spend your 7-off working for your money. Let it work for you.</p>
 <p>Physicians face a path almost no other career does: years of school and residency on a low flat income, then a sharp step up to attending pay. That cliff is a gift if you have a system ready, and a trap if you don't.</p>
+
+<ol class="map" aria-label="The whole framework in four beats">
+  <li><span class="n">1</span><p><strong>Build a system, not a dashboard.</strong> Track enough to know where you stand. Don't make money your second residency.</p></li>
+  <li><span class="n">2</span><p><strong>Split the paycheck once.</strong> About two-thirds for living. The last third goes to giving, investing and saving — automatically.</p></li>
+  <li><span class="n">3</span><p><strong>Invest simple and long-term.</strong> A few halal funds, matched to when you'll need the money.</p></li>
+  <li><span class="n">4</span><p><strong>Use the physician windows.</strong> Roth while income is low. Employer accounts and stacking once you're attending.</p></li>
+</ol>
 
 <h2>Money is a responsibility, not an outcome</h2>
 <p>Most conversations about money focus on tracking dollars. I'd rather you create a system. Managing money well is a lot like a good productivity system: you keep track of everything without making it your full-time job, you set goals, you automate the manual work, and you save your attention for the big picture.</p>
 
+<div class="aside">
+  <span class="k">How I think about it</span>
+  <p>If your money setup only works when you open an app every night, it won't survive a busy service week. The point is a system that runs while you're in the hospital.</p>
+</div>
+
 <h2>The golden mean</h2>
 <p>The Quran describes people who, when they spend, are neither excessive nor stingy, but moderate between the two (25:67). That's the frame: not maximizing net worth, and not living below your means forever. A balance between stingy and lavish, so money works for you instead of the other way around. See <a href="/guides/budgeting-golden-mean">budgeting the Islamic way</a>.</p>
 
-<h2>Starting out: how to split the paycheck</h2>
+<h2 id="split">Starting out: how to split the paycheck</h2>
+<p>When you're getting started — residency, early attending, or anyone rebuilding — I use the same split I use myself:</p>
 <div class="box">
   <h3>When you're getting started</h3>
   <div class="table-scroll"><table>
@@ -53,12 +68,85 @@
     <tr><td class="num">11%</td><td>Saving</td></tr>
   </table></div>
 </div>
+
+<ul class="jobs">
+  <li>
+    <p class="what">Keep life funded</p>
+    <span class="eq">≈ two-thirds</span>
+    <p class="why">Needs and wants in one place. Spend what's there without tracking every coffee.</p>
+  </li>
+  <li>
+    <p class="what">Give first, on purpose</p>
+    <span class="eq">≈ 11%</span>
+    <p class="why">Zakat and sadaqah aren't leftovers. Automate them so the busy months still count.</p>
+  </li>
+  <li>
+    <p class="what">Grow what you don't need soon</p>
+    <span class="eq">≈ 11%</span>
+    <p class="why">Investing for years away. A few <a href="/guides/halal-funds-we-recommend">halal funds</a>, not a new thesis every month.</p>
+  </li>
+  <li>
+    <p class="what">Park the near-term</p>
+    <span class="eq">≈ 11%</span>
+    <p class="why">Emergency fund and goals inside a year. Keep this out of the market.</p>
+  </li>
+</ul>
+
 <p>Automate it with two accounts: an expenses account that gets about two-thirds of take-home pay, and a future / purpose account that gets the rest for automatic giving, investing and saving. <a href="/guides/split-your-paycheck">How to split your paycheck</a> and <a href="/guides/two-checking-accounts">the two-account setup</a>.</p>
+
+<div class="aside">
+  <span class="k">Think of it this way</span>
+  <p>Your expenses account is the checking account you live from. Your purpose account is the one that pays Future You and the people you're responsible for — without another decision every payday.</p>
+</div>
+
+<div class="widget" id="split-widget" data-widget="paycheck-split">
+  <div class="wh"><b>If your take-home were…</b><span>rough math only</span></div>
+  <label for="pay">Monthly take-home: <strong id="pay-label">$8,000</strong></label>
+  <input id="pay" type="range" min="3000" max="30000" step="500" value="8000">
+  <div class="out">
+    <div><span>Living (~⅔)</span><br><strong id="live-out">$5,333</strong></div>
+    <div><span>Giving (~11%)</span><br><strong id="give-out">$889</strong></div>
+    <div><span>Investing (~11%)</span><br><strong id="invest-out">$889</strong></div>
+    <div><span>Saving (~11%)</span><br><strong id="save-out">$889</strong></div>
+  </div>
+</div>
+<script>
+(function () {
+  var pay = document.getElementById("pay");
+  if (!pay) return;
+  var label = document.getElementById("pay-label");
+  var live = document.getElementById("live-out");
+  var give = document.getElementById("give-out");
+  var invest = document.getElementById("invest-out");
+  var save = document.getElementById("save-out");
+  function money(n) {
+    return "$" + Math.round(n).toLocaleString("en-US");
+  }
+  function sync() {
+    var p = Number(pay.value);
+    label.textContent = money(p);
+    live.textContent = money(p * 2 / 3);
+    var third = p / 9;
+    give.textContent = money(third);
+    invest.textContent = money(third);
+    save.textContent = money(third);
+  }
+  pay.addEventListener("input", sync);
+  sync();
+})();
+</script>
 
 <h2>As you get stable</h2>
 <p>When income is steady and the emergency fund is built, living expenses and short-term savings can shrink as a share of the pie, and giving and investing can rise. The order stays the same. The percentages move.</p>
 
-<h2>Investing: simple, automatic, long-term</h2>
+<details class="deeper">
+  <summary>What “stable” usually means in practice</summary>
+  <div class="body">
+    <p>For most people I talk to, it means: three months of expenses sitting in a plain account, no high-interest consumer debt chasing you, and a month or two of the automatic split actually landing without you raiding the purpose account. Then you can tilt more toward investing and giving. Until then, protect the system — don't optimize it.</p>
+  </div>
+</details>
+
+<h2 id="mix">Investing: simple, automatic, long-term</h2>
 <p>The best investing strategy is one you can stick with. Active investors historically perform worse than passive ones, including many professional managers. Prefer a few <a href="/guides/halal-funds-we-recommend">halal funds</a>, automatic contributions, and a strategic mix by time horizon. <a href="/guides/halal-portfolio-in-10-minutes">Build the allocation in 10 minutes</a>.</p>
 <div class="box">
   <h3>Growth → transition → income</h3>
@@ -73,11 +161,19 @@
 </div>
 <p>Don't invest in something you don't understand. Know what you know, and know what you don't.</p>
 
+<details class="deeper">
+  <summary>How often I actually touch this</summary>
+  <div class="body">
+    <p>I recalibrate a few times a year, not every week. The ± ranges exist so a normal market move doesn't force you to act. Point new contributions at whatever you're short on. Selling to rebalance is rarely the first move.</p>
+  </div>
+</details>
+
 <h2>Physician-specific next steps</h2>
+<p>The framework above is the same one I'd hand anyone. The physician-specific part is which doors open at which stage:</p>
 <ul>
-  <li><a href="/guides/physician-money-mistakes">Common money mistakes I hear from doctors</a></li>
-  <li><a href="/guides/roth-ira-for-resident-physicians">Roth IRA while you're still in residency</a></li>
-  <li><a href="/guides/retirement-accounts-for-physicians">Retirement account optimizations for physicians</a></li>
+  <li><a href="/guides/physician-money-mistakes">Common money mistakes I hear from doctors</a> — what friends and cousins text me after the raise</li>
+  <li><a href="/guides/roth-ira-for-resident-physicians">Roth IRA while you're still in residency</a> — use the low-income window before it closes</li>
+  <li><a href="/guides/retirement-accounts-for-physicians">Retirement account optimizations for physicians</a> — mega backdoor, 403(b)+457(b), Solo 401(k)</li>
 </ul>
   <div class="cta">
     <p>New posts on halal personal finance and investing, a few times a month.</p>
