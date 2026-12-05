@@ -6,6 +6,9 @@
 name = "muslim-finance"
 compatibility_date = "2025-12-01"
 
+# Required for `npx wrangler preview` (Workers Builds PR previews)
+[previews]
+
 [assets]
 directory = "./dist"
 not_found_handling = "404-page"
