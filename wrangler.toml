@@ -1,14 +1,10 @@
-# Cloudflare Workers — static assets (Workers Builds runs wrangler deploy / preview)
-# Build: npm run build  →  ./dist
-# Dashboard: Workers & Pages → muslim-finance
-# Custom domains muslim.finance + www are already attached in Cloudflare.
+# Cloudflare Workers — static assets
+# Dashboard deploy command should be: npx wrangler deploy
+# Dashboard preview command (recommended): npx wrangler versions upload
+# Custom domains muslim.finance + www are attached in Cloudflare.
 
 name = "muslim-finance"
 compatibility_date = "2025-12-01"
-
-# Runs before wrangler deploy / preview even if dashboard Build command is empty.
-[build]
-command = "npm run build"
 
 [assets]
 directory = "./dist"
