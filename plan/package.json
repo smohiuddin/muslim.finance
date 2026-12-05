@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "echo \"Deploy from repo root: npm run deploy\" && exit 1"
   },
   "dependencies": {
     "react": "^19.3.1",
