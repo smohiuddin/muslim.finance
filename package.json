@@ -2,6 +2,9 @@
   "name": "muslim-finance",
   "private": true,
   "description": "Static muslim.finance site for Cloudflare Workers",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "node scripts/prepare-dist.mjs",
     "deploy": "npm run build && wrangler deploy"
