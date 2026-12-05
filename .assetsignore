@@ -1,0 +1,15 @@
+# Keep Workers asset uploads to the public site only.
+.git
+.github
+.assetsignore
+.gitignore
+wrangler.toml
+Gemfile
+README.md
+_config.yml
+_layouts
+docs
+scripts
+*.py
+*.md
+.nojekyll
