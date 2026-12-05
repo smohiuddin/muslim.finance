@@ -1,0 +1,12 @@
+{
+  "name": "muslim-finance",
+  "private": true,
+  "description": "Static muslim.finance site for Cloudflare Workers",
+  "scripts": {
+    "build": "node scripts/prepare-dist.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  }
+}

@@ -1,12 +1,16 @@
-# Cloudflare Workers — static assets (Workers Builds runs `wrangler deploy`)
-# Site is already static HTML; no build step.
-#
+# Cloudflare Workers — static assets (Workers Builds runs wrangler deploy / preview)
+# Build: npm run build  →  ./dist
 # Dashboard: Workers & Pages → muslim-finance
-# After DNS is on Cloudflare, attach custom domains muslim.finance + www.
+# Custom domains muslim.finance + www are already attached in Cloudflare.
 
 name = "muslim-finance"
 compatibility_date = "2025-12-01"
 
+# Runs before wrangler deploy / preview even if dashboard Build command is empty.
+[build]
+command = "npm run build"
+
 [assets]
-directory = "."
+directory = "./dist"
 not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
