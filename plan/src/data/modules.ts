@@ -11,103 +11,61 @@ export type PlanModule = {
   id: ModuleId;
   title: string;
   desc: string;
-  done: number;
-  total: number;
-  href?: string;
-  cta: string;
-  bars: { label: string; fill: "full" | "half" | "empty" }[];
+  href: string;
+  /** Labels shown as progress bars on the plan card (map 1:1 to early checklist tasks). */
+  barLabels: string[];
 };
 
 export const planModules: PlanModule[] = [
   {
     id: "foundations",
     title: "Foundations",
-    desc: "Paycheck split, emergency fund, two checking accounts.",
-    done: 3,
-    total: 3,
+    desc: "Paycheck split, two checking accounts, emergency fund, and debt.",
     href: "/foundations",
-    cta: "Continue checklist",
-    bars: [
-      { label: "Paycheck split", fill: "full" },
-      { label: "Emergency fund", fill: "full" },
-      { label: "Two checking accounts", fill: "full" },
-    ],
+    barLabels: ["Paycheck split", "Two checking accounts", "Emergency fund", "Clear debt"],
   },
   {
     id: "investing",
     title: "Investing",
-    desc: "Pick Growth, Transition, or Income — then compare your allocation to the guidelines.",
-    done: 2,
-    total: 4,
+    desc: "Pick Growth, Transition, or Income — then funds and guideline bands.",
     href: "/investing",
-    cta: "Continue",
-    bars: [
-      { label: "Purpose: Growth", fill: "half" },
-      { label: "Halal portfolio setup", fill: "half" },
-      { label: "Compare to guidelines", fill: "empty" },
-    ],
+    barLabels: ["Purpose", "Start investing", "Core funds", "Compare guidelines"],
   },
   {
     id: "retirement",
     title: "Retirement accounts",
     desc: "Employer match first, then Roth / backdoor paths and halal fund choices.",
-    done: 1,
-    total: 3,
-    cta: "Go to tasks",
-    bars: [
-      { label: "Employer match", fill: "full" },
-      { label: "Roth / backdoor path", fill: "empty" },
-      { label: "Halal fund choices", fill: "empty" },
-    ],
+    href: "/retirement",
+    barLabels: ["Employer match", "Halal 401(k)", "Roth path", "Backdoor Roth"],
   },
   {
     id: "estate",
     title: "Trust & estate",
-    desc: "Will / wassiyah, healthcare directive, power of attorney.",
-    done: 1,
-    total: 7,
+    desc: "Will / wassiyah, healthcare directive, power of attorney, beneficiaries.",
     href: "/estate",
-    cta: "Start module",
-    bars: [
-      { label: "Will / wassiyah", fill: "empty" },
-      { label: "Healthcare directive", fill: "empty" },
-      { label: "Beneficiaries", fill: "empty" },
-    ],
+    barLabels: ["Will / wassiyah", "Healthcare directive", "Power of attorney", "Beneficiaries"],
   },
   {
     id: "education",
     title: "Education for kids",
     desc: "ESA vs custodial vs 529 — pick a vehicle, open it, automate a small amount.",
-    done: 0,
-    total: 4,
-    cta: "Start module",
-    bars: [
-      { label: "ESA vs custodial", fill: "empty" },
-      { label: "Open & automate", fill: "empty" },
-    ],
+    href: "/education",
+    barLabels: ["Pick a vehicle", "Open & fund", "Automate"],
   },
   {
     id: "home",
     title: "Home",
     desc: "When you’re ready: halal financing options and whether buying fits your plan.",
-    done: 0,
-    total: 3,
-    cta: "Start module",
-    bars: [
-      { label: "Halal financing", fill: "empty" },
-      { label: "Ready vs waiting", fill: "empty" },
-    ],
+    href: "/home",
+    barLabels: ["Ready vs waiting", "Halal financing", "Fit the payment"],
   },
   {
     id: "giving",
     title: "Giving & zakat",
-    desc: "Zakat on accounts and ongoing charity.",
-    done: 2,
-    total: 3,
-    cta: "Continue",
-    bars: [
-      { label: "Zakat on accounts", fill: "half" },
-      { label: "Donor-advised fund", fill: "empty" },
-    ],
+    desc: "Zakat on accounts, a donor-advised fund, and giving appreciated stock.",
+    href: "/giving",
+    barLabels: ["Zakat on accounts", "Donor-advised fund", "Donate stock"],
   },
 ];
+
+export const moduleOrder: ModuleId[] = planModules.map((m) => m.id);

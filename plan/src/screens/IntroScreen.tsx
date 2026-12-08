@@ -1,6 +1,9 @@
 import { Link } from "react-router-dom";
+import { usePlan } from "../state/PlanStore";
 
 export function IntroScreen() {
+  const { hasProgress, resumePath } = usePlan();
+
   return (
     <section className="intro" aria-label="Financial Peace">
       <div className="intro-top">
@@ -16,8 +19,8 @@ export function IntroScreen() {
         <p className="eyebrow">Financial Peace</p>
         <h1>A system for your money</h1>
         <p className="intro-lede">
-          Decide the mix once. List your accounts. See the one gap that matters. Recalibrate a few
-          times a year.
+          Decide the mix once. Work the checklists. Use the guides when you need the steps.
+          Recalibrate a few times a year.
         </p>
 
         <div className="intro-mix" aria-hidden="true">
@@ -51,9 +54,15 @@ export function IntroScreen() {
           <Link className="btn btn-primary" to="/plan">
             Open your plan
           </Link>
-          <Link className="btn btn-soft" to="/plan">
-            Continue where I left off
-          </Link>
+          {hasProgress ? (
+            <Link className="btn btn-soft" to={resumePath}>
+              Continue where I left off
+            </Link>
+          ) : (
+            <Link className="btn btn-soft" to="/foundations">
+              Start with Foundations
+            </Link>
+          )}
         </div>
         <p className="intro-fine">Stays on this device. Nothing is uploaded.</p>
       </div>

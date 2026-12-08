@@ -1,6 +1,7 @@
 import { NavLink, useLocation } from "react-router-dom";
+import { planModules } from "../data/modules";
 
-const modulePaths = ["/foundations", "/investing", "/estate"];
+const modulePaths = planModules.map((m) => m.href);
 
 export function Sidebar({
   sub,
@@ -8,7 +9,7 @@ export function Sidebar({
   sub?: { label: string; to?: string; active?: boolean; ring?: "done" | "mid" | "low" | "" }[];
 }) {
   const { pathname } = useLocation();
-  const onModule = modulePaths.some((p) => pathname.startsWith(p));
+  const onModule = modulePaths.some((p) => pathname === p || pathname.startsWith(`${p}/`));
 
   return (
     <aside className="sidebar">

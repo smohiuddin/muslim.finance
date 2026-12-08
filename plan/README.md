@@ -1,6 +1,6 @@
-# muslim.finance Plan
+# muslim.finance Plan (`/peace`)
 
-Planning app (not a Mint-style tracker): plan modules, asset bands, ethics screens, and guides.
+Planning app (not a Mint-style tracker): checklist modules, sample asset bands, ethics screens, and guides from muslim.finance.
 
 ## Dev
 
@@ -10,17 +10,17 @@ npm install
 npm run dev
 ```
 
-Open http://127.0.0.1:5173
+Open http://127.0.0.1:5173/peace/
 
 ## Deploy (Cloudflare Worker / assets)
+
+From repo root:
 
 ```bash
 npm run deploy
 ```
 
-Uses account `muslim.finance` via `wrangler.toml`.
-
 ## What’s real vs later
 
-- **Now:** React app with routed screens, localStorage for purpose / ethics / not-relevant, sample portfolio data from the Investment Portfolio Template shape.
-- **Next:** auth, live brokerage sync, editable accounts, checklist progress persistence, production guide URLs on muslim.finance.
+- **Now:** Checklists for Foundations, Investing, Retirement, Estate, Education, Home, and Giving — progress in `localStorage`. Foundations coach (paycheck → two accounts → emergency fund). Guide drawer links to published `/guides/*.html` articles. Sample Assets / Ethics portfolios clearly labeled.
+- **Next:** auth, live brokerage sync, editable accounts, production polish on empty states.

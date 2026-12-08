@@ -1,18 +1,22 @@
 import { guideGroups, guides, type GuideId } from "../data/guides";
+import { checklistTasks } from "../data/checklist";
 import { usePlan } from "../state/PlanStore";
 import { Sidebar } from "../components/Sidebar";
 
-const moduleHints: Partial<Record<GuideId, string>> = {
-  paycheck: "In Foundations",
-  "two-checking": "In Foundations",
-  emergency: "In Foundations",
-  "start-investing": "In Investing",
-  funds: "In Investing",
-  portfolio: "In Investing",
-  will: "In Trust & estate",
-  esa: "In Education",
-  zakat: "In Giving & zakat",
-};
+function moduleHint(id: GuideId): string {
+  const task = checklistTasks.find((t) => t.guideId === id);
+  if (!task) return guides[id].crumb;
+  const titles: Record<string, string> = {
+    foundations: "In Foundations",
+    investing: "In Investing",
+    retirement: "In Retirement",
+    estate: "In Trust & estate",
+    education: "In Education",
+    home: "In Home",
+    giving: "In Giving & zakat",
+  };
+  return titles[task.moduleId] ?? guides[id].crumb;
+}
 
 export function GuidesScreen() {
   const { openGuide } = usePlan();
@@ -25,6 +29,7 @@ export function GuidesScreen() {
           <div>
             <p className="crumb">Guides</p>
             <h1>Guides</h1>
+            <p className="sub">Short answers here — full articles on muslim.finance.</p>
           </div>
         </header>
 
@@ -39,7 +44,7 @@ export function GuidesScreen() {
                     <li key={id}>
                       <button type="button" onClick={() => openGuide(id)}>
                         <strong>{g.title}</strong>
-                        <span>{moduleHints[id] ?? g.crumb}</span>
+                        <span>{moduleHint(id)}</span>
                       </button>
                     </li>
                   );

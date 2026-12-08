@@ -39,13 +39,20 @@ export function EthicsScreen() {
         <header className="main-head">
           <div>
             <p className="crumb">Ethics</p>
-            <h1>Ethics screen</h1>
+            <h1>Ethics</h1>
             <p className="sub">
-              Zoya-style baseline, then customize. Scores your equity holdings against the current
-              rules.
+              Start from a Zoya-style AAOIFI baseline (business + financial screens), then
+              customize. Scores sample equity holdings against your rules — not live brokerage data
+              yet.
             </p>
           </div>
         </header>
+        <div className="sample-banner" role="status">
+          <span>
+            <strong>Sample holdings</strong> — pass/fail and purification estimates are demos until
+            accounts sync.
+          </span>
+        </div>
 
         <div className="ethics-score">
           <div className={`ethics-metric ${passPct >= 90 ? "is-good" : "is-warn"}`}>

@@ -14,7 +14,7 @@ import { Sidebar } from "../components/Sidebar";
 const ribbonOrder = ["Stocks", "Real Estate", "Cash", "Alternatives"] as const;
 
 export function AssetsScreen() {
-  const { purpose, setPurpose } = usePlan();
+  const { purpose, setPurpose, useSampleAssets, setUseSampleAssets, setTaskDone } = usePlan();
   const g = guidelines[purpose];
   const totals = classTotals();
   const nonRetTotal = accounts.filter((a) => !a.retirement).reduce((s, a) => s + a.balance, 0);
@@ -38,23 +38,70 @@ export function AssetsScreen() {
     ? `${g.label}: ${summaryParts.join(", ")} vs target bands`
     : `${g.label}: all classes in band`;
 
+  if (!useSampleAssets) {
+    return (
+      <section className="screen active" data-screen="assets" aria-label="Assets">
+        <Sidebar />
+        <main className="main">
+          <header className="main-head">
+            <div>
+              <p className="crumb">Assets</p>
+              <h1>Your accounts</h1>
+              <p className="sub">List what you own, then compare the mix to your investing purpose.</p>
+            </div>
+          </header>
+
+          <div className="empty-hero">
+            <h2>No accounts yet</h2>
+            <p>
+              Editable accounts and brokerage sync are next. For now you can preview the allocation
+              bands with a sample portfolio — clearly marked as sample — or keep working the
+              Investing checklist.
+            </p>
+            <div className="coach-actions">
+              <button
+                type="button"
+                className="btn btn-primary"
+                onClick={() => {
+                  setUseSampleAssets(true);
+                  setTaskDone("investing:compare", true);
+                }}
+              >
+                Preview sample portfolio
+              </button>
+              <Link className="btn btn-ghost" to="/investing">
+                Back to Investing
+              </Link>
+            </div>
+            <p className="intro-fine">Sample data never leaves this device and isn’t yours.</p>
+          </div>
+        </main>
+      </section>
+    );
+  }
+
   return (
     <section className="screen active" data-screen="assets" aria-label="Assets">
       <Sidebar />
       <main className="main">
+        <div className="sample-banner" role="status">
+          <span>
+            <strong>Sample portfolio</strong> — example balances for learning the bands, not your
+            accounts.
+          </span>
+          <button type="button" className="btn-text" onClick={() => setUseSampleAssets(false)}>
+            Hide sample
+          </button>
+        </div>
+
         <header className="main-head">
           <div>
             <p className="crumb">Assets</p>
             <h1 className="total">{money(portfolioTotal)}</h1>
-            <p className="sub">Total portfolio</p>
+            <p className="sub">Sample total portfolio</p>
           </div>
           <div className="head-actions">
-            <button type="button" className="btn btn-ghost">
-              Add account
-            </button>
-            <button type="button" className="btn btn-primary">
-              Sync / import
-            </button>
+            <span className="coming-soon-note">Add account &amp; sync — coming soon</span>
           </div>
         </header>
 
@@ -79,10 +126,12 @@ export function AssetsScreen() {
 
         <div className="alloc-ribbon" aria-label="Allocation vs bands">
           {ribbonRows.map(({ name, dollars, actualPct, row, st }) => {
+            const lo = st.lo == null ? null : Math.max(0, st.lo);
+            const hi = st.hi == null ? null : Math.min(100, st.hi);
             const bandText =
               row.mid == null
                 ? "No target"
-                : `${row.mid}% ±${row.band}% · ${st.lo}–${st.hi}%`;
+                : `${row.mid}% ±${row.band}% · ${lo}–${hi}%`;
             return (
               <div key={name} className={`alloc-item is-${st.key}`}>
                 <div className="alloc-top">
@@ -93,13 +142,13 @@ export function AssetsScreen() {
                 <span className="alloc-pct">
                   {pct(actualPct)} · target {bandText}
                 </span>
-                {row.mid != null && st.lo != null && st.hi != null ? (
+                {row.mid != null && lo != null && hi != null ? (
                   <div className="alloc-meter" aria-hidden="true">
                     <i
                       className="alloc-band"
                       style={{
-                        left: `${Math.max(0, st.lo)}%`,
-                        width: `${Math.min(100, st.hi) - Math.max(0, st.lo)}%`,
+                        left: `${lo}%`,
+                        width: `${Math.max(0, hi - lo)}%`,
                       }}
                     />
                     <i
@@ -116,7 +165,7 @@ export function AssetsScreen() {
         <div className="sheet-panel">
           <div className="sheet-head">
             <h2>Accounts</h2>
-            <p>Spreadsheet view — same shape as your Investment Portfolio Template.</p>
+            <p>Spreadsheet view — same shape as the Investment Portfolio Template.</p>
           </div>
           <div className="table-scroll">
             <table className="sheet">
