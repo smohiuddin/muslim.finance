@@ -41,8 +41,7 @@ export function EthicsScreen() {
             <p className="crumb">Ethics</p>
             <h1>Ethics</h1>
             <p className="sub">
-              Start from a Zoya-style AAOIFI baseline (business + financial screens), then
-              customize. Scores sample equity holdings against your rules — not live brokerage data
+              Start from standard AAOIFI screens (business + financial), then customize. Scores sample equity holdings against your rules — not live brokerage data
               yet.
             </p>
           </div>
@@ -79,8 +78,8 @@ export function EthicsScreen() {
             [
               {
                 key: "zoya" as const,
-                title: "Zoya baseline",
-                desc: "Business + financial screens used by Zoya-style AAOIFI screening.",
+                title: "Standard",
+                desc: "Common AAOIFI business and financial screens.",
               },
               {
                 key: "strict" as const,
@@ -171,7 +170,7 @@ export function EthicsScreen() {
                 className="btn btn-ghost btn-sm"
                 onClick={() => applyEthicsPreset("zoya")}
               >
-                Reset to Zoya baseline
+                Reset to standard
               </button>
             </div>
           </div>
