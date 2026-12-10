@@ -5,7 +5,6 @@ import { PlanProvider } from "./state/PlanStore";
 import { AssetsScreen } from "./screens/AssetsScreen";
 import { EducationScreen } from "./screens/EducationScreen";
 import { EstateScreen } from "./screens/EstateScreen";
-import { EthicsScreen } from "./screens/EthicsScreen";
 import { FoundationsScreen } from "./screens/FoundationsScreen";
 import { GivingScreen } from "./screens/GivingScreen";
 import { GuidesScreen } from "./screens/GuidesScreen";
@@ -25,7 +24,6 @@ export default function App() {
           <Route element={<AppShell />}>
             <Route path="plan" element={<PlanScreen />} />
             <Route path="assets" element={<AssetsScreen />} />
-            <Route path="ethics" element={<EthicsScreen />} />
             <Route path="guides" element={<GuidesScreen />} />
             <Route path="foundations" element={<FoundationsScreen />} />
             <Route path="investing" element={<InvestingScreen />} />

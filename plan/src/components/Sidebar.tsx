@@ -56,12 +56,6 @@ export function Sidebar({
           Assets
         </NavLink>
         <NavLink
-          to="/ethics"
-          className={({ isActive }) => `nav-item${isActive ? " is-active" : ""}`}
-        >
-          Ethics
-        </NavLink>
-        <NavLink
           to="/guides"
           className={({ isActive }) => `nav-item${isActive ? " is-active" : ""}`}
         >
