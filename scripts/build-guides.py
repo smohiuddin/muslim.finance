@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Writes guides/*.html, sitemap.xml and robots.txt from the GUIDES list below.
+"""Writes guides/*.html, sitemap.xml, robots.txt and llms.txt from the GUIDES list below.
 
 Run from the repo root: python3 scripts/build-guides.py guides
-Edit a guide here, then rebuild; do not hand-edit the generated HTML."""
-import html, json, sys, pathlib
+Edit a guide here, then rebuild; do not hand-edit the generated HTML.
+When you change what a guide says, bump its "updated" date in scripts/guide-dates.json."""
+import datetime, html, json, sys, pathlib
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from guides_batch2 import GUIDES2, ZAKAT_STOCKS  # noqa: E402
 from guides_physicians import GUIDES_PHYSICIANS  # noqa: E402
 
 OUT = pathlib.Path(sys.argv[1])
+SCRIPTS = pathlib.Path(__file__).resolve().parent
+DATES = json.loads((SCRIPTS / "guide-dates.json").read_text())
+TODAY = datetime.date.today().isoformat()
 
 POSTHOG = """<script>
   !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister identify alias reset get_distinct_id opt_in_capturing opt_out_capturing has_opted_out_capturing".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -306,6 +310,16 @@ GUIDES += GUIDES_PHYSICIANS
 SLUGS = {g["slug"]: g for g in GUIDES}
 
 
+def dates(slug):
+    d = DATES.get(slug) or {"published": TODAY, "updated": TODAY}
+    return d["published"], d["updated"]
+
+
+def human_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d:%b} {d.day}, {d.year}"
+
+
 def page(g):
     url = f"https://muslim.finance/guides/{g['slug']}"
     hidden = bool(g.get("hidden"))
@@ -317,9 +331,18 @@ def page(g):
     else:
         back_href, back_label = f"/#{g['section']}", "← The full guide"
         crumb = f'<p class="crumb"><a href="/">muslim.finance</a> / <a href="/#{g["section"]}">{g["section_name"]}</a></p>'
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
-          "url": url, "author": [{"@type": "Person", "name": "Safeer Mohiuddin"}, {"@type": "Person", "name": "Umer Khan"}],
-          "publisher": {"@type": "Organization", "name": "muslim.finance", "url": "https://muslim.finance/"}}
+    published, updated = dates(g["slug"])
+    question = g["h1"] if g["h1"].endswith("?") else g["title"]
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": g["h1"], "description": g["desc"], "url": url,
+         "mainEntityOfPage": url, "inLanguage": "en-US",
+         "datePublished": published, "dateModified": updated,
+         "author": [{"@type": "Person", "name": "Safeer Mohiuddin"}, {"@type": "Person", "name": "Umer Khan"}],
+         "publisher": {"@type": "Organization", "name": "muslim.finance", "url": "https://muslim.finance/"}},
+        {"@type": "FAQPage", "url": url, "mainEntity": [
+            {"@type": "Question", "name": question,
+             "acceptedAnswer": {"@type": "Answer", "text": g["short"]}}]},
+    ]}
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -349,7 +372,7 @@ def page(g):
 <article>
   {crumb}
   <h1>{html.escape(g['h1'])}</h1>
-  <p class="byline">By Safeer Mohiuddin and Sh. Umer Khan</p>
+  <p class="byline">By Safeer Mohiuddin and Sh. Umer Khan · Updated <time datetime="{updated}">{human_date(updated)}</time></p>
   <div class="tldr"><b>Short answer</b>{html.escape(g['short'])}</div>
 {g['body'].strip()}
   <div class="cta">
@@ -377,10 +400,22 @@ for g in GUIDES:
 
 # /peace is the Financial Peace product app (hand-maintained). Do not overwrite it here.
 # Sitemap: public pages only (hidden guides + /peace stay off it)
-urls = ["https://muslim.finance/"] + [
-    f"https://muslim.finance/guides/{g['slug']}" for g in GUIDES if not g.get("hidden")
+public = [g for g in GUIDES if not g.get("hidden")]
+home_updated = max([dates(g["slug"])[1] for g in public] + [DATES.get("_home", {}).get("updated", "")])
+urls = [("https://muslim.finance/", home_updated)] + [
+    (f"https://muslim.finance/guides/{g['slug']}", dates(g["slug"])[1]) for g in public
 ]
 (OUT.parent / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+    + "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 (OUT.parent / "robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: https://muslim.finance/sitemap.xml\n")
+
+# llms.txt: plain-text summary for AI assistants (https://llmstxt.org). Hidden guides stay off it.
+sections = {}
+for g in public:
+    sections.setdefault(g["section_name"], []).append(g)
+llms = (SCRIPTS / "llms-header.md").read_text().rstrip() + "\n"
+for name, items in sections.items():
+    llms += f"\n## {name}\n\n" + "".join(
+        f"- [{g['h1']}](https://muslim.finance/guides/{g['slug']}): {g['short']}\n" for g in items)
+(OUT.parent / "llms.txt").write_text(llms)
