@@ -1,0 +1,82 @@
+# muslim.finance
+
+> A free halal personal finance guide for Muslims in the US, by Sh. Umer Khan and Safeer Mohiuddin. It covers budgeting and saving, clearing debt, investing in halal funds, 401(k)s and IRAs, saving for children's education, buying a home, charity and zakat, and wills. General information, not personal financial, tax or religious advice.
+
+## Key facts
+
+- The six steps to financial peace, in order: budget; save 20% of your salary every month; pay off debt before investing; contribute enough to get the full 401(k) employer match; set goals (a house, tuition, Hajj); invest simply, halal and long term.
+- Riba (interest) is avoided throughout: no high-yield savings accounts, CDs, bonds or treasuries, and debt is paid off before investing.
+- Paycheck split: about two-thirds of take-home pay to living expenses in a main checking account. The last third goes to a second checking account and is split roughly evenly between giving, investing and saving (about 11% each).
+- Emergency fund: about three months of expenses, plus anything needed within 12 months, kept in a checking account that pays no interest.
+- Halal funds recommended: SPUS (a Shariah-screened S&P 500 fund, Sh. Umer's primary recommendation), Amana Growth (AMAGX) and Amana Income (AMANX). Most money should be in funds rather than individual stocks. Invest a fixed amount automatically every month and hold for decades.
+- Portfolio mix by when the money is needed. Growth: about 90% stocks, 5% real estate. Transition: about 70% stocks, 20% real estate, 5% cash. Income and stability: about 20% stocks, 50% real estate, 30% cash. There is no acceptable fixed-income option yet, because bonds pay interest. Rebalance two to four times a year, mainly by directing new contributions.
+- 401(k): contribute at least enough for the full employer match. With a limited fund menu, pick the most stock-heavy, tech-heavy fund and avoid bond and target-date funds. A Fidelity plan may allow BrokerageLink to buy halal funds directly.
+- Roth accounts suit people early in their careers. Above the Roth IRA income limit, use a backdoor Roth: contribute to a Traditional IRA and convert it right away.
+- Children's education: under the income limit, open a Coverdell ESA at Saturna, invest it 50/50 in AMANX and AMAGX, and automate monthly deposits. Over the limit, use a custodial account. Most 529 plans lack halal investment options.
+- Home financing, preferred: Neeyah (affiliated with Cordoba Funds, co-managed by Safeer Mohiuddin) and Ameen Housing. Also good: UIF, Guidance Residential and Devon Bank.
+- Zakat is 2.5% a year on idle wealth held for a lunar year above the nisab. For long-term stock and fund investors it is owed on their share of each company's zakatable assets, roughly 0.3% of a stock fund's value, not 2.5% of market value. 401(k)s are treated like other stocks. Calculators: Zoya (stocks and funds) and See My Zakat (everything else).
+- Charity: give through a donor-advised fund (CharityVest is recommended), and donate appreciated stock instead of cash to deduct its full value and avoid capital gains tax.
+- Wills: US default inheritance does not follow Islamic shares, so every Muslim family needs a will (wassiyah). Options: ShariaWiz, MyWassiyah, Islamic Inheritance templates.
+
+## Main pages
+
+- [The full guide](https://muslim.finance/): every section on one page, with a portfolio tracker that runs in the browser.
+
+## Basics
+
+- [Is there a halal high-yield savings account?](https://muslim.finance/guides/halal-high-yield-savings-account): Not really. A high-yield savings account pays you interest for lending your money to the bank. Keep your emergency fund and anything you need in the next year in a regular account, and invest for long-term goals instead.
+- [Two checking accounts: how to save without tracking every dollar](https://muslim.finance/guides/two-checking-accounts): Split your paycheck: about two-thirds goes to an account that pays every bill, and the rest goes to a second account you don't spend from. From the second account you give, save and invest. No daily tracking, no budgeting app.
+- [How to split your paycheck as a Muslim](https://muslim.finance/guides/split-your-paycheck): I put about two-thirds of my take-home pay toward living expenses and split the last third evenly: about 11% to giving (zakat and sadaqah), 11% to investing and 11% to savings. If you can't afford that yet, keep the order and shrink the numbers.
+- [Only have $100 saved? That's where to start](https://muslim.finance/guides/start-with-100-dollars): Start with a budget and a habit, not a big number. Follow the six steps in order: budget, save, clear debt, get your 401(k) match, set goals, invest. You can start investing with $10 to $100.
+- [Emergency fund: how much, and where to keep it without interest](https://muslim.finance/guides/emergency-fund-without-interest): Keep about three months of expenses as an emergency fund, plus anything you'll need in the next year, in a checking account that doesn't pay interest. Cash above that is better invested: Sh. Umer points out idle cash loses 2.5% a year to zakat.
+- [Should I pay off debt or invest first?](https://muslim.finance/guides/pay-off-debt-before-investing): Pay off debt before you invest: that's step three of the six. While you're paying it down, keep a tiny automatic investment, even $10 a month, so the habit is there when the debt is gone.
+- [Why is riba forbidden? Debt vs partnership, in plain numbers](https://muslim.finance/guides/why-debt-weighs-on-you): Riba isn't forbidden only because Allah said so. Sh. Umer shows why it's unjust: a lender gets back $110 whether the borrower's business doubles or goes to zero. A partner shares in both the profit and the loss.
+- [The real cost of coupons: grow your income instead of cutting costs](https://muslim.finance/guides/cost-of-coupons): If you hunt for a $10 deal on one purchase every day, you've traded about 182 hours a year for $3,650. There's a limit to how much you can cut costs, and no limit to how much you can grow your income.
+- [Budgeting the Islamic way: the golden mean](https://muslim.finance/guides/budgeting-golden-mean): Allah describes the believers as those who, when they spend, are neither extravagant nor stingy but moderate between the two (Quran 25:67). In practice: automate your giving, saving and investing first, then spend what's left without guilt.
+
+## Investing
+
+- [The Psychology of Money: what to take from it as a Muslim](https://muslim.finance/guides/psychology-of-money-muslims): If you read one book on money, make it The Psychology of Money by Morgan Housel. It's short, it isn't about spreadsheets, and it's critical to understanding the role your behaviour plays in money and investing.
+- [Which halal funds should I invest in?](https://muslim.finance/guides/halal-funds-we-recommend): Sh. Umer highly recommends SPUS. Safeer also recommends Amana Growth (AMAGX) and Amana Income (AMANX), and his own portfolio is public if you want to invest alongside him. Most of your money should be in funds, not individual stocks.
+- [How to start investing as a Muslim](https://muslim.finance/guides/how-to-start-investing-muslim): Pick a halal fund, invest a fixed amount every month, and hold it for decades. Avoid anything that's pure interest (savings accounts, CDs, bonds, treasuries). You can start with $10 to $100.
+- [How does an index fund work?](https://muslim.finance/guides/how-an-index-fund-works): An index fund is one purchase that holds many companies at once. It follows a list (the index), and as a company grows, its share of the fund grows too. A halal index fund starts from a normal list and screens out the companies that don't qualify.
+- [Active vs passive investing: which is better?](https://muslim.finance/guides/active-vs-passive-investing): Passive funds follow an index; active funds have managers who pick the companies. Both have halal options: SPUS is an index fund, and Amana's funds are managed mutual funds. Either way, funds beat a hand-picked basket of stocks for most people.
+- [How I build my own stock portfolio](https://muslim.finance/guides/safeers-stock-portfolio): About 75% is the top of QQQ, Nasdaq's 100 biggest companies, with a few filtered out for things like too much debt. The other 25% is a few tech stocks I pick myself. I buy every week. You can copy it, but it won't update itself when I change it.
+- [SPUS vs the Amana funds](https://muslim.finance/guides/spus-vs-amana): SPUS is a Shariah-screened index fund of large US companies, and Sh. Umer highly recommends it. Amana Growth (AMAGX) is managed and leans into tech; Amana Income (AMANX) holds stable, dividend-paying companies. You don't have to choose just one.
+- [How do I check if a stock is halal?](https://muslim.finance/guides/is-this-stock-halal): Screen it with an app like Zoya, which checks both the business and how much debt the company carries. Only buy and hold (go long): Sh. Umer says no shorting, no options, no margin. Then purify any impermissible income.
+- [Sticking with a strategy: why your values help your returns](https://muslim.finance/guides/sticking-with-a-strategy): The best investing strategy is the one you can stick with. Investing in line with your values, and having a set allocation, are the two best ways I know to do that. The fraction of a percent you might gain elsewhere is nothing next to the cost of quitting in a downturn.
+- [What to do when the stock market drops](https://muslim.finance/guides/staying-calm-when-markets-drop): Expect drops: stocks are high-return and high-volatility. Keep money you need within a year out of the market, keep your automatic contributions going, and judge by your own time horizon, not by what traders with different goals are doing.
+- [Consistency over stock picking: how compounding does the work](https://muslim.finance/guides/consistency-and-compounding): Quiet compounding with consistency does more than clever picks. $3,000 a year for 40 years at a 6% return grows to about $464,000, from $120,000 of your own money. The key is starting early and never stopping.
+- [Is Bitcoin halal to own?](https://muslim.finance/guides/is-bitcoin-halal): Sh. Umer: it's not haram to have Bitcoin. But it's idle wealth, like cash or gold, so you pay 2.5% zakat on its full value every year. I think it can play a small role as a hedge against currency devaluation, in the 0–5% alternatives slice of a portfolio.
+- [Growth vs income: look at net returns, not gross](https://muslim.finance/guides/growth-vs-income-and-zakat): Don't compare investments by their headline returns. Sh. Umer's advice is to look at the net return after taxes and zakat. Growth investments like stock funds carry little zakat; income that sits as cash, or property bought to flip, carries the full 2.5%.
+
+## Saving for your kids
+
+- [A custodial account vs a savings account for your kids](https://muslim.finance/guides/custodial-account-vs-savings-account): $100 a month for 18 years is $21,600 in an account that earns nothing. The same $100 in a halal stock fund growing at 8% a year becomes roughly $48,000. A custodial brokerage account is how you do that in your child's name.
+- [ESA vs 529 vs custodial account: saving for your kids' education](https://muslim.finance/guides/esa-vs-529-vs-custodial): If your income is under the limit, open a Coverdell ESA: it grows tax-free and you can invest it 50/50 in Amana Income and Amana Growth. Above the limit, create a custodial account. Most 529 plans don't have good investment options.
+- [How to open an ESA with Saturna, step by step](https://muslim.finance/guides/open-esa-saturna): Open a Coverdell ESA at Saturna, split it 50/50 between Amana Income (AMANX) and Amana Growth (AMAGX), and set up an automatic monthly deposit. You can put in up to $2,000 a year per child, and the growth isn't taxed when it's used for education.
+
+## Charity and zakat
+
+- [How to calculate zakat on stocks, ETFs and your 401(k)](https://muslim.finance/guides/zakat-on-stocks-and-401k): For long-term investors, zakat on a stock or fund isn't 2.5% of its full value. You pay on your share of the company's idle wealth: its cash, receivables and inventory. Sh. Umer treats a 401(k) like any other stocks. Zoya's free web calculator does the math.
+- [Endowments for masjids and Muslim nonprofits](https://muslim.finance/guides/masjid-nonprofit-endowment): An endowment keeps the money it's given, invests it, and spends from it over time so the gift lasts. Most Muslim nonprofits in the US get almost no education on running one. Start with a written investment policy statement.
+- [Why donate stock instead of cash?](https://muslim.finance/guides/donate-stock-instead-of-cash): If you give shares you've held for more than a year instead of selling them and giving cash, you can deduct their full market value and never pay capital gains tax on the growth. It's also a simple way to trim a position that's grown too large.
+- [What is a donor-advised fund, and should Muslims use one?](https://muslim.finance/guides/donor-advised-funds-muslims): A donor-advised fund is an account you give to once, take the tax deduction for, and then use to send grants to charities over time. It makes giving consistent and makes donating stock easy. We recommend CharityVest.
+- [Zakat and productive wealth: Sh. Umer's zakat grid](https://muslim.finance/guides/zakat-productive-wealth): Sh. Umer explains zakat with a simple grid: there's no zakat on productive wealth (your home, car, a rented property, a factory's machines), and 2.5% a year on idle wealth (cash, crypto, gold, land held for appreciation). Either your wealth creates benefit, or zakat makes it.
+
+## Track your portfolio
+
+- [Build a halal portfolio in 10 minutes](https://muslim.finance/guides/halal-portfolio-in-10-minutes): Decide your mix once based on when you'll need the money: about 90% stocks if it's 20+ years away, less as the date gets closer. List your accounts in our tracker, see where you stand, and recalibrate two to four times a year.
+- [Helping your parents invest as they near retirement](https://muslim.finance/guides/helping-parents-income-investments): When the money will be needed in under ten years, the mix should shift from mostly stocks to more real estate, income-producing holdings and cash. A rough guide: about 20% stocks, 50% real estate and 30% cash, with stocks in steadier funds like Amana Income.
+
+## 401(k) and IRA
+
+- [A Roth IRA in your 20s](https://muslim.finance/guides/roth-ira-in-your-20s): With a Roth, you pay tax now and withdrawals in retirement are tax-free. That's great for young professionals, who will probably earn more and be in a higher tax bracket later. Fill it with halal funds and automate it.
+- [No 401(k) or IRA? How to invest anyway](https://muslim.finance/guides/investing-without-a-retirement-account): Retirement accounts give you a tax advantage, so use them when you can. If you can't, don't wait: open a regular brokerage account, buy a halal fund, and automate a monthly contribution. You give up some tax benefit, not the compounding.
+- [How to make your 401(k) halal](https://muslim.finance/guides/halal-401k-vanguard-fidelity): Always contribute enough to get your employer's full match. If your plan only offers a handful of Vanguard funds, pick the most tech-heavy, stock-based one. If it's with Fidelity, you may be able to open a BrokerageLink account and buy halal funds directly.
+- [The backdoor Roth IRA, step by step](https://muslim.finance/guides/backdoor-roth-ira): If your income is above the Roth IRA limit, contribute to a Traditional IRA and then convert it to a Roth right away. Then invest it in halal funds. If you already have pre-tax money in other IRAs, talk to a tax professional first.
+- [401(k) and IRA limits for 2027](https://muslim.finance/guides/retirement-contribution-limits): For 2027: up to $25,500 in a 401(k) and $7,500 in an IRA. If you're 50 or older you can add more. Roth IRA eligibility phases out from $158,000 (single) and $250,000 (married filing jointly).
+
+## Wills and estate planning
+
+- [Why every Muslim family needs a will](https://muslim.finance/guides/why-muslims-need-a-will): If you die without a will, your state's law decides who gets what, and it won't follow Islamic inheritance. A will lets you follow the Islamic shares, name guardians for your children and make a bequest to charity. There are online services built for Muslims in the US.
